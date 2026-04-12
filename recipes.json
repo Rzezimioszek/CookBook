@@ -290,6 +290,10 @@
     "category": "Inne",
     "recipes": [
       {
+        "title": "Ketchup",
+        "path": "przepisy/Inne/Ketchup.md"
+      },
+      {
         "title": "Budyń Domowy",
         "path": "przepisy/Inne/Budyń domowy.md"
       },
