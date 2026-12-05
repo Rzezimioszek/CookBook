@@ -1,3 +1,7 @@
+---
+ilosc: Obiad na 2 dni
+czas: 35
+---
 ![Kaszotto](https://i.ibb.co/N6SxM6gB/1772710927581.png)
 Czas przygotowania: ok. 35 minut
 Ilość: Obiad na 2 dni (świetnie się odgrzewa)

@@ -1,3 +1,6 @@
+---
+tagi: [bez glutenu, zupa, bez mleka]
+---
 ![żurek](https://i.ibb.co/PsNw4PTp/1771795214731.png)
 Przygotowanie żurku bez glutenu i nabiału jest nie tylko możliwe, ale tak przyrządzona zupa może być równie pyszna i aromatyczna jak tradycyjna. Kluczem do sukcesu jest zakwas, który musimy przygotować na mące bezglutenowej (najlepiej gryczanej, bo ma smak najbardziej zbliżony do żytniego) oraz odpowiednie zabielenie zupy bez użycia śmietany.
 Oto sprawdzony sposób na domowy żurek w wersji "free".

@@ -1,3 +1,6 @@
+---
+porcje: 4
+---
 ![Roladki](https://i.ibb.co/FkbTntVG/1765518666072.png)
 Ilość: 4 porcje (rodzinna)
 # Składniki:

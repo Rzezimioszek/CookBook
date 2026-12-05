@@ -1,3 +1,7 @@
+---
+ilosc: Obiad na 2 dni
+czas: 60
+---
 ![przepis](https://i.ibb.co/yFRwFyt3/1770545263855.png)
 # Składniki 
 ## Warzywa i Owoce:

@@ -1,3 +1,8 @@
+---
+tagi: [bez glutenu]
+ilosc: ok. 3 słoiki po 250 ml
+czas: 60
+---
 ![Ketchup](https://i.ibb.co/3YrfccmB/1775985731519.png)
 Aromatyczny, gęsty i intensywnie pomidorowy keczup bez konserwantów, sztucznych zagęstników i syropu glukozowo-fruktozowego. Dzięki dodatkowi jabłka ma idealną teksturę bez konieczności używania skrobi kukurydzianej.
 **Czas przygotowania:** ok. 60–70 minut

@@ -1,3 +1,6 @@
+---
+tagi: [dla dzieci]
+---
 ![Dorsz](https://alaantkoweblw.pl/wp-content/uploads/2023/02/10566242_540377752730136_1683133543_n-648x485.jpg)
 # Składniki
 - filet z dorsza (ok. 300g)

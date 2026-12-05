@@ -1,3 +1,6 @@
+---
+tagi: [bez glutenu, Thermomix]
+---
 ![przepis](https://i.ibb.co/WW48GMNn/1770545392025.png)
 [ŹRÓDŁO GEMINI]
 # Składniki

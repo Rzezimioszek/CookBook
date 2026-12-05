@@ -1,3 +1,6 @@
+---
+tagi: [Thermomix, dla dzieci]
+---
 ![budyń](https://i.ibb.co/N2t2hH8G/1771794218429.png)
 # Składniki
 - 1/3 szklanki kaszy jaglanej

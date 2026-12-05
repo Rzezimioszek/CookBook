@@ -1,3 +1,6 @@
+---
+tagi: [bez glutenu, bez mleka, Thermomix]
+---
 ![suflet](https://i.ibb.co/Kj9FqXFd/1771883413453.png)
 Danie lekkostrawne, bez glutenu, nabiału, kukurydzy i soi.
 # Składniki

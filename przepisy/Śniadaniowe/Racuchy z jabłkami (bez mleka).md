@@ -1,3 +1,6 @@
+---
+tagi: [bez mleka]
+---
 # Składniki
 - 0,5 kg mąki (np. orkiszowej)
 - 2 jajka

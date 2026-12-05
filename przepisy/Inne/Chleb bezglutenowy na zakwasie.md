@@ -1,3 +1,6 @@
+---
+tagi: [bez glutenu, Thermomix]
+---
 ![Chleb](https://i.ibb.co/bR6S9LS5/1774086323000.png)
 Proces jest dwudniowy – pierwszego dnia przygotowujesz zaczyn, a drugiego pieczesz chleb.
 # Składniki

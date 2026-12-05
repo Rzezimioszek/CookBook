@@ -1,3 +1,6 @@
+---
+ilosc: na 2 dni dla 3 osób
+---
 ![Żeberka](https://i.ibb.co/k6zJ1rZQ/1765617679288.png)
 
 # Składniki (na 2 dni dla 3 osób)

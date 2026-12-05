@@ -1,3 +1,6 @@
+---
+tagi: [zupa]
+---
 ![dyniowa](https://cdn.aniagotuje.com/pictures/articles/2024/09/67407508-v-1500x1500.jpg)
 [Źródło](https://aniagotuje.pl/przepis/zupa-dyniowa)
 # Składniki

@@ -1,3 +1,7 @@
+---
+tagi: [bez glutenu]
+ilosc: ok. 30–40 małych uszek/pierożków
+---
 ![Uszka](https://i.ibb.co/QF9XTyKL/1765518909301.png)
 Ilość: ok. 30–40 małych uszek/pierożków
 # Składniki

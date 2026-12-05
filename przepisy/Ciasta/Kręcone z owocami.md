@@ -1,3 +1,6 @@
+---
+tagi: [Thermomix]
+---
 # Składniki
  - 50 g oleju
  - 4 jajka cale

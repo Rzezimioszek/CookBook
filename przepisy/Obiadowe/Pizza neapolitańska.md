@@ -1,3 +1,7 @@
+---
+tagi: [Thermomix]
+ilosc: na 2 pizze ok. 25 cm
+---
 ![pizza](https://i.ibb.co/VW94frcg/1759060063346-4773f6fc-21bc-4ef2-b918-347ae8ec5c3a.png)
 Źródło: Gemma3 & Nano-banana
 # Składniki (na 2 pizze ok. 25 cm):

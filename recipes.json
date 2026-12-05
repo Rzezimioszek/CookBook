@@ -11,7 +11,10 @@
         "title": "Chlebek Bananowy bez glutenowy",
         "path": "przepisy/Ciasta/Chlebek Bananowy bez glutenowy.md",
         "image": "https://kuchniabezglutenu.pl/wp-content/uploads/2021/10/P1220047-1536x1128.jpg",
-        "search": "chlebek bananowy bez glutenowy 2-3 bardzo dojrzale banany (ok 310 g) 2 jajka m 80 g oleju np rzepakowego 110 g maki ryzowej 30 g skrobi ziemniaczanej po 0,5 lyzeczki sody i proszku do pieczenia opcjonalnie dodatki np pokruszone orzechy laskowe, 50 g kawalkow czekolady"
+        "tags": [
+          "bez glutenu"
+        ],
+        "search": "chlebek bananowy bez glutenowy bez glutenu 2-3 bardzo dojrzale banany (ok 310 g) 2 jajka m 80 g oleju np rzepakowego 110 g maki ryzowej 30 g skrobi ziemniaczanej po 0,5 lyzeczki sody i proszku do pieczenia opcjonalnie dodatki np pokruszone orzechy laskowe, 50 g kawalkow czekolady"
       },
       {
         "title": "Ciasto z truskawkami",
@@ -28,7 +31,10 @@
       {
         "title": "Kręcone z owocami",
         "path": "przepisy/Ciasta/Kręcone z owocami.md",
-        "search": "krecone z owocami 50 g oleju 4 jajka cale 200 g cukru 1 cukier waniliowy 200 g maki tortowej 1 plaskiej lyzeczki proszku do pieczenia"
+        "tags": [
+          "Thermomix"
+        ],
+        "search": "krecone z owocami thermomix 50 g oleju 4 jajka cale 200 g cukru 1 cukier waniliowy 200 g maki tortowej 1 plaskiej lyzeczki proszku do pieczenia"
       },
       {
         "title": "Sernik na herbatnikach",
@@ -68,6 +74,7 @@
         "title": "Babeczki na jogurcie",
         "path": "przepisy/Inne/Babeczki na jogurcie.md",
         "image": "https://i.ibb.co/LDv5SNZL/gpt-image-1-Upi-ksz-to-zdj-cie.png",
+        "amount": "18 babeczek",
         "search": "babeczki na jogurcie 1 maly jogurt w kubeczku (150g) 3 kubeczki maki 1,5 kubeczka cukru 1 lyzeczka cukru waniliowego 1,5 lyzeczki proszku do pieczenia 3 jajka 1 kubeczek oleju roslinnego cukier puder do posypania"
       },
       {
@@ -80,13 +87,22 @@
         "title": "Budyń Jaglany - TM21",
         "path": "przepisy/Inne/Budyń Jaglany - TM21.md",
         "image": "https://i.ibb.co/N2t2hH8G/1771794218429.png",
-        "search": "budyn jaglany - tm21 1/3 szklanki kaszy jaglanej 1 szklanka mleka roslinnego 1 duze jablko szczypta cynamonu"
+        "tags": [
+          "Thermomix",
+          "dla dzieci"
+        ],
+        "search": "budyn jaglany - tm21 thermomix dla dzieci 1/3 szklanki kaszy jaglanej 1 szklanka mleka roslinnego 1 duze jablko szczypta cynamonu"
       },
       {
         "title": "Bułki na zakwasie",
         "path": "przepisy/Inne/Bułki na zakwasie.md",
         "image": "https://i.ibb.co/TDVdByzr/1775974473591.png",
-        "search": "bulki na zakwasie woda: 120 g. maka owsiana bezglutenowa: 85 g. maka ryzowa: 85 g. zakwas owsiano-ryzowy (bezglutenowy): 15–30 g. zaczyn: 270 g (przygotowany wczesniej). maka ryzowa: 90 g. maka gryczana: 75 g. maka owsiana bezglutenowa: 70 g. skrobia ziemniaczana: 60 g (plus dodatkowa ilosc do podsypania). skrobia z tapioki: 50 g. woda: 470 g. olej: 45 g (plus do natluszczenia miski). drozdze: 5 g swiezych (lub ½ lyzeczki suszonych). cukier: 2 lyzeczki. luski babki plesznik (psyllium): 35 g (mielone). sol: 2 lyzeczki. jajko: 1 sztuka (roztrzepane, do posmarowania). ziarna: mieszane (slonecznik, dynia, mak, sezam) do posypania."
+        "tags": [
+          "bez glutenu"
+        ],
+        "amount": "12 sztuk",
+        "time": 710,
+        "search": "bulki na zakwasie bez glutenu woda: 120 g. maka owsiana bezglutenowa: 85 g. maka ryzowa: 85 g. zakwas owsiano-ryzowy (bezglutenowy): 15–30 g. zaczyn: 270 g (przygotowany wczesniej). maka ryzowa: 90 g. maka gryczana: 75 g. maka owsiana bezglutenowa: 70 g. skrobia ziemniaczana: 60 g (plus dodatkowa ilosc do podsypania). skrobia z tapioki: 50 g. woda: 470 g. olej: 45 g (plus do natluszczenia miski). drozdze: 5 g swiezych (lub ½ lyzeczki suszonych). cukier: 2 lyzeczki. luski babki plesznik (psyllium): 35 g (mielone). sol: 2 lyzeczki. jajko: 1 sztuka (roztrzepane, do posmarowania). ziarna: mieszane (slonecznik, dynia, mak, sezam) do posypania."
       },
       {
         "title": "Cebularz",
@@ -98,25 +114,40 @@
         "title": "Chleb bezglutenowy na zakwasie",
         "path": "przepisy/Inne/Chleb bezglutenowy na zakwasie.md",
         "image": "https://i.ibb.co/bR6S9LS5/1774086323000.png",
-        "search": "chleb bezglutenowy na zakwasie 170 g wody 85 g maki owsianej bezglutenowej 85 g maki ryzowej bialej 15–30 g bezglutenowego zakwasu owsiano-ryzowego 20 g oleju 350 g wody (plus dodatkowa ilosc do zwilzenia dloni) 5 g drozdzy swiezych (lub ½ lyzeczki suchych) 2 lyzeczki cukru 90 g maki ryzowej 120 g maki gryczanej 60 g maki owsianej bezglutenowej 60 g skrobi z tapioki 20 g lusek babki jajowatej mielonych (lub babki plesznik/psyllium) 2 lyzeczki soli ziarna sezamu bialego (do posypania) 10 kostek lodu (lub ½ szklanki wody – do wytworzenia pary w piekarniku)"
+        "tags": [
+          "bez glutenu",
+          "Thermomix"
+        ],
+        "search": "chleb bezglutenowy na zakwasie bez glutenu thermomix 170 g wody 85 g maki owsianej bezglutenowej 85 g maki ryzowej bialej 15–30 g bezglutenowego zakwasu owsiano-ryzowego 20 g oleju 350 g wody (plus dodatkowa ilosc do zwilzenia dloni) 5 g drozdzy swiezych (lub ½ lyzeczki suchych) 2 lyzeczki cukru 90 g maki ryzowej 120 g maki gryczanej 60 g maki owsianej bezglutenowej 60 g skrobi z tapioki 20 g lusek babki jajowatej mielonych (lub babki plesznik/psyllium) 2 lyzeczki soli ziarna sezamu bialego (do posypania) 10 kostek lodu (lub ½ szklanki wody – do wytworzenia pary w piekarniku)"
       },
       {
         "title": "Ciasteczka bezglutenowe z mąki owsianej",
         "path": "przepisy/Inne/Ciasteczka bezglutenowe z mąki owsianej.md",
         "image": "https://zdrowamicha.pl/data/include/img/news/1725537698.jpg",
-        "search": "ciasteczka bezglutenowe z maki owsianej 1 szklanka maki bezglutenowej owsianej 1/2 szklanki cukru trzcinowego 1/4 szklanki oleju kokosowego (mozesz zastapic maslem klarowanym) 1 jajko 1 lyzeczka proszku do pieczenia (bezglutenowy) 1/2 lyzeczki ekstraktu waniliowego szczypta soli"
+        "tags": [
+          "bez glutenu"
+        ],
+        "search": "ciasteczka bezglutenowe z maki owsianej bez glutenu 1 szklanka maki bezglutenowej owsianej 1/2 szklanki cukru trzcinowego 1/4 szklanki oleju kokosowego (mozesz zastapic maslem klarowanym) 1 jajko 1 lyzeczka proszku do pieczenia (bezglutenowy) 1/2 lyzeczki ekstraktu waniliowego szczypta soli"
       },
       {
         "title": "Ciasteczka owsiane (bez glutenu)",
         "path": "przepisy/Inne/Ciasteczka owsiane (bez glutenu).md",
         "image": "https://zdrowamicha.pl/data/include/img/news/1725537698.jpg",
-        "search": "ciasteczka owsiane (bez glutenu) 1 szklanka maki bezglutenowej owsianej 1/2 szklanki cukru trzcinowego 1/4 szklanki oleju kokosowego (mozesz zastapic maslem klarowanym) 1 jajko 1 lyzeczka proszku do pieczenia (bezglutenowy) 1/2 lyzeczki ekstraktu waniliowego szczypta soli"
+        "tags": [
+          "bez glutenu"
+        ],
+        "search": "ciasteczka owsiane (bez glutenu) bez glutenu 1 szklanka maki bezglutenowej owsianej 1/2 szklanki cukru trzcinowego 1/4 szklanki oleju kokosowego (mozesz zastapic maslem klarowanym) 1 jajko 1 lyzeczka proszku do pieczenia (bezglutenowy) 1/2 lyzeczki ekstraktu waniliowego szczypta soli"
       },
       {
         "title": "Ketchup",
         "path": "przepisy/Inne/Ketchup.md",
         "image": "https://i.ibb.co/3YrfccmB/1775985731519.png",
-        "search": "ketchup pomidory: 1,5 kg (najlepiej miesiste odmiany, np. lima lub san marzano). cebula: 2 sztuki (ok. 150 g). czosnek: 2–3 zabki. jablko: 1 sztuka (winne, np. szara reneta – zawarta w nim pektyna naturalnie zagesci sos). oliwa lub olej: 20 g. ocet jablkowy: 80–100 g (naturalnie bezglutenowy). cukier: 80–120 g (dostosuj do slodkosci pomidorow). sol: 1,5 lyzeczki. papryka slodka mielona: 1 lyzeczka. papryka ostra: ¼ lyzeczki (opcjonalnie). gozdziki mielone: szczypta. cynamon: szczypta (nadaje charakterystyczny \"keczupowy\" aromat)."
+        "tags": [
+          "bez glutenu"
+        ],
+        "amount": "ok. 3 słoiki po 250 ml",
+        "time": 60,
+        "search": "ketchup bez glutenu pomidory: 1,5 kg (najlepiej miesiste odmiany, np. lima lub san marzano). cebula: 2 sztuki (ok. 150 g). czosnek: 2–3 zabki. jablko: 1 sztuka (winne, np. szara reneta – zawarta w nim pektyna naturalnie zagesci sos). oliwa lub olej: 20 g. ocet jablkowy: 80–100 g (naturalnie bezglutenowy). cukier: 80–120 g (dostosuj do slodkosci pomidorow). sol: 1,5 lyzeczki. papryka slodka mielona: 1 lyzeczka. papryka ostra: ¼ lyzeczki (opcjonalnie). gozdziki mielone: szczypta. cynamon: szczypta (nadaje charakterystyczny \"keczupowy\" aromat)."
       },
       {
         "title": "Kiszone ogórki",
@@ -128,7 +159,12 @@
         "title": "Kokosowy Suflet Jaglany z Mango",
         "path": "przepisy/Inne/Kokosowy Suflet Jaglany z Mango.md",
         "image": "https://i.ibb.co/Kj9FqXFd/1771883413453.png",
-        "search": "kokosowy suflet jaglany z mango 10 lyzek platkow jaglanych: baza dania, ktora po ugotowaniu stanie sie kremowa. 300 ml napoju kokosowego: plyn do ugotowania platkow. 2 jajka: nalezy oddzielic bialka od zoltek. 4 lyzki jogurtu kokosowego typu greckiego: zapewni wilgotnosc i puszystosc zastepujac strukture jablka. 8–10 kawalkow suszonego mango: wczesniej namoczonego we wrzatku i drobno pokrojonego. szczypta soli: do ubicia bialek. opcjonalnie 1–2 lyzki domowego cukru pudru: do oslodzenia masy, jesli mango nie jest wystarczajaco slodkie."
+        "tags": [
+          "bez glutenu",
+          "bez mleka",
+          "Thermomix"
+        ],
+        "search": "kokosowy suflet jaglany z mango bez glutenu bez mleka thermomix 10 lyzek platkow jaglanych: baza dania, ktora po ugotowaniu stanie sie kremowa. 300 ml napoju kokosowego: plyn do ugotowania platkow. 2 jajka: nalezy oddzielic bialka od zoltek. 4 lyzki jogurtu kokosowego typu greckiego: zapewni wilgotnosc i puszystosc zastepujac strukture jablka. 8–10 kawalkow suszonego mango: wczesniej namoczonego we wrzatku i drobno pokrojonego. szczypta soli: do ubicia bialek. opcjonalnie 1–2 lyzki domowego cukru pudru: do oslodzenia masy, jesli mango nie jest wystarczajaco slodkie."
       },
       {
         "title": "Ostry sos chilli",
@@ -140,7 +176,11 @@
         "title": "Pączki Batatowe",
         "path": "przepisy/Inne/Pączki Batatowe.md",
         "image": "https://i.ibb.co/WW48GMNn/1770545392025.png",
-        "search": "paczki batatowe 500 g wody (do parowania). 200 g batatow (pokrojonych). 200 g napoju ryzowego. 50 g oleju kokosowego. 1-2 lyzki domowego cukru waniliowego (zmielony cukier z laska wanilii, bez sztucznych aromatow). 30 g drozdzy swiezych. 250 g maki ryzowej 130 g maki z sorgo (lub jaglanej). 100 g maki ziemniaczanej (wazne: nie kukurydzianej!). 1-2 lyzki luski babki jajowatej (psyllium husk) – kluczowy skladnik, zastepuje gluten, sprawia, ze ciasto sie nie kruszy. 1 jajko 2 lyzki wodki lub spirytusu (alkohol wyparuje, a paczki nie naciagna tluszczu). szczypta soli."
+        "tags": [
+          "bez glutenu",
+          "Thermomix"
+        ],
+        "search": "paczki batatowe bez glutenu thermomix 500 g wody (do parowania). 200 g batatow (pokrojonych). 200 g napoju ryzowego. 50 g oleju kokosowego. 1-2 lyzki domowego cukru waniliowego (zmielony cukier z laska wanilii, bez sztucznych aromatow). 30 g drozdzy swiezych. 250 g maki ryzowej 130 g maki z sorgo (lub jaglanej). 100 g maki ziemniaczanej (wazne: nie kukurydzianej!). 1-2 lyzki luski babki jajowatej (psyllium husk) – kluczowy skladnik, zastepuje gluten, sprawia, ze ciasto sie nie kruszy. 1 jajko 2 lyzki wodki lub spirytusu (alkohol wyparuje, a paczki nie naciagna tluszczu). szczypta soli."
       },
       {
         "title": "Syrop z cebuli",
@@ -156,7 +196,10 @@
         "title": "Barszcz czerwony - Fitka",
         "path": "przepisy/Obiadowe/Barszcz czerwony - Fitka.md",
         "image": "https://i.ibb.co/V0JhvZdF/IMG-20250719-132603.jpg",
-        "search": "barszcz czerwony - fitka 3-5 buraki czerwone cebula 3-4 marchewki 2 pietruszki 1/2 selera 1-3 ziemniaki mieso na rosol 3 ziarenka ziela angielskiego 3 ziarenka pieprzu 3 liscie laurowe sol smietana ocet jablkowy cukier"
+        "tags": [
+          "zupa"
+        ],
+        "search": "barszcz czerwony - fitka zupa 3-5 buraki czerwone cebula 3-4 marchewki 2 pietruszki 1/2 selera 1-3 ziemniaki mieso na rosol 3 ziarenka ziela angielskiego 3 ziarenka pieprzu 3 liscie laurowe sol smietana ocet jablkowy cukier"
       },
       {
         "title": "Bitki wołowe",
@@ -168,13 +211,21 @@
         "title": "Crawfish Étouffée",
         "path": "przepisy/Obiadowe/Crawfish Étouffée.md",
         "image": "https://i.ibb.co/vx9GTrTG/1773689315627.png",
+        "servings": "3-4",
+        "time": 40,
         "search": "crawfish etouffee maka ryzowa lub z tapioki: 3 lyzki. oliwa z oliwek: 3 lyzki. cebula papryka zielona seler naciowy szyjki rakowe lub krewetki: 500 g. wywar rybny lub warzywny: 400 ml. mleczko kokosowe (tluste): 2 lyzki (dla nadania „maslanego” posmaku, opcjonalnie). sol pieprz duzo natki pietruszki szczypiorek sok z cytryny."
       },
       {
         "title": "Curry Mango z kurczaka",
         "path": "przepisy/Obiadowe/Curry Mango z kurczaka.md",
         "image": "https://i.ibb.co/gZGCyvCg/1770058138227.png",
-        "search": "curry mango z kurczaka dynia: 1 mala sztuka (najlepiej hokkaido – jest kremowa i szybko mieknie, ok. 400-500g miazszu) mango: 1 sztuka (musi byc bardzo dojrzale i miekkie) lub puszka pulpy z mango (ok. 200g) cebula: 1 srednia czosnek: 2 zabki imbir swiezy: kawalek ok. 2 cm (opcjonalnie, dla zdrowia) limonka: 1 sztuka (do skropienia na koniec) swieza kolendra: (opcjonalnie, do posypania dla doroslych) piers z kurczaka: ok. 500 g mleczko kokosowe: 1 puszka (400 ml) – najlepiej o zawartosci ekstraktu z kokosa min. 70-80% (dla kremowosci) ryz jasminowy: 1 opakowanie (lub tyle, ile zwykle gotujesz na obiad) olej: kokosowy lub rzepakowy do smazenia przyprawa curry: (lagodna, najlepiej zolta) kurkuma: (mielona) sol"
+        "tags": [
+          "bez glutenu",
+          "bez mleka"
+        ],
+        "amount": "Obiad na 2 dni",
+        "time": 30,
+        "search": "curry mango z kurczaka bez glutenu bez mleka dynia: 1 mala sztuka (najlepiej hokkaido – jest kremowa i szybko mieknie, ok. 400-500g miazszu) mango: 1 sztuka (musi byc bardzo dojrzale i miekkie) lub puszka pulpy z mango (ok. 200g) cebula: 1 srednia czosnek: 2 zabki imbir swiezy: kawalek ok. 2 cm (opcjonalnie, dla zdrowia) limonka: 1 sztuka (do skropienia na koniec) swieza kolendra: (opcjonalnie, do posypania dla doroslych) piers z kurczaka: ok. 500 g mleczko kokosowe: 1 puszka (400 ml) – najlepiej o zawartosci ekstraktu z kokosa min. 70-80% (dla kremowosci) ryz jasminowy: 1 opakowanie (lub tyle, ile zwykle gotujesz na obiad) olej: kokosowy lub rzepakowy do smazenia przyprawa curry: (lagodna, najlepiej zolta) kurkuma: (mielona) sol"
       },
       {
         "title": "Devolay",
@@ -192,7 +243,10 @@
         "title": "Duszone burgery z dorsza dla niemowlaka",
         "path": "przepisy/Obiadowe/Duszone burgery z dorsza dla niemowlaka.md",
         "image": "https://alaantkoweblw.pl/wp-content/uploads/2023/02/10566242_540377752730136_1683133543_n-648x485.jpg",
-        "search": "duszone burgery z dorsza dla niemowlaka filet z dorsza (ok. 300g) 1 cebula peczek natki pietruszki 1 jajko pieprz 1/2 lyzeczki musztardy sarepskiej 1 szklanka bulionu/wody bulka tarta do opanierowania maka pszenna do opanierowania olej do smazenia"
+        "tags": [
+          "dla dzieci"
+        ],
+        "search": "duszone burgery z dorsza dla niemowlaka dla dzieci filet z dorsza (ok. 300g) 1 cebula peczek natki pietruszki 1 jajko pieprz 1/2 lyzeczki musztardy sarepskiej 1 szklanka bulionu/wody bulka tarta do opanierowania maka pszenna do opanierowania olej do smazenia"
       },
       {
         "title": "Fasolka szparagowa",
@@ -215,7 +269,12 @@
         "title": "Jambalaya Kreolska (Czerwona)",
         "path": "przepisy/Obiadowe/Jambalaya Kreolska (Czerwona).md",
         "image": "https://i.ibb.co/sJdLkZgc/1773689131260.png",
-        "search": "jambalaya kreolska (czerwona) ryz dlugoziarnisty (np. basmati lub jasminowy): 1,5 szklanki (suchego). cebula, papryka zielona, seler naciowy: po 1 sztuce (posiekane). czosnek: 2 zabki. pomidory z puszki: 1 puszka (krojone, sprawdz czy nie maja zagestnikow). piers z kurczaka: 400 g. kielbasa dobrej jakosci: 200 g. krewetki (opcjonalnie): 200 g (obrane). bulion: ok. 700–800 ml. przyprawy: 1 lyzeczka wedzonej papryki, szczypta chilli, lisc laurowy, suszone oregano. tluszcz: 2 lyzki oleju."
+        "tags": [
+          "bez glutenu"
+        ],
+        "servings": "4-6",
+        "time": 60,
+        "search": "jambalaya kreolska (czerwona) bez glutenu ryz dlugoziarnisty (np. basmati lub jasminowy): 1,5 szklanki (suchego). cebula, papryka zielona, seler naciowy: po 1 sztuce (posiekane). czosnek: 2 zabki. pomidory z puszki: 1 puszka (krojone, sprawdz czy nie maja zagestnikow). piers z kurczaka: 400 g. kielbasa dobrej jakosci: 200 g. krewetki (opcjonalnie): 200 g (obrane). bulion: ok. 700–800 ml. przyprawy: 1 lyzeczka wedzonej papryki, szczypta chilli, lisc laurowy, suszone oregano. tluszcz: 2 lyzki oleju."
       },
       {
         "title": "Kacze piersi pieczone w miodzie",
@@ -233,6 +292,8 @@
         "title": "Kaszotto z kurczakiem i szpinakiem",
         "path": "przepisy/Obiadowe/Kaszotto z kurczakiem i szpinakiem.md",
         "image": "https://i.ibb.co/N6SxM6gB/1772710927581.png",
+        "amount": "Obiad na 2 dni",
+        "time": 35,
         "search": "kaszotto z kurczakiem i szpinakiem kasza: 200 g kaszy gryczanej niepalonej (bialej) bulion: ok. 700-800 ml goracego bulionu warzywnego lub drobiowego piers z kurczaka: 400 g pieczarki: 250 g (dla 2-latka najlepiej zetrzec je na tarce na grubych oczkach lub bardzo drobno posiekac – ukryja sie w sosie, a puszcza swietny smak) szpinak swiezy (baby): 2 duze garscie cebula: 1 srednia sztuka czosnek: 2 zabki do smazenia (wspolne): 2-3 lyzki oliwy z oliwek dla synka (zamiast nabialu): 2-3 czubate lyzki gestego mleczka kokosowego (najlepiej z puszki, schlodzonego). dla doroslych: 1 lyzka masla, opcjonalnie 2 lyzki smietanki 30% i starty parmezan do posypania."
       },
       {
@@ -245,13 +306,24 @@
         "title": "Kluski śląskie",
         "path": "przepisy/Obiadowe/Kluski śląskie.md",
         "image": "https://i.ibb.co/FcR6XfT/1775984238235.png",
-        "search": "kluski slaskie ziemniaki: 1000 g (najlepiej typu maczystego, np. bryza, tajfun). woda: 600 g (do gotowania). sol: 1 lyzeczka. skrobia ziemniaczana: ilosc odpowiadajaca ¼ objetosci ugotowanych ziemniakow (ok. 150–200 g). sol: ½ lyzeczki. jajko: 1 sztuka (opcjonalnie – poprawia wiazanie ciasta bezglutenowego)."
+        "tags": [
+          "bez glutenu",
+          "bez mleka"
+        ],
+        "servings": "4",
+        "time": 50,
+        "search": "kluski slaskie bez glutenu bez mleka ziemniaki: 1000 g (najlepiej typu maczystego, np. bryza, tajfun). woda: 600 g (do gotowania). sol: 1 lyzeczka. skrobia ziemniaczana: ilosc odpowiadajaca ¼ objetosci ugotowanych ziemniakow (ok. 150–200 g). sol: ½ lyzeczki. jajko: 1 sztuka (opcjonalnie – poprawia wiazanie ciasta bezglutenowego)."
       },
       {
         "title": "Kotleciki z indyka i cukinii",
         "path": "przepisy/Obiadowe/Kotleciki z indyka i cukinii.md",
         "image": "https://i.ibb.co/xSXwB6tK/1771794311283.png",
-        "search": "kotleciki z indyka i cukinii mielone mieso z indyka: 500 g (najlepiej z udzca, jest bardziej soczyste) cukinia: 1 srednia sztuka jajko: 1 sztuka maka ryzowa lub ugotowana kasza jaglana: 3-4 czubate lyzki (zastepuje bulke tarta – wiaze mase i jest calkowicie bezglutenowa) przyprawy: sol, 1 lyzeczka slodkiej papryki, odrobina pieprzu, 1 lyzeczka suszonego oregano. oliwa z oliwek: 2 lyzki do podsmazenia. passata pomidorowa (przecier): 1 butelka (ok. 500-700 g) czosnek: 1 zabek swieza bazylia: mala garsc makaron bezglutenowy: np. kukurydziany lub ryzowy (swiderki lub rurki)."
+        "tags": [
+          "bez glutenu"
+        ],
+        "amount": "ok. 12-15 małych kotlecików",
+        "time": 35,
+        "search": "kotleciki z indyka i cukinii bez glutenu mielone mieso z indyka: 500 g (najlepiej z udzca, jest bardziej soczyste) cukinia: 1 srednia sztuka jajko: 1 sztuka maka ryzowa lub ugotowana kasza jaglana: 3-4 czubate lyzki (zastepuje bulke tarta – wiaze mase i jest calkowicie bezglutenowa) przyprawy: sol, 1 lyzeczka slodkiej papryki, odrobina pieprzu, 1 lyzeczka suszonego oregano. oliwa z oliwek: 2 lyzki do podsmazenia. passata pomidorowa (przecier): 1 butelka (ok. 500-700 g) czosnek: 1 zabek swieza bazylia: mala garsc makaron bezglutenowy: np. kukurydziany lub ryzowy (swiderki lub rurki)."
       },
       {
         "title": "Kotlety mielone",
@@ -269,13 +341,22 @@
         "title": "Królik w sosie z buałych warzyw",
         "path": "przepisy/Obiadowe/Królik w sosie z buałych warzyw.md",
         "image": "https://i.ibb.co/FbSPX8qQ/1773405466861.png",
-        "search": "krolik w sosie z bualych warzyw krolik: ok. 800 g – 1 kg (najlepiej sprawdza sie gotowe elementy: skoki/udka lub comber. sa najbardziej miesiste). biala czesc pora: 1 duza sztuka korzen pietruszki: 2 srednie sztuki seler korzeniowy: 1/4 malej glowki czosnek: 1 zabek bulion: ok. 500-700 ml (warzywny lub drobiowy – bardzo wazne: upewnij sie, ze nie zawiera glutenu ani skrobi kukurydzianej! najlepiej uzyc domowego rosolu). tluszcz: 2 lyzki dobrego oleju rzepakowego lub oliwy z oliwek (do podsmazenia). przyprawy: 2 liscie laurowe, 3 ziarna ziela angielskiego, galazka swiezego tymianku (opcjonalnie), sol. 1-2 lyzki gestego mleczka kokosowego z puszki (sprawdz sklad – tylko kokos i woda, bez stabilizatorow i skrobi kukurydzianej). ugotowane ziemniaki biala kasza gryczana ryz (wszystkie te opcje sa naturalnie wolne od glutenu i kukurydzy)."
+        "tags": [
+          "bez glutenu"
+        ],
+        "amount": "Obiad dla całej rodziny",
+        "time": 110,
+        "search": "krolik w sosie z bualych warzyw bez glutenu krolik: ok. 800 g – 1 kg (najlepiej sprawdza sie gotowe elementy: skoki/udka lub comber. sa najbardziej miesiste). biala czesc pora: 1 duza sztuka korzen pietruszki: 2 srednie sztuki seler korzeniowy: 1/4 malej glowki czosnek: 1 zabek bulion: ok. 500-700 ml (warzywny lub drobiowy – bardzo wazne: upewnij sie, ze nie zawiera glutenu ani skrobi kukurydzianej! najlepiej uzyc domowego rosolu). tluszcz: 2 lyzki dobrego oleju rzepakowego lub oliwy z oliwek (do podsmazenia). przyprawy: 2 liscie laurowe, 3 ziarna ziela angielskiego, galazka swiezego tymianku (opcjonalnie), sol. 1-2 lyzki gestego mleczka kokosowego z puszki (sprawdz sklad – tylko kokos i woda, bez stabilizatorow i skrobi kukurydzianej). ugotowane ziemniaki biala kasza gryczana ryz (wszystkie te opcje sa naturalnie wolne od glutenu i kukurydzy)."
       },
       {
         "title": "Kruche Paszteciki z Czerwoną Soczewicą (Pieczone)",
         "path": "przepisy/Obiadowe/Kruche Paszteciki z Czerwoną Soczewicą (Pieczone).md",
         "image": "https://i.ibb.co/hRDpjNnP/1766307543859.png",
-        "search": "kruche paszteciki z czerwona soczewica (pieczone) 150 g maki ryzowej (ok. 1 pelna szklanka) 80 g maki ziemniaczanej (ok. ½ szklanki) – wazne: sprawdz czy nie ma sladowych ilosci glutenu/kukurydzy 70 g maki gryczanej lub owsianej bezglutenowej (ok. ½ szklanki) 100 ml oleju rzepakowego (niecale pol szklanki) ok. 120 ml bardzo cieplej wody (ok. pol szklanki – wlewac stopniowo) ½ lyzeczki soli 200 g czerwonej soczewicy (ok. 1 szklanka) 1 duza cebula 2 lyzki oleju do smazenia 1 plaska lyzeczka soli, 1 lyzeczka majeranku (majeranek swietnie pasuje do czerwonej soczewicy), szczypta pieprzu."
+        "tags": [
+          "bez glutenu"
+        ],
+        "amount": "ok. 20–25 małych pasztecików",
+        "search": "kruche paszteciki z czerwona soczewica (pieczone) bez glutenu 150 g maki ryzowej (ok. 1 pelna szklanka) 80 g maki ziemniaczanej (ok. ½ szklanki) – wazne: sprawdz czy nie ma sladowych ilosci glutenu/kukurydzy 70 g maki gryczanej lub owsianej bezglutenowej (ok. ½ szklanki) 100 ml oleju rzepakowego (niecale pol szklanki) ok. 120 ml bardzo cieplej wody (ok. pol szklanki – wlewac stopniowo) ½ lyzeczki soli 200 g czerwonej soczewicy (ok. 1 szklanka) 1 duza cebula 2 lyzki oleju do smazenia 1 plaska lyzeczka soli, 1 lyzeczka majeranku (majeranek swietnie pasuje do czerwonej soczewicy), szczypta pieprzu."
       },
       {
         "title": "Kurczak pałki w musztardzie",
@@ -320,6 +401,7 @@
       {
         "title": "Makaron z krewetkami",
         "path": "przepisy/Obiadowe/Makaron z krewetkami.md",
+        "servings": "2",
         "search": "makaron z krewetkami 2 porcje, po 600 kcal 200 g mrozonych krewetek 125 g makaronu np. tagliatelle 1 lyzka oliwy extra vergine 1/3 cebuli 1/2 lyzki masla 1/2 lyzeczki suszonego oregano 2 zabki czosnku 6 pomidorkow koktajlowych 2 lyzki posiekanej natki pietruszki 125 ml smietanki 30%"
       },
       {
@@ -336,7 +418,12 @@
         "title": "Marokański gulasz z ciecierzycy i batatów",
         "path": "przepisy/Obiadowe/Marokański gulasz z ciecierzycy i batatów.md",
         "image": "https://i.ibb.co/Y4yCfDXT/1771794488646.png",
-        "search": "marokanski gulasz z ciecierzycy i batatow ciecierzyca w puszce lub sloiku: 1 opakowanie (ok. 400 g) bataty (slodkie ziemniaki): 2 srednie sztuki pomidory krojone w puszce: 1 puszka (400 g) cebula: 1 sztuka czosnek: 2 zabki bulion warzywny (bezglutenowy) lub woda: ok. 1 szklanka kumin (kmin rzymski): 1 plaska lyzeczka cynamon: 1/3 lyzeczki slodka papryka: 1 lyzeczka sol do smaku. oliwa z oliwek: 2 lyzki kasza gryczana biala (niepalona) lub komosa ryzowa (quinoa): ok. 150 g. obydwie opcje sa naturalnie bezglutenowe i bardzo odzywcze."
+        "tags": [
+          "bez glutenu"
+        ],
+        "amount": "Obiad na 2 dni",
+        "time": 30,
+        "search": "marokanski gulasz z ciecierzycy i batatow bez glutenu ciecierzyca w puszce lub sloiku: 1 opakowanie (ok. 400 g) bataty (slodkie ziemniaki): 2 srednie sztuki pomidory krojone w puszce: 1 puszka (400 g) cebula: 1 sztuka czosnek: 2 zabki bulion warzywny (bezglutenowy) lub woda: ok. 1 szklanka kumin (kmin rzymski): 1 plaska lyzeczka cynamon: 1/3 lyzeczki slodka papryka: 1 lyzeczka sol do smaku. oliwa z oliwek: 2 lyzki kasza gryczana biala (niepalona) lub komosa ryzowa (quinoa): ok. 150 g. obydwie opcje sa naturalnie bezglutenowe i bardzo odzywcze."
       },
       {
         "title": "Mintaj pieczony",
@@ -353,12 +440,19 @@
         "title": "Nowoorleańskie Gumbo",
         "path": "przepisy/Obiadowe/Nowoorleańskie Gumbo.md",
         "image": "https://i.ibb.co/ds32Qj7Q/1773688733924.png",
-        "search": "nowoorleanskie gumbo maka ryzowa (pelnoziarnista lub biala): 1/2 szklanki. olej rzepakowy lub oliwa: 1/2 szklanki. cebula: 1 duza, posiekana. zielona papryka: 1 duza, posiekana. seler naciowy: 3 lodygi, posiekane. czosnek: 3 zabki, przecisniete. udka z kurczaka (bez kosci i skory): ok. 600 g, pokrojone w kostke. kielbasa (np. wiejska lub chorizo): ok. 300 g (koniecznie sprawdz sklad pod katem glutenu i skrobi kukurydzianej!). okra: 200 g (swieza lub mrozona) – naturalnie zageszcza zupe, zastepuje skrobie. bulion drobiowy: ok. 1,5 litra (domowy, bez sztucznych dodatkow). przyprawa kreolska: sol, pieprz cayenne, wedzona papryka, suszony tymianek, lisc laurowy. ugotowany bialy ryz."
+        "tags": [
+          "bez glutenu",
+          "zupa"
+        ],
+        "amount": "Duży garnek dla całej rodziny",
+        "time": 120,
+        "search": "nowoorleanskie gumbo bez glutenu zupa maka ryzowa (pelnoziarnista lub biala): 1/2 szklanki. olej rzepakowy lub oliwa: 1/2 szklanki. cebula: 1 duza, posiekana. zielona papryka: 1 duza, posiekana. seler naciowy: 3 lodygi, posiekane. czosnek: 3 zabki, przecisniete. udka z kurczaka (bez kosci i skory): ok. 600 g, pokrojone w kostke. kielbasa (np. wiejska lub chorizo): ok. 300 g (koniecznie sprawdz sklad pod katem glutenu i skrobi kukurydzianej!). okra: 200 g (swieza lub mrozona) – naturalnie zageszcza zupe, zastepuje skrobie. bulion drobiowy: ok. 1,5 litra (domowy, bez sztucznych dodatkow). przyprawa kreolska: sol, pieprz cayenne, wedzona papryka, suszony tymianek, lisc laurowy. ugotowany bialy ryz."
       },
       {
         "title": "One-pot makaron z sosem z dyni i kurczakiem",
         "path": "przepisy/Obiadowe/One-pot makaron z sosem z dyni i kurczakiem.md",
         "image": "https://i.ibb.co/nq7qxp3r/1770919641727.png",
+        "time": 25,
         "search": "one-pot makaron z sosem z dyni i kurczakiem 500g piersi z kurczaka 1 puszka puree z dyni 2 szklanki bulionu 100-150 ml mleczka kokosowego (reszta z puszki po pulpetach) 2 zabki czosnku (przecisniete) 2 garscie swiezego szpinaku makaron (oddzielnie pszenny i bezglutenowy)"
       },
       {
@@ -370,13 +464,19 @@
         "title": "Pieczone udka z kurczaka w cytrynie i tymianku z batatami",
         "path": "przepisy/Obiadowe/Pieczone udka z kurczaka w cytrynie i tymianku z batatami.md",
         "image": "https://i.ibb.co/yFRwFyt3/1770545263855.png",
+        "amount": "Obiad na 2 dni",
+        "time": 60,
         "search": "pieczone udka z kurczaka w cytrynie i tymianku z batatami bataty (slodkie ziemniaki): 2–3 duze sztuki (ok. 600–800 g) marchew: 3–4 srednie sztuki cytryna: 1 duza sztuka (najlepiej ekologiczna, bo uzyjemy skorki) czosnek: 1 glowka (uzyjemy kilku zabkow) swiezy tymianek: 1 doniczka lub peczek (mozna zastapic suszonym – 2 lyzki) czerwona cebula: 2 sztuki (opcjonalnie, dla slodyczy) udka z kurczaka (cwiartki) lub podudzia: ok. 1 kg (lub 4-6 sztuk, w zaleznosci od wielkosci rodziny) oliwa z oliwek: ok. 5–6 lyzek sol pieprz czarny slodka papryka (mielona): 1 lyzeczka"
       },
       {
         "title": "Pizza neapolitańska",
         "path": "przepisy/Obiadowe/Pizza neapolitańska.md",
         "image": "https://i.ibb.co/VW94frcg/1759060063346-4773f6fc-21bc-4ef2-b918-347ae8ec5c3a.png",
-        "search": "pizza neapolitanska 500g maki \"00\" (wazna jest typowa wloska maka 00, np. caputo pizzeria) 325ml wody (temp. pokojowa, ok. 20-22°c) 15g soli morskiej 1g swiezych drozdzy (lub 0.3g suszonych) - wazne! mala ilosc drozdzy to klucz do powolnego dojrzewania ciasta 1 lyzka oliwy z oliwek extra virgin (opcjonalnie) 400g krojonych pomidorow 1 lyzeczka soli morskiej 1/2 lyzeczki suszonego oregano 1 zabek czosnku, obrany i bez czastki (opcjonalnie) 1 lyzka oliwy z oliwek extra virgin mozzarella ok. 250g swieza bazylia oregano oliwa z oliwek extra virgin do skropienia"
+        "tags": [
+          "Thermomix"
+        ],
+        "amount": "na 2 pizze ok. 25 cm",
+        "search": "pizza neapolitanska thermomix 500g maki \"00\" (wazna jest typowa wloska maka 00, np. caputo pizzeria) 325ml wody (temp. pokojowa, ok. 20-22°c) 15g soli morskiej 1g swiezych drozdzy (lub 0.3g suszonych) - wazne! mala ilosc drozdzy to klucz do powolnego dojrzewania ciasta 1 lyzka oliwy z oliwek extra virgin (opcjonalnie) 400g krojonych pomidorow 1 lyzeczka soli morskiej 1/2 lyzeczki suszonego oregano 1 zabek czosnku, obrany i bez czastki (opcjonalnie) 1 lyzka oliwy z oliwek extra virgin mozzarella ok. 250g swieza bazylia oregano oliwa z oliwek extra virgin do skropienia"
       },
       {
         "title": "Placki ziemniaczane z tzatziki",
@@ -421,7 +521,12 @@
         "title": "Red Beans and Rice",
         "path": "przepisy/Obiadowe/Red Beans and Rice.md",
         "image": "https://i.ibb.co/6RyNmwQC/1773688424761.png",
-        "search": "red beans and rice czerwona fasola (sucha): 500 g (nalezy ja namoczyc na noc w zimnej wodzie). 1 duza cebula 1 zielona papryka 2 lodygi selera naciowego (wszystko drobno posiekane). czosnek: 3-4 zabki, posiekane. wedzona kielbasa (np. wiejska): ok. 300-400 g wedzona kosc z szynki lub wedzone zeberko: ok. 200-300 g (dla glebokiego, dymnego aromatu). tluszcz: 2 lyzki oleju rzepakowego lub smalcu (tradycyjny wybor, wolny od nabialu i kukurydzy). bulion lub woda: ok. 1,5–2 litry (jesli uzywasz bulionu, upewnij sie, ze jest domowy lub bezglutenowy/bez kukurydzy). liscie laurowe: 2 sztuki. tymianek: 1 lyzeczka suszonego (lub galazka swiezego). papryka wedzona i pieprz cayenne: do smaku (ostroznie z cayenne!). sol i swiezo mielony pieprz. ryz bialy: dlugoziarnisty (ugotowany na sypko). szczypiorek: drobno posiekany do posypania."
+        "tags": [
+          "bez glutenu"
+        ],
+        "amount": "Obiad dla całej rodziny",
+        "time": 135,
+        "search": "red beans and rice bez glutenu czerwona fasola (sucha): 500 g (nalezy ja namoczyc na noc w zimnej wodzie). 1 duza cebula 1 zielona papryka 2 lodygi selera naciowego (wszystko drobno posiekane). czosnek: 3-4 zabki, posiekane. wedzona kielbasa (np. wiejska): ok. 300-400 g wedzona kosc z szynki lub wedzone zeberko: ok. 200-300 g (dla glebokiego, dymnego aromatu). tluszcz: 2 lyzki oleju rzepakowego lub smalcu (tradycyjny wybor, wolny od nabialu i kukurydzy). bulion lub woda: ok. 1,5–2 litry (jesli uzywasz bulionu, upewnij sie, ze jest domowy lub bezglutenowy/bez kukurydzy). liscie laurowe: 2 sztuki. tymianek: 1 lyzeczka suszonego (lub galazka swiezego). papryka wedzona i pieprz cayenne: do smaku (ostroznie z cayenne!). sol i swiezo mielony pieprz. ryz bialy: dlugoziarnisty (ugotowany na sypko). szczypiorek: drobno posiekany do posypania."
       },
       {
         "title": "Risotto z kurczakiem",
@@ -432,6 +537,7 @@
         "title": "Roladki z Indyka z Morelą (Danie Główne)",
         "path": "przepisy/Obiadowe/Roladki z Indyka z Morelą (Danie Główne).md",
         "image": "https://i.ibb.co/FkbTntVG/1765518666072.png",
+        "servings": "4",
         "search": "roladki z indyka z morela (danie glowne) 500 g piersi z indyka (ok. 4-5 sznycli) ok. 10–12 sztuk suszonych moreli (najlepiej niesiarkowanych – ciemnych) opcjonalnie: 1 ugotowana marchewka w slupkach 2 lyzki oleju szklanka wody lub bulionu warzywnego sol, majeranek. 1 lyzeczka maki ziemniaczanej 2 lyzki zimnej wody."
       },
       {
@@ -455,6 +561,7 @@
         "title": "Skandynawskie pulpeciki z indyka w jasnym sosie koperkowym",
         "path": "przepisy/Obiadowe/Skandynawskie pulpeciki z indyka w jasnym sosie koperkowym.md",
         "image": "https://i.ibb.co/3540PHrj/1770917074646.png",
+        "time": 30,
         "search": "skandynawskie pulpeciki z indyka w jasnym sosie koperkowym 500g mielonego indyka 1 mala cebula (starta na tarce lub bardzo drobno posiekana) 1 jajko 3-4 lyzki bulki tartej (dla alergika: bezglutenowej lub ugotowanej kaszy jaglanej) sol, pieprz 500 ml bulionu 150 ml mleczka kokosowego (lub smietanki roslinnej) peczek koperku 1 lyzeczka maki ziemniaczanej."
       },
       {
@@ -472,12 +579,17 @@
         "title": "Uszka z Indykiem (Do barszczu)",
         "path": "przepisy/Obiadowe/Uszka z Indykiem (Do barszczu).md",
         "image": "https://i.ibb.co/QF9XTyKL/1765518909301.png",
-        "search": "uszka z indykiem (do barszczu) 160 g maki ryzowej (1 szklanka z lekkim czubkiem) 90 g maki ziemniaczanej (½ szklanki z lekkim czubkiem) 1 jajko (rozmiar m lub l) 1 lyzka oleju ok. 125–150 ml wrzatku (ok. ½ – ⅔ szklanki) szczypta soli ok. 300 g ugotowanego miesa z indyka (np. udziec lub piers z rosolu/wywaru) 1 srednia ugotowana marchewka 1 lyzeczka posiekanego swiezego koperku sol do smaku"
+        "tags": [
+          "bez glutenu"
+        ],
+        "amount": "ok. 30–40 małych uszek/pierożków",
+        "search": "uszka z indykiem (do barszczu) bez glutenu 160 g maki ryzowej (1 szklanka z lekkim czubkiem) 90 g maki ziemniaczanej (½ szklanki z lekkim czubkiem) 1 jajko (rozmiar m lub l) 1 lyzka oleju ok. 125–150 ml wrzatku (ok. ½ – ⅔ szklanki) szczypta soli ok. 300 g ugotowanego miesa z indyka (np. udziec lub piers z rosolu/wywaru) 1 srednia ugotowana marchewka 1 lyzeczka posiekanego swiezego koperku sol do smaku"
       },
       {
         "title": "Żeberka w marynacie pomidorowo-miodowej",
         "path": "przepisy/Obiadowe/Żeberka w marynacie pomidorowo-miodowej.md",
         "image": "https://i.ibb.co/k6zJ1rZQ/1765617679288.png",
+        "amount": "na 2 dni dla 3 osób",
         "search": "zeberka w marynacie pomidorowo-miodowej 1,5 – 1,8 kg zeberek 200 ml passaty pomidorowej (przecieru w kartoniku, sklad: tylko pomidory) 3 lyzki miodu lub syropu klonowego 4 lyzki oleju 2 zabki czosnku (przecisniete) 2 lyzeczki papryki slodkiej 1 lyzeczka soli"
       },
       {
@@ -489,18 +601,29 @@
         "title": "Zupa dyniowa",
         "path": "przepisy/Obiadowe/Zupa dyniowa.md",
         "image": "https://cdn.aniagotuje.com/pictures/articles/2024/09/67407508-v-1500x1500.jpg",
-        "search": "zupa dyniowa swieza dynia - np. pizmowa lub prowansalska 1 kg ziemniaki 2 sztuki - 400 g cebula 1 sztuka - okolo 200 g czosnek 2 zabki woda lub bulion warzywny 500 ml smietanka 30 % 100 ml maslo klarowane 2 lyzki - 40 g sol 1 plaska lyzeczka pieprz i przyprawa curry po pol plaskiej lyzeczki"
+        "tags": [
+          "zupa"
+        ],
+        "search": "zupa dyniowa zupa swieza dynia - np. pizmowa lub prowansalska 1 kg ziemniaki 2 sztuki - 400 g cebula 1 sztuka - okolo 200 g czosnek 2 zabki woda lub bulion warzywny 500 ml smietanka 30 % 100 ml maslo klarowane 2 lyzki - 40 g sol 1 plaska lyzeczka pieprz i przyprawa curry po pol plaskiej lyzeczki"
       },
       {
         "title": "Żurek",
         "path": "przepisy/Obiadowe/Żurek.md",
-        "search": "zurek 1,5 litra bulionu miesnego 200-400 g boczku 500 g surowej kielbasy 500 ml zuru (zurku, zakwasu) z butelki 2 lyzki suszonego majeranku 1 zabek czosnku 6 lyzek smietanki 18% lub 30% (do zup i sosow)"
+        "tags": [
+          "zupa"
+        ],
+        "search": "zurek zupa 1,5 litra bulionu miesnego 200-400 g boczku 500 g surowej kielbasy 500 ml zuru (zurku, zakwasu) z butelki 2 lyzki suszonego majeranku 1 zabek czosnku 6 lyzek smietanki 18% lub 30% (do zup i sosow)"
       },
       {
         "title": "Żurek bez glutenu",
         "path": "przepisy/Obiadowe/Żurek bez glutenu.md",
         "image": "https://i.ibb.co/PsNw4PTp/1771795214731.png",
-        "search": "zurek bez glutenu 5–6 lyzek maki gryczanej (lub gotowej mieszanki mak bezglutenowych na chleb). 500 ml przegotowanej, letniej wody. 3 zabki czosnku (lekko rozgniecione). 3 liscie laurowe, kilka ziaren ziela angielskiego. szklany sloik i gaza. wywar: 1,5–2 litry bulionu warzywnego lub wywaru na wedzonce (zeberka wedzone/boczek). uwaga: sprawdz, czy wedzonka nie zawiera glutenu/laktozy w skladzie przypraw. wkladka miesna: 3–4 laski bialej kielbasy parzonej (koniecznie sprawdz sklad – tanie kielbasy czesto maja dodatek bulki tartej lub blonnika pszennego; szukaj certyfikowanych bezglutenowych). boczek: 150 g wedzonego boczku (pokrojony w kostke). warzywa: 1 cebula, 3–4 ziemniaki. zakwas: caly zakwas przygotowany wczesniej (ok. 0,5 litra). przyprawy: majeranek (duzo!), chrzan tarty (sprawdz sklad, czy nie ma mleka w proszku), sol, pieprz, 2 zabki czosnku. do zabielenia (zamiast smietany): smietanka roslinna (np. sojowa, owsiana bezglutenowa) lub po prostu maka gryczana rozrobiona z woda."
+        "tags": [
+          "bez glutenu",
+          "zupa",
+          "bez mleka"
+        ],
+        "search": "zurek bez glutenu bez glutenu zupa bez mleka 5–6 lyzek maki gryczanej (lub gotowej mieszanki mak bezglutenowych na chleb). 500 ml przegotowanej, letniej wody. 3 zabki czosnku (lekko rozgniecione). 3 liscie laurowe, kilka ziaren ziela angielskiego. szklany sloik i gaza. wywar: 1,5–2 litry bulionu warzywnego lub wywaru na wedzonce (zeberka wedzone/boczek). uwaga: sprawdz, czy wedzonka nie zawiera glutenu/laktozy w skladzie przypraw. wkladka miesna: 3–4 laski bialej kielbasy parzonej (koniecznie sprawdz sklad – tanie kielbasy czesto maja dodatek bulki tartej lub blonnika pszennego; szukaj certyfikowanych bezglutenowych). boczek: 150 g wedzonego boczku (pokrojony w kostke). warzywa: 1 cebula, 3–4 ziemniaki. zakwas: caly zakwas przygotowany wczesniej (ok. 0,5 litra). przyprawy: majeranek (duzo!), chrzan tarty (sprawdz sklad, czy nie ma mleka w proszku), sol, pieprz, 2 zabki czosnku. do zabielenia (zamiast smietany): smietanka roslinna (np. sojowa, owsiana bezglutenowa) lub po prostu maka gryczana rozrobiona z woda."
       }
     ]
   },
@@ -549,7 +672,10 @@
       {
         "title": "Racuchy z jabłkami (bez mleka)",
         "path": "przepisy/Śniadaniowe/Racuchy z jabłkami (bez mleka).md",
-        "search": "racuchy z jablkami (bez mleka) 0,5 kg maki (np. orkiszowej) 2 jajka 1 szklanki wody (250 ml) 1 kg jablek lyzeczka proszku do pieczenia do smazenia olej kokosowy lub smalec (opcjonalnie) cukier puder do posypania (opcjonalnie) cynamon"
+        "tags": [
+          "bez mleka"
+        ],
+        "search": "racuchy z jablkami (bez mleka) bez mleka 0,5 kg maki (np. orkiszowej) 2 jajka 1 szklanki wody (250 ml) 1 kg jablek lyzeczka proszku do pieczenia do smazenia olej kokosowy lub smalec (opcjonalnie) cukier puder do posypania (opcjonalnie) cynamon"
       }
     ]
   }

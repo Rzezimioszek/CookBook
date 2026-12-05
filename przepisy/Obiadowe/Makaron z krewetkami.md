@@ -1,3 +1,6 @@
+---
+porcje: 2
+---
 # Składniki
  - 2 PORCJE, PO 600 KCAL
  - 200 g mrożonych krewetek

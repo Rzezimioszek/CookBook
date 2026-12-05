@@ -1,3 +1,6 @@
+---
+tagi: [zupa]
+---
 # Składniki
  - 1,5 litra bulionu mięsnego
  - 200-400 g boczku

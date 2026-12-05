@@ -1,3 +1,8 @@
+---
+tagi: [bez glutenu]
+ilosc: Obiad dla całej rodziny
+czas: 135
+---
 ![danie](https://i.ibb.co/6RyNmwQC/1773688424761.png)
 To danie to absolutna klasyka Nowego Orleanu – tradycyjnie podawane w poniedziałki. Dzięki naturalnym właściwościom fasoli, która po rozgnieceniu tworzy kremową teksturę, nie potrzebujemy żadnych zagęstników zawierających gluten czy kukurydzę.
 

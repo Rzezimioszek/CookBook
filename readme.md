@@ -22,10 +22,19 @@ Po każdej zmianie w `przepisy/` akcja *Aktualizacja Listy Przepisów* przebudow
 tytul: Żurek bez glutenu
 zdjecie: https://example.com/zurek.jpg
 tagi: [bez glutenu, zupa]
-porcje: 4
-czas: 60
+porcje: 4            # liczba lub zakres, np. 4-6
+ilosc: 12 sztuk      # zamiast porcji, gdy to nie porcje
+czas: 60             # minuty
 zrodlo: https://example.com/przepis
 ---
 ```
 
+Brakujące `czas`, `porcje`, `ilosc` i część tagów można uzupełnić automatycznie na podstawie treści przepisów:
+
+```bash
+python3 .github/scripts/uzupelnij_metadane.py           # podgląd
+python3 .github/scripts/uzupelnij_metadane.py --zapisz  # zapis
+```
+
 Tagi pojawiają się jako filtry w panelu wyszukiwania. Wyszukiwarka przeszukuje tytuły, tagi i składniki, także bez polskich znaków.
+

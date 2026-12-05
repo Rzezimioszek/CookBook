@@ -8,6 +8,8 @@ const BRANCH = 'main';
 const GITHUB = `https://github.com/${REPO}`;
 const FALLBACK_IMAGE = 'dish.jpeg';
 const DESKTOP_QUERY = window.matchMedia('(min-width: 1100px)');
+const QUICK_TAG = '⏱ do 30 min';   // filtr wirtualny - po polu `time`, nie po tagach
+const QUICK_MINUTES = 30;
 
 // --- Stan ---
 let categories = [];        // [{category, recipes:[...]}] z recipes.json
@@ -159,8 +161,9 @@ async function loadRecipe(recipe, { push = true } = {}) {
 
 function renderRecipeMeta(recipe) {
     const items = [];
-    if (recipe.time) items.push(el('span', { textContent: `⏱ ${recipe.time} min` }));
-    if (recipe.servings) items.push(el('span', { textContent: `🍽 ${recipe.servings} porcje` }));
+    if (recipe.time) items.push(el('span', { textContent: `⏱ ${formatMinutes(recipe.time)}` }));
+    if (recipe.servings) items.push(el('span', { textContent: `🍽 ${recipe.servings} ${portionWord(recipe.servings)}` }));
+    else if (recipe.amount) items.push(el('span', { textContent: `🍽 ${recipe.amount}` }));
     (recipe.tags || []).forEach(tag => items.push(el('button', {
         className: 'tag', textContent: tag, type: 'button',
         onclick: () => { setTag(tag); sidePanel.classList.add('open'); },
@@ -276,9 +279,15 @@ function filteredCategories() {
     return categories.map(c => ({
         category: c.category,
         recipes: c.recipes.filter(r =>
-            (!activeTag || (r.tags || []).includes(activeTag)) &&
+            matchesTag(r) &&
             words.every(w => (r.search || normalize(r.title)).includes(w))),
     })).filter(c => c.recipes.length > 0);
+}
+
+function matchesTag(recipe) {
+    if (!activeTag) return true;
+    if (activeTag === QUICK_TAG) return recipe.time > 0 && recipe.time <= QUICK_MINUTES;
+    return (recipe.tags || []).includes(activeTag);
 }
 
 function renderRecipeList() {
@@ -300,6 +309,7 @@ function renderRecipeList() {
 
 function renderTagFilter() {
     const tags = [...new Set(allRecipes.flatMap(r => r.tags || []))].sort((a, b) => a.localeCompare(b, 'pl'));
+    if (allRecipes.some(r => r.time > 0 && r.time <= QUICK_MINUTES)) tags.unshift(QUICK_TAG);
     tagFilter.hidden = tags.length === 0;
     tagFilter.replaceChildren(...tags.map(tag => el('button', {
         type: 'button', className: `tag${tag === activeTag ? ' active' : ''}`, textContent: tag,

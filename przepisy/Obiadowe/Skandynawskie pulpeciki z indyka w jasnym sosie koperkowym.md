@@ -1,3 +1,6 @@
+---
+czas: 30
+---
 ![danie](https://i.ibb.co/3540PHrj/1770917074646.png)
 Delikatne, gotowane w sosie (zamiast smażenia), co czyni je lekkostrawnymi dla 2-latka.
 Czas przygotowania: 30 min

@@ -11,8 +11,9 @@ Każdy plik może (nie musi) zaczynać się od nagłówka z metadanymi:
     tytul: Żurek bez glutenu
     zdjecie: https://example.com/zurek.jpg
     tagi: [bez glutenu, zupa]
-    porcje: 4
-    czas: 60
+    porcje: 4                 # liczba lub zakres, np. 4-6
+    ilosc: 12 sztuk           # gdy to nie porcje (opcjonalnie)
+    czas: 60                  # minuty
     zrodlo: https://example.com/przepis
     ---
 
@@ -31,6 +32,7 @@ Wynik (recipes.json):
             "image": "https://...",
             "tags": ["bez glutenu"],
             "servings": "4",
+            "amount": "12 sztuk",
             "time": 60,
             "source": "https://...",
             "search": "zurek bez glutenu kielbasa ..."   # do wyszukiwania po składnikach
@@ -138,6 +140,7 @@ def build_recipe(file_path, filename):
         "image": image,
         "tags": tags,
         "servings": meta.get("porcje") or None,
+        "amount": meta.get("ilosc") or None,
         "time": to_int(meta.get("czas")),
         "source": meta.get("zrodlo") or meta.get("source") or None,
         "search": re.sub(r"\s+", " ", normalize(f"{title} {' '.join(tags)} {extract_ingredients_text(body)}")).strip(),

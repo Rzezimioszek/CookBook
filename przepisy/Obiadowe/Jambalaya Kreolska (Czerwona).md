@@ -1,3 +1,8 @@
+---
+tagi: [bez glutenu]
+porcje: 4-6
+czas: 60
+---
 ![danie](https://i.ibb.co/sJdLkZgc/1773689131260.png)
 Wersja z pomidorami, naturalnie bezglutenowa, o ile dopilnujesz jakości wędlin.
 Czas przygotowania: ok. 15 minut + 45 minut gotowania

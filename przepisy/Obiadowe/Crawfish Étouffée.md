@@ -1,3 +1,7 @@
+---
+porcje: 3-4
+czas: 40
+---
 ![danie](https://i.ibb.co/vx9GTrTG/1773689315627.png)
 (Duszone Raki lub Krewetki)
 Eleganckie, gęste danie, które w oryginale kocha masło. My użyjemy oliwy i opcjonalnie mleczka kokosowego dla aksamitnej tekstury.
