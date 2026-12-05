@@ -129,6 +129,9 @@ def build_recipe(file_path, filename):
     if not image:
         match = IMAGE_RE.search(body)
         image = match.group(1) if match else None
+    if image and not re.match(r"^(https?:)?//|^/", image):
+        # ścieżka względna do pliku .md (np. zdjecia/zurek.jpg) -> względna do katalogu aplikacji
+        image = os.path.relpath(os.path.join(os.path.dirname(file_path), image), ROOT).replace("\\", "/")
 
     tags = meta.get("tagi") or meta.get("tags") or []
     if isinstance(tags, str):

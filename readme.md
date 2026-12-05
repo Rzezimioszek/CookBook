@@ -38,3 +38,20 @@ python3 .github/scripts/uzupelnij_metadane.py --zapisz  # zapis
 
 Tagi pojawiają się jako filtry w panelu wyszukiwania. Wyszukiwarka przeszukuje tytuły, tagi i składniki, także bez polskich znaków.
 
+### Zdjęcia
+
+Zdjęcia wrzucone na **i.ibb.co** są automatycznie pobierane do repozytorium
+(`przepisy/<Kategoria>/zdjecia/`), zmniejszane do max 1200 px (JPEG), a link w przepisie
+jest podmieniany na ścieżkę względną. Robi to akcja *Aktualizacja Listy Przepisów* po każdej
+zmianie w `przepisy/` oraz co poniedziałek (ponowna próba dla zdjęć, których nie udało się pobrać).
+
+Ręcznie (zmniejszanie wymaga `pip install pillow`):
+
+```bash
+python3 .github/scripts/pobierz_zdjecia.py           # podgląd
+python3 .github/scripts/pobierz_zdjecia.py --zapisz  # pobranie
+```
+
+Zdjęcia z serwisów kulinarnych (np. aniagotuje.pl) zostają linkami – to cudze zdjęcia,
+a repozytorium jest publiczne. Nowe własne zdjęcie można też od razu dodać do folderu
+`zdjecia/` obok przepisu i wstawić jako `![opis](zdjecia/nazwa.jpg)`.

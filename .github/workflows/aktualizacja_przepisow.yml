@@ -1,14 +1,20 @@
 name: Aktualizacja Listy Przepisów
 
-# Kiedy ma się uruchomić ten proces?
 on:
   push:
     branches:
-      - main # Zmień na 'master', jeśli tak nazywa się Twoja główna gałąź
+      - main
     paths:
-      - 'przepisy/**'   # nowy / zmieniony / usunięty przepis
-      - 'to_json.py'    # zmiana generatora indeksu
-  workflow_dispatch:     # ręczne uruchomienie z zakładki Actions
+      - 'przepisy/**'                          # nowy / zmieniony / usunięty przepis
+      - 'to_json.py'                           # zmiana generatora indeksu
+      - '.github/scripts/pobierz_zdjecia.py'   # zmiana pobierania zdjęć
+  schedule:
+    - cron: '0 4 * * 1'   # co poniedziałek - ponowna próba dla zdjęć, których nie udało się pobrać
+  workflow_dispatch:       # ręczne uruchomienie z zakładki Actions
+
+concurrency:
+  group: aktualizacja-przepisow
+  cancel-in-progress: false
 
 jobs:
   aktualizuj:
@@ -23,19 +29,20 @@ jobs:
       - name: Instalacja Pythona
         uses: actions/setup-python@v5
         with:
-          python-version: '3.14' # Możesz zmienić na swoją wersję
+          python-version: '3.14'
 
-      # Odkomentuj poniższe 2 linijki, jeśli masz plik requirements.txt
-      # - name: Instalacja zależności
-      #   run: pip install -r requirements.txt
+      - name: Instalacja Pillow (zmniejszanie zdjęć)
+        run: pip install --quiet pillow
 
-      - name: Uruchomienie skryptu
-        # TUTAJ WPISZ NAZWĘ SWOJEGO SKRYPTU:
-        run: python to_json.py 
+      - name: Pobranie zdjęć z i.ibb.co do repozytorium
+        # Nieudane pobrania nie przerywają aktualizacji - zostają linkami do następnego razu.
+        run: python .github/scripts/pobierz_zdjecia.py --zapisz
+        timeout-minutes: 20
+
+      - name: Aktualizacja recipes.json
+        run: python to_json.py
 
       - name: Automatyczny Commit i Push
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Automatyczna aktualizacja bazy przepisów 🍳"
-          # Ta akcja wykryje, które pliki (np. index.html) skrypt zmienił 
-          # i sama wrzuci je na GitHuba.

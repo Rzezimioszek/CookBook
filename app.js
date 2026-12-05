@@ -175,9 +175,29 @@ function renderRecipeMeta(recipe) {
     recipeMeta.hidden = items.length === 0;
 }
 
+function formatMinutes(minutes) {
+    const h = Math.floor(minutes / 60), m = minutes % 60;
+    return h ? `${h} h${m ? ` ${m} min` : ''}` : `${m} min`;
+}
+
+// 1 porcja, 2–4 porcje, 5+ porcji (dla zakresu „4-6” decyduje ostatnia liczba)
+function portionWord(value) {
+    const n = parseInt(String(value).split(/[-–]/).pop(), 10);
+    if (n === 1) return 'porcja';
+    const last = n % 10, lastTwo = n % 100;
+    return last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14) ? 'porcje' : 'porcji';
+}
+
 function formatRecipeContent(html, recipe) {
     const doc = new DOMParser().parseFromString(html, 'text/html');
     let imageHtml = '', ingredients = '', preparation = '';
+
+    // Zdjęcia ze ścieżką względną (zdjecia/x.jpg) są względne do pliku .md, a nie do strony.
+    const baseDir = recipe.path.slice(0, recipe.path.lastIndexOf('/') + 1);
+    doc.querySelectorAll('img').forEach(img => {
+        const src = img.getAttribute('src') || '';
+        if (src && !/^([a-z]+:|\/|#)/i.test(src)) img.setAttribute('src', baseDir + src);
+    });
     let section = 0, hasIngredients = false;
 
     const ingredientsRe = /składniki|skladniki/i;
