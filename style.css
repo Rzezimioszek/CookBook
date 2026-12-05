@@ -247,6 +247,20 @@ details li a { text-decoration: none; color: var(--text); display: block; paddin
 }
 .recipe-meta a { color: var(--primary); }
 
+/* Mobile layout toggle (osobno / razem) */
+.layout-toggle {
+  display: inline-flex; margin: 0 0 1.25rem; padding: 3px; border-radius: 50px;
+  background: var(--gray-light); border: 1px solid var(--gray-medium);
+}
+.layout-toggle button {
+  font: inherit; font-size: 0.85rem; padding: 0.35rem 1rem; border: none; border-radius: 50px;
+  background: transparent; color: var(--text-secondary); cursor: pointer;
+}
+.layout-toggle button.active { background: var(--bg); color: var(--primary); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
+.section-ingredients, .section-preparation { scroll-margin-top: calc(var(--header-height) + 1rem); }
+@media (min-width: 1100px) { .layout-toggle { display: none; } }
+@media print { .layout-toggle { display: none !important; } }
+
 /* Drawers */
 .drawer h3 { margin-top: 2rem; }
 .drawer h3:first-of-type { margin-top: 0.5rem; }

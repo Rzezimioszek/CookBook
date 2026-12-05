@@ -14,6 +14,8 @@ let categories = [];        // [{category, recipes:[...]}] z recipes.json
 let allRecipes = [];        // płaska lista z polem `category`
 let current = null;         // aktualnie otwarty przepis
 let currentTab = 'ingredients';
+// Układ na telefonie: 'tabs' (składniki i przygotowanie osobno) lub 'combined' (razem, jedno pod drugim)
+let mobileLayout = localStorage.getItem('mobileLayout') === 'combined' ? 'combined' : 'tabs';
 let activeTag = null;
 let deferredInstallPrompt = null;
 
@@ -211,7 +213,7 @@ function showDockTabs(show) {
     tabIngredientsBtn.hidden = tabPreparationBtn.hidden = dockSeparator.hidden = !show;
 }
 
-function activateTab(target) {
+function activateTab(target, { scroll = false } = {}) {
     currentTab = target;
     const sI = $('tab-ingredients');
     const sP = $('tab-preparation');
@@ -220,9 +222,23 @@ function activateTab(target) {
     tabIngredientsBtn.classList.toggle('active', target === 'ingredients');
     tabPreparationBtn.classList.toggle('active', target === 'preparation');
 
-    const desktop = DESKTOP_QUERY.matches;
-    sI.hidden = !desktop && target !== 'ingredients';
-    sP.hidden = !desktop && target !== 'preparation';
+    const showBoth = DESKTOP_QUERY.matches || mobileLayout === 'combined';
+    sI.hidden = !showBoth && target !== 'ingredients';
+    sP.hidden = !showBoth && target !== 'preparation';
+
+    // W układzie „razem” przyciski zakładek przewijają do sekcji zamiast ją przełączać.
+    if (scroll && showBoth) (target === 'ingredients' ? sI : sP).scrollIntoView({ behavior: 'smooth' });
+}
+
+function setMobileLayout(layout) {
+    mobileLayout = layout;
+    localStorage.setItem('mobileLayout', layout);
+    document.querySelectorAll('#layoutToggle button').forEach(b => {
+        const on = b.dataset.layout === layout;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-checked', on);
+    });
+    activateTab(currentTab);
 }
 
 // --- Strona główna ---
@@ -472,8 +488,10 @@ function setupEventListeners() {
     $('addBtn').onclick = () => toggleDrawer('add');
     document.querySelectorAll('.drawer-close').forEach(b => b.onclick = closePanels);
 
-    tabIngredientsBtn.onclick = () => activateTab('ingredients');
-    tabPreparationBtn.onclick = () => activateTab('preparation');
+    tabIngredientsBtn.onclick = () => activateTab('ingredients', { scroll: true });
+    tabPreparationBtn.onclick = () => activateTab('preparation', { scroll: true });
+    document.querySelectorAll('#layoutToggle button').forEach(b => b.onclick = () => setMobileLayout(b.dataset.layout));
+    setMobileLayout(mobileLayout);
     DESKTOP_QUERY.addEventListener('change', () => activateTab(currentTab));
 
     $('exportPdfBtn').onclick = () => window.print();
