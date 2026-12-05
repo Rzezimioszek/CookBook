@@ -1,7 +1,7 @@
 ---
 ilosc: na 2 dni dla 3 osób
 ---
-![Żeberka](https://i.ibb.co/k6zJ1rZQ/1765617679288.png)
+![Żeberka](zdjecia/zeberka-w-marynacie-pomidorowo-miodowej.jpg)
 
 # Składniki (na 2 dni dla 3 osób)
 - 1,5 – 1,8 kg żeberek

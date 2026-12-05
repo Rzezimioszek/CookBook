@@ -2,7 +2,7 @@
 tagi: [bez glutenu]
 ilosc: ok. 20–25 małych pasztecików
 ---
-![paszteciki](https://i.ibb.co/hRDpjNnP/1766307543859.png)
+![paszteciki](zdjecia/kruche-paszteciki-z-czerwona-soczewica-pieczone.jpg)
 Ilość: ok. 20–25 małych pasztecików.
 # Skladniki
 ## Składniki na ciasto:

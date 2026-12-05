@@ -3,7 +3,7 @@ tagi: [bez glutenu, bez mleka]
 ilosc: Obiad na 2 dni
 czas: 30
 ---
-![Przepis](https://i.ibb.co/gZGCyvCg/1770058138227.png)
+![Przepis](zdjecia/curry-mango-z-kurczaka.jpg)
 [Źrodło: Gemini]
 # Skladniki
 ## Warzywa i Owoce:

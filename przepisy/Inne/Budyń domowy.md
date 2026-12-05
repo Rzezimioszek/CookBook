@@ -1,4 +1,4 @@
-![budyń](https://i.ibb.co/n8jytHQh/budyn-edited.jpg)
+![budyń](zdjecia/budyn-domowy.jpg)
 # Składniki
 - 1,5 szklanki mleka roślinnego (np. owsiane)
 - 0,5 szklanki wody

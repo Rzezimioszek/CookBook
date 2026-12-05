@@ -1,7 +1,7 @@
 ---
 ilosc: 18 babeczek
 ---
-![Babeczki](https://i.ibb.co/LDv5SNZL/gpt-image-1-Upi-ksz-to-zdj-cie.png)
+![Babeczki](zdjecia/babeczki-na-jogurcie.jpg)
 # Składniki (18 babeczek)
 - 1 mały jogurt w kubeczku (150g)
 - 3 kubeczki mąki

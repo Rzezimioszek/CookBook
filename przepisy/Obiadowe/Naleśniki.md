@@ -1,4 +1,4 @@
-![nalesniki](https://i.ibb.co/MxRTWyM0/1766315411893.png)
+![nalesniki](zdjecia/nalesniki.jpg)
 
 # Składniki
  - 1 pełna szklanka i 2 łyżki mąki - 230 g

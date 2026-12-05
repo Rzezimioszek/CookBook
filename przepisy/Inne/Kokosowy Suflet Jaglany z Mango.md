@@ -1,7 +1,7 @@
 ---
 tagi: [bez glutenu, bez mleka, Thermomix]
 ---
-![suflet](https://i.ibb.co/Kj9FqXFd/1771883413453.png)
+![suflet](zdjecia/kokosowy-suflet-jaglany-z-mango.jpg)
 Danie lekkostrawne, bez glutenu, nabiału, kukurydzy i soi.
 # Składniki
 - 10 łyżek płatków jaglanych: Baza dania, która po ugotowaniu stanie się kremowa.

@@ -3,7 +3,7 @@ tagi: [bez glutenu, zupa]
 ilosc: Duży garnek dla całej rodziny
 czas: 120
 ---
-![danie](https://i.ibb.co/ds32Qj7Q/1773688733924.png)
+![danie](zdjecia/nowoorleanskie-gumbo.jpg)
 To danie opiera się na ciemnej zasmażce. Zamiast mąki pszennej użyjemy mąki ryżowej, która świetnie brązowieje.
 Czas przygotowania: ok. 30 minut + ok. 1,5–2 godziny gotowania
 Ilość: Duży garnek dla całej rodziny

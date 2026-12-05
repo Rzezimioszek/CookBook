@@ -1,7 +1,7 @@
 ---
 tagi: [bez glutenu, Thermomix]
 ---
-![Chleb](https://i.ibb.co/bR6S9LS5/1774086323000.png)
+![Chleb](zdjecia/chleb-bezglutenowy-na-zakwasie.jpg)
 Proces jest dwudniowy – pierwszego dnia przygotowujesz zaczyn, a drugiego pieczesz chleb.
 # Składniki
 ## Zaczyn owsiano-ryżowy (Dzień 1.):

@@ -3,7 +3,7 @@ tagi: [bez glutenu]
 ilosc: 12 sztuk
 czas: 710
 ---
-![danie](https://i.ibb.co/TDVdByzr/1775974473591.png)
+![danie](zdjecia/bulki-na-zakwasie.jpg)
 Chrupiące, domowe bułeczki o bogatym składzie. Wymagają zaplanowania pracy dzień wcześniej ze względu na przygotowanie zaczynu.
 **Czas przygotowania:** ok. 20 minut pracy + 8–12h (zaczyn) + ok. 3,5h (wyrastanie i pieczenie)
 **Ilość:** 12 sztuk (ok. 100 g każda)

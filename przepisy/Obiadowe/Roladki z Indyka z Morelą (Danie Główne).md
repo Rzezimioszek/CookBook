@@ -1,7 +1,7 @@
 ---
 porcje: 4
 ---
-![Roladki](https://i.ibb.co/FkbTntVG/1765518666072.png)
+![Roladki](zdjecia/roladki-z-indyka-z-morela-danie-glowne.jpg)
 Ilość: 4 porcje (rodzinna)
 # Składniki:
 - 500 g piersi z indyka (ok. 4-5 sznycli)

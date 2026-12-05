@@ -1,4 +1,4 @@
-![tort](https://i.ibb.co/w1RzWWZ/1771253268017.png)
+![tort](zdjecia/tort-egzotyczna-chmurka.jpg)
 # Składniki 
 ## Zanim zaczniesz, przygotuj
 - Waga kuchenna

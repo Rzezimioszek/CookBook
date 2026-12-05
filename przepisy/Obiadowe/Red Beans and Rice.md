@@ -3,7 +3,7 @@ tagi: [bez glutenu]
 ilosc: Obiad dla całej rodziny
 czas: 135
 ---
-![danie](https://i.ibb.co/6RyNmwQC/1773688424761.png)
+![danie](zdjecia/red-beans-and-rice.jpg)
 To danie to absolutna klasyka Nowego Orleanu – tradycyjnie podawane w poniedziałki. Dzięki naturalnym właściwościom fasoli, która po rozgnieceniu tworzy kremową teksturę, nie potrzebujemy żadnych zagęstników zawierających gluten czy kukurydzę.
 
 Czas przygotowania: ok. 15 minut + ok. 2–3 godziny wolnego gotowania (lub 1 godzina w szybkowarze)

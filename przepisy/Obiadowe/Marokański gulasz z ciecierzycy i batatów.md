@@ -3,7 +3,7 @@ tagi: [bez glutenu]
 ilosc: Obiad na 2 dni
 czas: 30
 ---
-![Gulasz](https://i.ibb.co/Y4yCfDXT/1771794488646.png)
+![Gulasz](zdjecia/marokanski-gulasz-z-ciecierzycy-i-batatow.jpg)
 Słodkawy, bardzo aromatyczny i sycący gulasz roślinny. Kumin i cynamon są bardzo zdrowe dla brzuszka i nie są ostre, więc dwulatki często świetnie reagują na te "piernikowe" nuty.
 Czas przygotowania: ok. 30 minut
 Ilość: Obiad na 2 dni

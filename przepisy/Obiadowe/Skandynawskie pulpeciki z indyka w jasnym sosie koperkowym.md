@@ -1,7 +1,7 @@
 ---
 czas: 30
 ---
-![danie](https://i.ibb.co/3540PHrj/1770917074646.png)
+![danie](zdjecia/skandynawskie-pulpeciki-z-indyka-w-jasnym-sosie-koperkowym.jpg)
 Delikatne, gotowane w sosie (zamiast smażenia), co czyni je lekkostrawnymi dla 2-latka.
 Czas przygotowania: 30 min
 Na 2 dni: Tak

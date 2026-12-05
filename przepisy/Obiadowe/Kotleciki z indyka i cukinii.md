@@ -3,7 +3,7 @@ tagi: [bez glutenu]
 ilosc: ok. 12-15 małych kotlecików
 czas: 35
 ---
-![kotleciki](https://i.ibb.co/xSXwB6tK/1771794311283.png)
+![kotleciki](zdjecia/kotleciki-z-indyka-i-cukinii.jpg)
 
 Dodatek cukinii sprawia, że mięso (które z indyka bywa suche) jest niesamowicie soczyste i miękkie – idealne dla małych ząbków.
 Czas przygotowania: ok. 35 minut

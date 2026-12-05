@@ -1,7 +1,7 @@
 ---
 tagi: [zupa]
 ---
-![Barszcz](https://i.ibb.co/V0JhvZdF/IMG-20250719-132603.jpg)
+![Barszcz](zdjecia/barszcz-czerwony-fitka.jpg)
 # Składniki
 - 3-5 buraki czerwone
 - cebula

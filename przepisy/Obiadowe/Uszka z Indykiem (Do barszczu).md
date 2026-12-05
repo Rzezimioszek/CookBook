@@ -2,7 +2,7 @@
 tagi: [bez glutenu]
 ilosc: ok. 30–40 małych uszek/pierożków
 ---
-![Uszka](https://i.ibb.co/QF9XTyKL/1765518909301.png)
+![Uszka](zdjecia/uszka-z-indykiem-do-barszczu.jpg)
 Ilość: ok. 30–40 małych uszek/pierożków
 # Składniki
 ## Składniki na ciasto:

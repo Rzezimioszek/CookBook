@@ -1,7 +1,7 @@
 ---
 tagi: [bez glutenu, Thermomix]
 ---
-![przepis](https://i.ibb.co/WW48GMNn/1770545392025.png)
+![przepis](zdjecia/paczki-batatowe.jpg)
 [ŹRÓDŁO GEMINI]
 # Składniki
 - 500 g wody (do parowania).
