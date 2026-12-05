@@ -3,7 +3,7 @@ tagi: [bez glutenu]
 ilosc: Obiad dla całej rodziny
 czas: 110
 ---
-![danie](https://i.ibb.co/FbSPX8qQ/1773405466861.png)
+![danie](zdjecia/krolik-w-sosie-z-bualych-warzyw.jpg)
 
 Czas przygotowania: ok. 20 minut + ok. 1,5 godziny duszenia
 Ilość: Obiad dla całej rodziny

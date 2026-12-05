@@ -345,7 +345,7 @@
       {
         "title": "Królik w sosie z buałych warzyw",
         "path": "przepisy/Obiadowe/Królik w sosie z buałych warzyw.md",
-        "image": "https://i.ibb.co/FbSPX8qQ/1773405466861.png",
+        "image": "przepisy/Obiadowe/zdjecia/krolik-w-sosie-z-bualych-warzyw.jpg",
         "tags": [
           "bez glutenu"
         ],
@@ -497,7 +497,7 @@
       {
         "title": "Polędwiczki w sosie musztardowym",
         "path": "przepisy/Obiadowe/Polędwiczki w sosie musztardowym.md",
-        "image": "https://i.ibb.co/XffgDqLF/gpt-image-1-Make-my-picture-look.png",
+        "image": "przepisy/Obiadowe/zdjecia/poledwiczki-w-sosie-musztardowym.jpg",
         "search": "poledwiczki w sosie musztardowym poledwiczka wieprzowa - 1 sztuka - 500 g swiezo mielony pieprz - pol plaskiej lyzeczki maslo klarowane - 2 lyzki cebula np. cukrowa - 1 sztuka - 140 g czosnek - 5 zabkow oliwa z oliwek - 3 lyzki musztarda francuska - 2 plaskie lyzki musztarda delikatesowa lagodna 1 plaska lyzka sos sojowy ciemny - 3 lyzki smietanka kremowka 30 %5 lyzek oregano i tymianek - swieze po lyzeczce woda lub bulion warzywny100 ml"
       },
       {
@@ -629,6 +629,25 @@
           "bez mleka"
         ],
         "search": "zurek bez glutenu bez glutenu zupa bez mleka 5–6 lyzek maki gryczanej (lub gotowej mieszanki mak bezglutenowych na chleb). 500 ml przegotowanej, letniej wody. 3 zabki czosnku (lekko rozgniecione). 3 liscie laurowe, kilka ziaren ziela angielskiego. szklany sloik i gaza. wywar: 1,5–2 litry bulionu warzywnego lub wywaru na wedzonce (zeberka wedzone/boczek). uwaga: sprawdz, czy wedzonka nie zawiera glutenu/laktozy w skladzie przypraw. wkladka miesna: 3–4 laski bialej kielbasy parzonej (koniecznie sprawdz sklad – tanie kielbasy czesto maja dodatek bulki tartej lub blonnika pszennego; szukaj certyfikowanych bezglutenowych). boczek: 150 g wedzonego boczku (pokrojony w kostke). warzywa: 1 cebula, 3–4 ziemniaki. zakwas: caly zakwas przygotowany wczesniej (ok. 0,5 litra). przyprawy: majeranek (duzo!), chrzan tarty (sprawdz sklad, czy nie ma mleka w proszku), sol, pieprz, 2 zabki czosnku. do zabielenia (zamiast smietany): smietanka roslinna (np. sojowa, owsiana bezglutenowa) lub po prostu maka gryczana rozrobiona z woda."
+      }
+    ]
+  },
+  {
+    "category": "Pieczywo",
+    "recipes": [
+      {
+        "title": "Chleb bezglutenowy bez zakwasu",
+        "path": "przepisy/Pieczywo/Chleb bezglutenowy bez zakwasu.md",
+        "tags": [
+          "bez glutenu",
+          "bez mleka",
+          "bez kukurydzy",
+          "chleb",
+          "bez zakwasu"
+        ],
+        "servings": "1",
+        "time": 140,
+        "search": "chleb bezglutenowy bez zakwasu bez glutenu bez mleka bez kukurydzy chleb bez zakwasu 200 g maki ryzowej (najlepiej jasnej) 150 g maki gryczanej (jasnej, niepalonej – ma delikatniejszy smak) lub maki jaglanej 150 g skrobi ziemniaczanej lub tapioki (zamiast skrobi kukurydzianej!) 3 plaskie lyzki zmielonej babki jajowatej (psyllium husk – kupisz w zielarskim lub ze zdrowa zywnoscia) 1 opakowanie (7 g) drozdzy instant 1 plaska lyzeczka soli 450 ml cieplej wody (okolo 35-40°c, nie moze byc goraca!) 1 lyzeczka miodu lub cukru (pozywka dla drozdzy) 3 lyzki oleju (np. rzepakowego lub oliwy z oliwek)"
       }
     ]
   },
