@@ -17,6 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
   <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" defer></script>
+  <script src="cooking.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -40,9 +41,16 @@
       <div id="previewPanel" hidden>
         <h1 id="recipeTitle"></h1>
         <div id="recipeMeta" class="recipe-meta" hidden></div>
-        <div id="layoutToggle" class="layout-toggle" role="radiogroup" aria-label="Układ przepisu">
-          <button type="button" data-layout="tabs" role="radio">Osobno</button>
-          <button type="button" data-layout="combined" role="radio">Razem</button>
+        <div class="recipe-toolbar">
+          <button type="button" id="cookModeBtn" class="cook-btn" aria-pressed="false">🍳 Tryb gotowania</button>
+          <div id="layoutToggle" class="layout-toggle" role="radiogroup" aria-label="Układ przepisu">
+            <button type="button" data-layout="tabs" role="radio">Osobno</button>
+            <button type="button" data-layout="combined" role="radio">Razem</button>
+          </div>
+        </div>
+        <div id="cookTools" class="cook-tools" hidden>
+          <span id="wakeLockInfo"></span>
+          <button type="button" id="resetChecksBtn" class="text-btn">Wyczyść odhaczenia</button>
         </div>
         <div id="preview"></div>
 
@@ -65,6 +73,9 @@
         </div>
       </div>
     </div>
+
+    <!-- Minutniki -->
+    <div id="timerPanel" class="timer-panel" aria-live="polite" hidden></div>
 
     <!-- Dolny pasek -->
     <nav id="bottomDock">

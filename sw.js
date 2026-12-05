@@ -8,7 +8,7 @@
  *
  * Zmień VERSION przy zmianie listy plików aplikacji.
  */
-const VERSION = 'v2';
+const VERSION = 'v4';
 const APP_CACHE = `cookbook-app-${VERSION}`;
 const IMG_CACHE = 'cookbook-img';
 const MAX_IMAGES = 150;
@@ -17,6 +17,7 @@ const APP_SHELL = [
   './',
   'index.html',
   'app.js',
+  'cooking.js',
   'style.css',
   'recipes.json',
   'manifest.json',
@@ -26,8 +27,12 @@ const APP_SHELL = [
 ];
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(APP_CACHE).then(cache => cache.addAll(APP_SHELL)));
-  self.skipWaiting();
+  event.waitUntil((async () => {
+    const cache = await caches.open(APP_CACHE);
+    // no-cache: nowa wersja pobiera świeże pliki, a nie kopie z cache HTTP przeglądarki
+    await cache.addAll(APP_SHELL.map(url => new Request(url, { cache: 'no-cache' })));
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', event => {
@@ -59,7 +64,8 @@ async function precacheRecipes() {
 async function networkFirst(request) {
   const cache = await caches.open(APP_CACHE);
   try {
-    const response = await fetch(request);
+    // no-cache: zawsze zapytaj serwer o świeżość (tani 304), żeby po wdrożeniu nie serwować starych plików z cache HTTP.
+    const response = await fetch(request, { cache: 'no-cache' });
     if (response.ok) cache.put(request, response.clone());
     return response;
   } catch (err) {

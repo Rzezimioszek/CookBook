@@ -207,6 +207,7 @@ details li a { text-decoration: none; color: var(--text); display: block; paddin
   }
   header { background: rgba(30, 30, 30, 0.75); }
   #bottomDock { background: rgba(30, 30, 30, 0.8); }
+  .timer:not(.finished) { background: rgba(30, 30, 30, 0.92); }
   aside#sidePanel, .drawer { background: rgba(25, 25, 25, 0.98); }
   .section-ingredients, .section-preparation { background: #1a1a1a; }
   summary { background: rgba(255,255,255,0.05); }
@@ -259,7 +260,65 @@ details li a { text-decoration: none; color: var(--text); display: block; paddin
 .layout-toggle button.active { background: var(--bg); color: var(--primary); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
 .section-ingredients, .section-preparation { scroll-margin-top: calc(var(--header-height) + 1rem); }
 @media (min-width: 1100px) { .layout-toggle { display: none; } }
-@media print { .layout-toggle { display: none !important; } }
+@media print { .layout-toggle, .recipe-toolbar, .cook-tools, .timer-panel { display: none !important; } }
+
+/* Recipe toolbar + cooking mode */
+.recipe-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 0 0 1.25rem; }
+.recipe-toolbar .layout-toggle { margin: 0; }
+.cook-btn {
+  font: inherit; font-size: 0.85rem; font-weight: 600; padding: 0.45rem 1rem; border-radius: 50px; cursor: pointer;
+  border: 1px solid var(--gray-medium); background: var(--gray-light); color: var(--text);
+}
+.cook-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+.cook-tools {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem;
+  margin: -0.5rem 0 1.25rem; padding: 0.6rem 0.9rem; border-radius: var(--radius);
+  background: var(--gray-light); font-size: 0.85rem; color: var(--text-secondary);
+}
+.cook-tools .text-btn { padding: 0.35rem 0.8rem; font-size: 0.8rem; }
+
+#preview.cooking .checkable { cursor: pointer; border-radius: 8px; transition: opacity 0.2s, background 0.2s; }
+#preview.cooking .checkable:hover { background: var(--gray-light); }
+#preview.cooking .section-ingredients li.checkable { list-style: none; margin-left: -1.2rem; padding: 0.15rem 0.3rem; }
+#preview.cooking .section-ingredients li.checkable::before { content: '☐ '; color: var(--text-secondary); }
+#preview.cooking .section-ingredients li.checkable.done::before { content: '☑ '; color: var(--primary); }
+#preview.cooking .checkable.done { opacity: 0.45; text-decoration: line-through; }
+#preview.cooking .section-preparation .checkable { padding: 0.3rem 0.5rem; }
+#preview.cooking .section-preparation .checkable.current {
+  background: color-mix(in srgb, var(--primary) 10%, transparent);
+  box-shadow: inset 3px 0 0 var(--primary);
+}
+body.cooking-mode #preview { font-size: 1.08rem; }
+
+/* Timer chips & panel */
+.timer-chip {
+  font: inherit; font-size: 0.92em; padding: 0 0.45em; margin: 0 0.1em; border-radius: 50px; cursor: pointer;
+  border: 1px solid color-mix(in srgb, var(--primary) 45%, transparent);
+  background: color-mix(in srgb, var(--primary) 10%, transparent); color: var(--primary);
+  text-decoration: none; white-space: nowrap;
+}
+.timer-chip:hover { background: color-mix(in srgb, var(--primary) 20%, transparent); }
+.timer-panel {
+  position: fixed; left: 50%; bottom: 6rem; transform: translateX(-50%); z-index: 2100;
+  width: min(420px, calc(100% - 2rem)); display: flex; flex-direction: column; gap: 0.5rem;
+}
+.timer {
+  display: flex; align-items: center; gap: 0.75rem; padding: 0.55rem 0.6rem 0.55rem 1rem;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(var(--blur-amount));
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18); border: 1px solid var(--gray-medium);
+}
+.timer-time { font-size: 1.35rem; font-weight: 700; font-variant-numeric: tabular-nums; min-width: 4.2ch; color: var(--primary); }
+.timer-info { flex: 1; min-width: 0; display: flex; flex-direction: column; font-size: 0.75rem; line-height: 1.3; }
+.timer-info strong, .timer-info span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.timer-info span { color: var(--text-secondary); }
+.timer-btn {
+  font: inherit; font-size: 0.9rem; min-width: 36px; height: 36px; padding: 0 0.6rem; border-radius: 50px;
+  border: 1px solid var(--gray-medium); background: var(--bg); color: var(--text); cursor: pointer;
+}
+.timer.paused .timer-time { opacity: 0.5; }
+.timer.finished { background: #d32f2f; border-color: #d32f2f; animation: timer-pulse 1s ease-in-out infinite; }
+.timer.finished .timer-time, .timer.finished .timer-info, .timer.finished .timer-info span { color: #fff; }
+@keyframes timer-pulse { 50% { transform: scale(1.02); } }
 
 /* Drawers */
 .drawer h3 { margin-top: 2rem; }

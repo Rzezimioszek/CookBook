@@ -144,6 +144,7 @@ async function loadRecipe(recipe, { push = true } = {}) {
     recipeTitle.textContent = recipe.title;
     renderRecipeMeta(recipe);
     preview.innerHTML = formatRecipeContent(marked.parse(md), recipe);
+    Cooking.enhance(recipe);
 
     suggestedRecipes.hidden = true;
     previewPanel.hidden = false;
@@ -274,6 +275,7 @@ function recipeCard(recipe) {
 
 function showHome() {
     current = null;
+    Cooking.leave();
     document.title = 'CookBook';
     document.body.classList.remove('recipe-active');
     suggestedRecipes.hidden = false;
@@ -550,6 +552,13 @@ function setupIntersectionObserver() {
 function setupPwa() {
     if ('serviceWorker' in navigator) {
         navigator.serviceWorker.register('sw.js').catch(err => console.warn('Service worker:', err));
+        // Po wdrożeniu nowej wersji: gdy nowy service worker przejmie stronę, przeładuj ją raz,
+        // żeby używała nowych plików (nie przy pierwszej instalacji).
+        const hadController = Boolean(navigator.serviceWorker.controller);
+        let reloaded = false;
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+            if (hadController && !reloaded) { reloaded = true; window.location.reload(); }
+        });
     }
     const installBtn = $('installBtn');
     window.addEventListener('beforeinstallprompt', e => {
