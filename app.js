@@ -10,6 +10,7 @@ const FALLBACK_IMAGE = 'dish.jpeg';
 const DESKTOP_QUERY = window.matchMedia('(min-width: 1100px)');
 const QUICK_TAG = '⏱ do 30 min';   // filtr wirtualny - po polu `time`, nie po tagach
 const QUICK_MINUTES = 30;
+const MAX_GITHUB_URL = 2000;   // dłuższe adresy GitHub odrzuca albo gubi przy logowaniu
 
 // --- Stan ---
 let categories = [];        // [{category, recipes:[...]}] z recipes.json
@@ -70,12 +71,12 @@ const storage = {
     set: (key, value) => localStorage.setItem(key, JSON.stringify(value)),
 };
 
-function toast(message) {
+function toast(message, duration = 2000) {
     document.querySelectorAll('.toast').forEach(old => old.remove());   // jeden komunikat naraz
     const t = el('div', { className: 'toast', textContent: message });
     document.body.append(t);
     setTimeout(() => t.classList.add('show'));
-    setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 300); }, 2000);
+    setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 300); }, duration);
 }
 
 function stripFrontmatter(md) {
@@ -531,10 +532,24 @@ function setupAddForms() {
         if (allRecipes.some(r => normalize(r.path) === normalize(path))) {
             return toast('Przepis o tym tytule już istnieje w tej kategorii.');
         }
+        // GitHub nie przyjmuje długich adresów: ~6 tys. znaków gubi powrót po zalogowaniu,
+        // ~7,5 tys. kończy się błędem 500 („Whoops”), a polskie znaki zajmują w adresie po 6 znaków.
+        // Krótki przepis przekazujemy w adresie, dłuższy - przez schowek.
+        const markdown = buildMarkdown(writeForm);
         const url = new URL(`${GITHUB}/new/${BRANCH}`);
         url.searchParams.set('filename', path);
-        url.searchParams.set('value', buildMarkdown(writeForm));
+        const withValue = new URL(url);
+        withValue.searchParams.set('value', markdown);
+
+        if (withValue.href.length <= MAX_GITHUB_URL) {
+            window.open(withValue, '_blank', 'noopener');
+            return;
+        }
+        // Zapis do schowka musi ruszyć w tym samym kliknięciu, a okno trzeba otworzyć od razu
+        // (inaczej przeglądarka je zablokuje).
+        navigator.clipboard.writeText(markdown).catch(() => {});
         window.open(url, '_blank', 'noopener');
+        toast('Przepis jest w schowku. Na GitHubie przytrzymaj puste pole edytora, wybierz „Wklej” i kliknij „Commit changes”.', 9000);
     };
 
     $('copyMarkdownBtn').onclick = () => {

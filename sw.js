@@ -8,7 +8,7 @@
  *
  * Zmień VERSION przy zmianie listy plików aplikacji.
  */
-const VERSION = 'v6';
+const VERSION = 'v7';
 const APP_CACHE = `cookbook-app-${VERSION}`;
 const IMG_CACHE = 'cookbook-img';
 const MAX_IMAGES = 150;
