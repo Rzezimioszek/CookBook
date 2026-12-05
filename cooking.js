@@ -20,6 +20,7 @@
     let tickHandle = null;
     let audioCtx = null;
     let alarmHandle = null;
+    let expanded = false;   // panel minutników: rozwinięty czy tylko najpilniejszy
 
     const $ = id => document.getElementById(id);
 
@@ -95,7 +96,15 @@
         markCurrentStep();
     }
 
+    function updateResetButton() {
+        const done = document.querySelectorAll('#preview .checkable.done').length;
+        const btn = $('resetChecksBtn');
+        btn.hidden = !active || done === 0;
+        btn.querySelector('span').textContent = `Wyczyść odhaczenia (${done})`;
+    }
+
     function markCurrentStep() {
+        updateResetButton();
         const steps = [...document.querySelectorAll('#tab-preparation .checkable')];
         steps.forEach(el => el.classList.remove('current'));
         steps.find(el => !el.classList.contains('done'))?.classList.add('current');
@@ -173,7 +182,7 @@
                 chip.className = 'timer-chip';
                 chip.dataset.seconds = seconds;
                 chip.title = 'Uruchom minutnik';
-                chip.textContent = `⏱ ${m[0]}`;
+                chip.append(icon('timer'), m[0]);
                 frag.append(chip);
                 last = m.index + m[0].length;
             }
@@ -181,6 +190,17 @@
             frag.append(text.slice(last));
             node.replaceWith(frag);
         });
+    }
+
+    function icon(name) {
+        const ns = 'http://www.w3.org/2000/svg';
+        const svg = document.createElementNS(ns, 'svg');
+        svg.setAttribute('class', 'icon');
+        svg.setAttribute('aria-hidden', 'true');
+        const use = document.createElementNS(ns, 'use');
+        use.setAttribute('href', `#i-${name}`);
+        svg.append(use);
+        return svg;
     }
 
     // --- Minutniki ---
@@ -239,31 +259,81 @@
         renderTimers();
     }
 
+    function sortedTimers() {
+        // Najpierw zakończone, potem te, którym zostało najmniej czasu.
+        return [...timers].sort((a, b) => (b.done - a.done) || (remaining(a) - remaining(b)));
+    }
+
+    function timerRow(t, extra) {
+        const row = document.createElement('div');
+        row.className = `timer${t.done ? ' finished' : ''}${t.pausedLeft != null ? ' paused' : ''}`;
+        const time = document.createElement('div');
+        time.className = 'timer-time';
+        time.textContent = t.done ? 'Gotowe!' : formatClock(remaining(t));
+        const info = document.createElement('div');
+        info.className = 'timer-info';
+        const title = document.createElement('strong');
+        title.textContent = t.title;
+        const label = document.createElement('span');
+        label.textContent = t.label;
+        info.append(title, label);
+        row.append(time, info);
+        if (extra) row.append(extra);
+
+        if (t.done) {
+            const ok = document.createElement('button');
+            ok.type = 'button';
+            ok.className = 'timer-btn timer-ok';
+            ok.textContent = 'OK';
+            ok.onclick = () => removeTimer(t.id);
+            row.append(ok);
+        } else {
+            const pause = document.createElement('button');
+            pause.type = 'button';
+            pause.className = 'timer-btn';
+            pause.title = t.pausedLeft != null ? 'Wznów' : 'Pauza';
+            pause.append(icon(t.pausedLeft != null ? 'play' : 'pause'));
+            pause.onclick = () => togglePause(t.id);
+            const remove = document.createElement('button');
+            remove.type = 'button';
+            remove.className = 'timer-btn';
+            remove.title = 'Usuń minutnik';
+            remove.append(icon('x'));
+            remove.onclick = () => removeTimer(t.id);
+            row.append(pause, remove);
+        }
+        return row;
+    }
+
     function renderTimers() {
         const panel = $('timerPanel');
         if (!panel) return;
         panel.hidden = timers.length === 0;
-        panel.replaceChildren(...timers.map(t => {
-            const left = remaining(t);
-            const row = document.createElement('div');
-            row.className = `timer${t.done ? ' finished' : ''}${t.pausedLeft != null ? ' paused' : ''}`;
-            row.innerHTML = `
-                <div class="timer-time"></div>
-                <div class="timer-info"><strong></strong><span></span></div>
-                <button type="button" class="timer-btn" data-action="pause"></button>
-                <button type="button" class="timer-btn" data-action="remove" title="Usuń">✕</button>`;
-            row.querySelector('.timer-time').textContent = t.done ? 'Gotowe!' : formatClock(left);
-            row.querySelector('strong').textContent = t.title;
-            row.querySelector('span').textContent = t.label;
-            const pause = row.querySelector('[data-action=pause]');
-            pause.hidden = t.done;
-            pause.textContent = t.pausedLeft != null ? '▶' : '⏸';
-            pause.title = t.pausedLeft != null ? 'Wznów' : 'Pauza';
-            pause.onclick = () => togglePause(t.id);
-            row.querySelector('[data-action=remove]').onclick = () => removeTimer(t.id);
-            if (t.done) row.querySelector('[data-action=remove]').textContent = 'OK';
-            return row;
-        }));
+        document.body.classList.toggle('has-timers', timers.length > 0);
+        if (timers.length <= 1) expanded = false;
+
+        const list = sortedTimers();
+        const finished = list.filter(t => t.done).length;
+        // Zwinięty: tylko najpilniejszy (i wszystkie zakończone - te muszą być widoczne).
+        const visible = expanded ? list : list.slice(0, Math.max(1, finished));
+        const hiddenCount = list.length - visible.length;
+
+        const rows = visible.map((t, i) => {
+            let extra = null;
+            if (i === 0 && list.length > 1) {
+                extra = document.createElement('button');
+                extra.type = 'button';
+                extra.className = 'timer-more';
+                extra.title = expanded ? 'Zwiń' : 'Pokaż wszystkie minutniki';
+                extra.textContent = expanded ? '' : `+${hiddenCount}`;
+                extra.append(icon('chevron'));
+                extra.classList.toggle('up', expanded);
+                extra.onclick = () => { expanded = !expanded; renderTimers(); };
+                if (!expanded && hiddenCount === 0) extra = null;
+            }
+            return timerRow(t, extra);
+        });
+        panel.replaceChildren(...rows);
     }
 
     function tick() {
@@ -351,14 +421,17 @@
         const btn = $('cookModeBtn');
         btn.classList.toggle('active', on);
         btn.setAttribute('aria-pressed', on);
+        btn.replaceChildren(icon(on ? 'stop' : 'play'), Object.assign(document.createElement('span'), {
+            textContent: on ? 'Zakończ gotowanie' : 'Zacznij gotować',
+        }));
         $('preview').classList.toggle('cooking', on);
-        $('cookTools').hidden = !on;
         document.body.classList.toggle('cooking-mode', on);
+        updateResetButton();
         if (on) {
             const ok = await requestWakeLock();
-            $('wakeLockInfo').textContent = ok
+            window.toast?.(ok
                 ? 'Ekran nie zgaśnie. Stuknij składnik lub krok, aby go odhaczyć.'
-                : 'Ta przeglądarka nie pozwala blokować wygaszania ekranu. Stuknij składnik lub krok, aby go odhaczyć.';
+                : 'Stuknij składnik lub krok, aby go odhaczyć.');
         } else {
             releaseWakeLock();
         }

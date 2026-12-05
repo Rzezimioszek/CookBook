@@ -15,9 +15,12 @@ const QUICK_MINUTES = 30;
 let categories = [];        // [{category, recipes:[...]}] z recipes.json
 let allRecipes = [];        // płaska lista z polem `category`
 let current = null;         // aktualnie otwarty przepis
-let currentTab = 'ingredients';
-// Układ na telefonie: 'tabs' (składniki i przygotowanie osobno) lub 'combined' (razem, jedno pod drugim)
-let mobileLayout = localStorage.getItem('mobileLayout') === 'combined' ? 'combined' : 'tabs';
+// Widok przepisu na telefonie: 'ingredients' | 'preparation' | 'all'.
+// Zapamiętujemy tylko wybór „Wszystko” – w trybie zakładek nowy przepis zaczyna się od składników.
+const VIEW_KEY = 'recipeView';
+const storedView = localStorage.getItem(VIEW_KEY);
+let recipeView = storedView === 'all' || (!storedView && localStorage.getItem('mobileLayout') === 'combined')
+    ? 'all' : 'ingredients';
 let activeTag = null;
 let deferredInstallPrompt = null;
 
@@ -33,20 +36,27 @@ const recipeMeta = $('recipeMeta');
 const siteTitle = $('siteTitle');
 const sidePanel = $('sidePanel');
 const suggestedRecipes = $('suggestedRecipes');
-const favIcon = $('favIcon');
 const drawers = {
     mine: $('drawerMine'),
     add: $('drawerAdd'),
 };
-const recipeActionButtons = ['exportPdfBtn', 'copyTextBtn', 'copyLinkBtn', 'addFav', 'editBtn'].map($);
-const tabIngredientsBtn = $('tabIngredientsBtn');
-const tabPreparationBtn = $('tabPreparationBtn');
-const dockSeparator = document.querySelector('.dock-separator');
+const recipeHero = $('recipeHero');
+const moreMenu = $('moreMenu');
 
 // --- Pomocnicze ---
 function normalize(text) {
     return (text || '').toLowerCase().replace(/ł/g, 'l')
         .normalize('NFD').replace(/\p{M}/gu, '');
+}
+
+function icon(name) {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('class', 'icon');
+    svg.setAttribute('aria-hidden', 'true');
+    const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+    use.setAttribute('href', `#i-${name}`);
+    svg.append(use);
+    return svg;
 }
 
 function el(tag, props = {}, ...children) {
@@ -143,16 +153,20 @@ async function loadRecipe(recipe, { push = true } = {}) {
     document.body.classList.add('recipe-active');
     document.title = `${recipe.title} – CookBook`;
     recipeTitle.textContent = recipe.title;
-    preview.innerHTML = formatRecipeContent(marked.parse(md), recipe);
-    renderRecipeMeta(recipe, Portions.enhance(recipe));
+    const content = formatRecipeContent(marked.parse(md), recipe);
+    recipeHero.innerHTML = content.hero;
+    recipeHero.hidden = !content.hero;
+    preview.innerHTML = content.html;
+    const source = recipe.source || content.source;
+    renderRecipeMeta(recipe, Portions.enhance(recipe), source);
     Cooking.enhance(recipe);
 
     suggestedRecipes.hidden = true;
     previewPanel.hidden = false;
-    recipeActionButtons.forEach(b => b.hidden = false);
     $('editBtn').href = `${GITHUB}/edit/${BRANCH}/${encodeURI(recipe.path)}`;
-    showDockTabs(true);
-    activateTab('ingredients');
+    $('sourceLink').hidden = !source;
+    if (source) $('sourceLink').href = source;
+    setView(recipeView === 'all' ? 'all' : 'ingredients', { remember: false });
     closePanels();
 
     if (push) history.pushState(null, '', recipeUrl(recipe));
@@ -161,19 +175,24 @@ async function loadRecipe(recipe, { push = true } = {}) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function renderRecipeMeta(recipe, portionControl) {
+function renderRecipeMeta(recipe, portionControl, source) {
     const items = [];
-    if (recipe.time) items.push(el('span', { textContent: `⏱ ${formatMinutes(recipe.time)}` }));
+    if (recipe.time) items.push(el('span', { className: 'meta-item' }, icon('clock'), formatMinutes(recipe.time)));
     if (portionControl) items.push(portionControl);
-    else if (recipe.servings) items.push(el('span', { textContent: `🍽 ${recipe.servings} ${portionWord(recipe.servings)}` }));
-    if (recipe.amount && !recipe.servings) items.push(el('span', { textContent: portionControl ? `(${recipe.amount})` : `🍽 ${recipe.amount}` }));
-    (recipe.tags || []).forEach(tag => items.push(el('button', {
-        className: 'tag', textContent: tag, type: 'button',
-        onclick: () => { setTag(tag); sidePanel.classList.add('open'); },
-    })));
-    if (recipe.source) {
-        items.push(el('a', { href: recipe.source, target: '_blank', rel: 'noopener', textContent: 'Źródło ↗' }));
+    else if (recipe.servings) items.push(el('span', { className: 'meta-item' }, icon('utensils'), `${recipe.servings} ${portionWord(recipe.servings)}`));
+    if (recipe.amount && !recipe.servings) {
+        items.push(el('span', { className: 'meta-item muted' }, portionControl ? `(${recipe.amount})` : recipe.amount));
     }
+    if (source) {
+        let host = 'Źródło';
+        try { host = new URL(source).hostname.replace(/^www\./, ''); } catch { /* zostaje „Źródło” */ }
+        items.push(el('a', { className: 'meta-item', href: source, target: '_blank', rel: 'noopener' }, icon('external'), host));
+    }
+    const tags = (recipe.tags || []).map(tag => el('button', {
+        className: 'tag', textContent: tag, type: 'button', title: `Pokaż przepisy: ${tag}`,
+        onclick: () => { setTag(tag); sidePanel.classList.add('open'); },
+    }));
+    if (tags.length) items.push(el('span', { className: 'meta-tags' }, tags));
     recipeMeta.replaceChildren(...items);
     recipeMeta.hidden = items.length === 0;
 }
@@ -201,6 +220,22 @@ function formatRecipeContent(html, recipe) {
         const src = img.getAttribute('src') || '';
         if (src && !/^([a-z]+:|\/|#)/i.test(src)) img.setAttribute('src', baseDir + src);
     });
+    // Link do źródła w nagłówku („# Składniki [link](…)”) albo w osobnym akapicie („[Źródło](…)”)
+    // trafia do wiersza z informacjami, a nie do treści.
+    let source = null;
+    doc.querySelectorAll('h1 a, h2 a, h3 a, h4 a').forEach(a => {
+        source = source || a.href;
+        a.remove();
+    });
+    doc.querySelectorAll('body > p').forEach(p => {
+        const links = p.querySelectorAll('a');
+        if (links.length === 1 && p.textContent.trim() === links[0].textContent.trim()
+            && /źródło|zrodlo|przepis|link|source/i.test(links[0].textContent)) {
+            source = source || links[0].href;
+            p.remove();
+        }
+    });
+
     let section = 0, hasIngredients = false;
 
     const ingredientsRe = /składniki|skladniki/i;
@@ -208,7 +243,7 @@ function formatRecipeContent(html, recipe) {
 
     doc.body.childNodes.forEach(node => {
         if (!imageHtml && node.nodeName === 'P' && node.querySelector('img') && !node.textContent.trim()) {
-            imageHtml = node.outerHTML;
+            imageHtml = node.querySelector('img').outerHTML;
             return;
         }
         if (/^H[1-6]$/.test(node.nodeName)) {
@@ -223,48 +258,45 @@ function formatRecipeContent(html, recipe) {
         else preparation += outer;
     });
 
-    if (!imageHtml && recipe.image) {
-        const img = el('img', { src: recipe.image, alt: recipe.title });
-        imageHtml = `<p>${img.outerHTML}</p>`;
+    if (!imageHtml && recipe.image) imageHtml = el('img', { src: recipe.image, alt: recipe.title }).outerHTML;
+
+    return {
+        hero: imageHtml,
+        source,
+        html: `<div class="recipe-split-layout">
+            <section id="tab-ingredients" class="section-ingredients">${ingredients || '<p>Brak składników.</p>'}</section>
+            <section id="tab-preparation" class="section-preparation">${preparation || '<p>Brak opisu.</p>'}</section>
+        </div>`,
+    };
+}
+
+// --- Zakładki: Składniki | Przygotowanie | Wszystko (na komputerze obie sekcje są zawsze obok siebie) ---
+function setView(view, { remember = true, scroll = false } = {}) {
+    recipeView = view;
+    if (remember) localStorage.setItem(VIEW_KEY, view === 'all' ? 'all' : 'tabs');
+    document.querySelectorAll('#recipeTabs [data-view]').forEach(b => {
+        const on = b.dataset.view === view;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-selected', on);
+    });
+    applyView();
+    // Po przełączeniu zakładki pokaż jej początek (zakładki są przyklejone u góry).
+    if (scroll) {
+        const bar = document.querySelector('.recipe-actions-bar');
+        const header = document.querySelector('header').offsetHeight;
+        const anchor = bar.getBoundingClientRect().bottom + window.scrollY - header;
+        if (window.scrollY > anchor) window.scrollTo({ top: anchor, behavior: 'smooth' });
     }
-
-    return `${imageHtml}<div class="recipe-split-layout">
-        <div id="tab-ingredients" class="section-ingredients">${ingredients || '<p>Brak składników.</p>'}</div>
-        <div id="tab-preparation" class="section-preparation">${preparation || '<p>Brak opisu.</p>'}</div>
-    </div>`;
 }
 
-// --- Zakładki (mobile) ---
-function showDockTabs(show) {
-    tabIngredientsBtn.hidden = tabPreparationBtn.hidden = dockSeparator.hidden = !show;
-}
-
-function activateTab(target, { scroll = false } = {}) {
-    currentTab = target;
+function applyView() {
     const sI = $('tab-ingredients');
     const sP = $('tab-preparation');
     if (!sI || !sP) return;
-
-    tabIngredientsBtn.classList.toggle('active', target === 'ingredients');
-    tabPreparationBtn.classList.toggle('active', target === 'preparation');
-
-    const showBoth = DESKTOP_QUERY.matches || mobileLayout === 'combined';
-    sI.hidden = !showBoth && target !== 'ingredients';
-    sP.hidden = !showBoth && target !== 'preparation';
-
-    // W układzie „razem” przyciski zakładek przewijają do sekcji zamiast ją przełączać.
-    if (scroll && showBoth) (target === 'ingredients' ? sI : sP).scrollIntoView({ behavior: 'smooth' });
-}
-
-function setMobileLayout(layout) {
-    mobileLayout = layout;
-    localStorage.setItem('mobileLayout', layout);
-    document.querySelectorAll('#layoutToggle button').forEach(b => {
-        const on = b.dataset.layout === layout;
-        b.classList.toggle('active', on);
-        b.setAttribute('aria-checked', on);
-    });
-    activateTab(currentTab);
+    previewPanel.dataset.view = recipeView;
+    const showBoth = DESKTOP_QUERY.matches || recipeView === 'all';
+    sI.hidden = !showBoth && recipeView !== 'ingredients';
+    sP.hidden = !showBoth && recipeView !== 'preparation';
 }
 
 // --- Strona główna ---
@@ -282,8 +314,6 @@ function showHome() {
     document.body.classList.remove('recipe-active');
     suggestedRecipes.hidden = false;
     previewPanel.hidden = true;
-    recipeActionButtons.forEach(b => b.hidden = true);
-    showDockTabs(false);
 
     let recipes = resolveStored('recentRecipes').slice(0, 12);
     let heading = 'Ostatnio oglądane';
@@ -369,14 +399,15 @@ function toggleFavorite() {
     storage.set('favoriteRecipes', favs);
     updateFavoriteIcon();
     renderMine();
+    toast(isFavorite(current) ? 'Dodano do ulubionych.' : 'Usunięto z ulubionych.');
 }
 
 function updateFavoriteIcon() {
-    const fav = current && isFavorite(current);
-    favIcon.innerHTML = fav
-        ? '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#ef4444" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'
-        : '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>';
-    $('addFav').title = fav ? 'Usuń z ulubionych' : 'Dodaj do ulubionych';
+    const fav = Boolean(current && isFavorite(current));
+    const btn = $('addFav');
+    btn.classList.toggle('on', fav);
+    btn.setAttribute('aria-pressed', fav);
+    btn.title = fav ? 'Usuń z ulubionych' : 'Dodaj do ulubionych';
 }
 
 function renderStoredList(container, key, emptyText) {
@@ -395,7 +426,13 @@ function renderMine() {
 }
 
 // --- Panele ---
+function closeMenu() {
+    moreMenu.hidden = true;
+    $('moreBtn').setAttribute('aria-expanded', 'false');
+}
+
 function closePanels() {
+    closeMenu();
     sidePanel.classList.remove('open');
     Object.values(drawers).forEach(d => d.classList.remove('open'));
 }
@@ -522,11 +559,19 @@ function setupEventListeners() {
     $('addBtn').onclick = () => toggleDrawer('add');
     document.querySelectorAll('.drawer-close').forEach(b => b.onclick = closePanels);
 
-    tabIngredientsBtn.onclick = () => activateTab('ingredients', { scroll: true });
-    tabPreparationBtn.onclick = () => activateTab('preparation', { scroll: true });
-    document.querySelectorAll('#layoutToggle button').forEach(b => b.onclick = () => setMobileLayout(b.dataset.layout));
-    setMobileLayout(mobileLayout);
-    DESKTOP_QUERY.addEventListener('change', () => activateTab(currentTab));
+    document.querySelectorAll('#recipeTabs [data-view]').forEach(b => {
+        b.onclick = () => setView(b.dataset.view, { scroll: true });
+    });
+    DESKTOP_QUERY.addEventListener('change', applyView);
+
+    $('moreBtn').onclick = e => {
+        e.stopPropagation();
+        const open = moreMenu.hidden;
+        moreMenu.hidden = !open;
+        $('moreBtn').setAttribute('aria-expanded', String(open));
+    };
+    moreMenu.addEventListener('click', () => setTimeout(closeMenu));
+    document.addEventListener('click', e => { if (!e.target.closest('.menu-wrap')) closeMenu(); });
 
     $('exportPdfBtn').onclick = () => window.print();
     $('addShoppingBtn').onclick = () => {

@@ -144,13 +144,13 @@
 
         const control = document.createElement('span');
         control.id = 'portionControl';
-        control.className = 'portion-control';
+        control.className = 'portion-control meta-item';
         control.innerHTML = `
-            <span aria-hidden="true">🍽</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-utensils"/></svg>
             <button type="button" class="portion-btn" data-dir="-1" aria-label="Mniej">−</button>
             <span class="portion-value" aria-live="polite"></span>
             <button type="button" class="portion-btn" data-dir="1" aria-label="Więcej">+</button>
-            <button type="button" class="portion-reset" title="Przywróć oryginalne ilości" hidden>↺</button>`;
+            <button type="button" class="portion-reset" title="Przywróć oryginalne ilości" hidden><svg class="icon"><use href="#i-reset"/></svg></button>`;
         control.querySelectorAll('.portion-btn').forEach(b => b.onclick = () => step(Number(b.dataset.dir)));
         control.querySelector('.portion-reset').onclick = () => {
             state.value = state.mode === 'servings' ? state.base : 1;
