@@ -2,7 +2,7 @@
 ilosc: Obiad na 2 dni
 czas: 60
 ---
-![przepis](https://i.ibb.co/yFRwFyt3/1770545263855.png)
+![przepis](zdjecia/pieczone-udka-z-kurczaka-w-cytrynie-i-tymianku-z-batatami.jpg)
 # Składniki 
 ## Warzywa i Owoce:
  - Bataty (słodkie ziemniaki): 2–3 duże sztuki (ok. 600–800 g)

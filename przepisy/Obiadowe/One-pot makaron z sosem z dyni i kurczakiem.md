@@ -1,7 +1,7 @@
 ---
 czas: 25
 ---
-![danie](https://i.ibb.co/nq7qxp3r/1770919641727.png)
+![danie](zdjecia/one-pot-makaron-z-sosem-z-dyni-i-kurczakiem.jpg)
 Danie jednogarnkowe, ale z małym trikiem dla makaronu bezglutenowego, aby się nie rozgotował przy odgrzewaniu.
 Czas przygotowania: 25 min
 Na 2 dni: Tak (sos), makaron najlepiej gotować na świeżo.

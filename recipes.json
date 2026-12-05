@@ -64,6 +64,11 @@
         "path": "przepisy/Ciasta/Tort Egzotyczna Chmurka.md",
         "image": "przepisy/Ciasta/zdjecia/tort-egzotyczna-chmurka.jpg",
         "search": "tort egzotyczna chmurka waga kuchenna tortownica (20 cm) + papier do pieczenia. mlynek do kawy (do zrobienia cukru pudru bez skrobi kukurydzianej). mikser elektryczny z dwiema miskami. sito o drobnych oczkach. szpatulka silikonowa. blender (kielichowy lub „zyrafa”). maly rondelek. dlugi noz (strunowy lub z zabkami). plaska lopatka do tynkowania. 4 jajka (rozmiar l). 80 g cukru (zmiel go wczesniej w mlynku na puder). 100 g maki migdalowej 50 g maki ryzowej. 1 plaska lyzeczka sody oczyszczonej 1 lyzka octu jablkowego. 2 dojrzale mango (ok. 400 g miazszu). 1 lyzka soku z cytryny. 2 lyzeczki zelatyny (lub 1 lyzeczka agaru). 2 puszki mleczka kokosowego (min. 80% kokosa, schlodzone przez 24h w lodowce). 2 lyzki syropu klonowego lub domowego cukru pudru. ziarenka z laski wanilii."
+      },
+      {
+        "title": "Tort Urodzinowy Kakaowo-Kokosowy z Owocami",
+        "path": "przepisy/Ciasta/Tort Urodzinowy Kakaowo-Kokosowy z Owocami.md",
+        "search": "tort urodzinowy kakaowo-kokosowy z owocami ​8 jajek (temperatura pokojowa) ​200g cukru 65g bialej maki ryzowej ​60g skrobi ziemniaczanej ​60g platkow migdalowych (zmielonych) 45g naturalnego, nieslodzonego kakao 1 lyzeczka bezglutenowego proszku do pieczenia (na bazie tapioki) 30g oleju roslinnego 1 szczypta soli ​250g owocow (swiezych lub mrozonych) 2 lyzki cukru ​8g zelatyny (ok. 2 plaskie lyzeczki) + 40ml zimnej wody 250g owocow 2 lyzki cukru ​1 lyzeczka soku z cytryny 1 plaska lyzeczka skrobi z tapioki (lub ziemniaczanej) + 2 lyzki zimnej wody 3 puszki mleczka kokosowego (po 400ml, min. 80–85% ekstraktu z kokosa, schlodzone w lodowce min. 24h – zbieramy tylko gesta smietanke z gory) ​4 lyzki cukru pudru ​sok z 1 malej cytryny + swiezo starta skorka z wyparzonej cytryny 1 lyzeczka naturalnego ekstraktu waniliowego 10g zelatyny (ok. 2,5 plaskiej lyzeczki) + 50ml goracej wody (do stabilizacji kremu) ​150ml przegotowanej, letniej wody + sok z 1/2 cytryny + 1 lyzeczka cukru (lub lekka herbata owocowa) swieze owoce na wierzchu"
       }
     ]
   },
@@ -236,7 +241,7 @@
       {
         "title": "Dorsz pieczony",
         "path": "przepisy/Obiadowe/Dorsz pieczony.md",
-        "image": "https://i.ibb.co/93W6KNSH/gpt-image-1-Pieczony-filet-z-dor.png",
+        "image": "przepisy/Obiadowe/zdjecia/dorsz-pieczony.jpg",
         "search": "dorsz pieczony filety z dorsza np. poledwice - do 900 g 3 zabki czosnku 2 lyzki oliwy lyzeczka slodkiej papryki pol lyzeczki soli 1/3 lyzeczki pieprzu szczypta chili 1 papryka zolta - 170 g 200 g szpinaku baby - 1 opakowanie 150 g pomidorkow 2 lyzki masla klarowanego 2 lyzki oliwy sok z polowki cytryny"
       },
       {
@@ -251,7 +256,7 @@
       {
         "title": "Fasolka szparagowa",
         "path": "przepisy/Obiadowe/Fasolka szparagowa.md",
-        "image": "https://i.ibb.co/ZRVSGyXK/gpt-image-1-ta-Fasolka-szpara.png",
+        "image": "przepisy/Obiadowe/zdjecia/fasolka-szparagowa.jpg",
         "search": "fasolka szparagowa"
       },
       {
@@ -451,7 +456,7 @@
       {
         "title": "One-pot makaron z sosem z dyni i kurczakiem",
         "path": "przepisy/Obiadowe/One-pot makaron z sosem z dyni i kurczakiem.md",
-        "image": "https://i.ibb.co/nq7qxp3r/1770919641727.png",
+        "image": "przepisy/Obiadowe/zdjecia/one-pot-makaron-z-sosem-z-dyni-i-kurczakiem.jpg",
         "time": 25,
         "search": "one-pot makaron z sosem z dyni i kurczakiem 500g piersi z kurczaka 1 puszka puree z dyni 2 szklanki bulionu 100-150 ml mleczka kokosowego (reszta z puszki po pulpetach) 2 zabki czosnku (przecisniete) 2 garscie swiezego szpinaku makaron (oddzielnie pszenny i bezglutenowy)"
       },
@@ -463,7 +468,7 @@
       {
         "title": "Pieczone udka z kurczaka w cytrynie i tymianku z batatami",
         "path": "przepisy/Obiadowe/Pieczone udka z kurczaka w cytrynie i tymianku z batatami.md",
-        "image": "https://i.ibb.co/yFRwFyt3/1770545263855.png",
+        "image": "przepisy/Obiadowe/zdjecia/pieczone-udka-z-kurczaka-w-cytrynie-i-tymianku-z-batatami.jpg",
         "amount": "Obiad na 2 dni",
         "time": 60,
         "search": "pieczone udka z kurczaka w cytrynie i tymianku z batatami bataty (slodkie ziemniaki): 2–3 duze sztuki (ok. 600–800 g) marchew: 3–4 srednie sztuki cytryna: 1 duza sztuka (najlepiej ekologiczna, bo uzyjemy skorki) czosnek: 1 glowka (uzyjemy kilku zabkow) swiezy tymianek: 1 doniczka lub peczek (mozna zastapic suszonym – 2 lyzki) czerwona cebula: 2 sztuki (opcjonalnie, dla slodyczy) udka z kurczaka (cwiartki) lub podudzia: ok. 1 kg (lub 4-6 sztuk, w zaleznosci od wielkosci rodziny) oliwa z oliwek: ok. 5–6 lyzek sol pieprz czarny slodka papryka (mielona): 1 lyzeczka"
