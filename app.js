@@ -8,9 +8,10 @@ const BRANCH = 'main';
 const GITHUB = `https://github.com/${REPO}`;
 const FALLBACK_IMAGE = 'dish.jpeg';
 const DESKTOP_QUERY = window.matchMedia('(min-width: 1100px)');
-const QUICK_TAG = '⏱ do 30 min';   // filtr wirtualny - po polu `time`, nie po tagach
+const QUICK_TAG = 'do 30 min';   // filtr wirtualny - po polu `time`, nie po tagach
 const QUICK_MINUTES = 30;
-const MAX_GITHUB_URL = 2000;   // dłuższe adresy GitHub odrzuca albo gubi przy logowaniu
+const MAX_GITHUB_URL = 2000;
+const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)');   // dłuższe adresy GitHub odrzuca albo gubi przy logowaniu
 
 // --- Stan ---
 let categories = [];        // [{category, recipes:[...]}] z recipes.json
@@ -176,7 +177,7 @@ async function loadRecipe(recipe, { push = true } = {}) {
     if (push) history.pushState(null, '', recipeUrl(recipe));
     addToRecent(recipe);
     updateFavoriteIcon();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: REDUCED_MOTION.matches ? 'auto' : 'smooth' });
 }
 
 function renderRecipeMeta(recipe, portionControl, source) {
@@ -434,7 +435,7 @@ function renderTagFilter() {
     tags.forEach(tag => chips.push(el('button', {
         type: 'button', className: `tag${tag === activeTag ? ' active' : ''}`,
         onclick: () => setTag(tag === activeTag ? null : tag),
-    }, tag, tag === activeTag ? icon('x') : null)));
+    }, tag === QUICK_TAG ? icon('clock') : null, tag, tag === activeTag ? icon('x') : null)));
     tagFilter.hidden = chips.length === 0;
     tagFilter.replaceChildren(...chips);
 }

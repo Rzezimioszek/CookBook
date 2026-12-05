@@ -6,14 +6,15 @@
 /* --- Tokeny ------------------------------------------------------------ */
 :root {
   /* kolory (jasny motyw) */
-  --primary: #005e99;
-  --primary-hover: #004a7a;
+  --primary: #2f7d32;           /* bazyliowy */
+  --primary-hover: #25642a;
   --on-primary: #ffffff;
   --primary-soft: color-mix(in srgb, var(--primary) 10%, transparent);
   --bg: #ffffff;
   --surface: #ffffff;           /* karty */
   --surface-2: #f4f4f5;         /* tła pól, chipów */
-  --border: #e2e2e5;
+  --border: #e2e2e5;            /* ozdobne obramowania kart */
+  --border-strong: #8a8a93;     /* obramowania pól i przycisków – kontrast ≥ 3:1 (WCAG 1.4.11) */
   --text: #1f1f22;
   --text-2: #5c5c66;            /* drugorzędny */
   --danger: #d32f2f;
@@ -35,16 +36,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --primary: #4aa8ff;
-    --primary-hover: #74bcff;
-    --on-primary: #0b1a28;
+    --primary: #6cc570;
+    --primary-hover: #8ed492;
+    --on-primary: #0b1a0c;
     --bg: #121214;
     --surface: #1a1a1d;
     --surface-2: #26262a;
     --border: #34343a;
+    --border-strong: #74747e;
     --text: #ececef;
     --text-2: #a5a5ae;
-    --danger: #ef5350;
+    --danger: #d63c3c;          /* biały tekst na nim ≥ 4,5:1 */
     --glass: rgba(28, 28, 31, 0.85);
     --shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
     --shadow-lg: 0 8px 28px rgba(0, 0, 0, 0.5);
@@ -116,7 +118,7 @@ body.has-timers main { padding-bottom: 190px; }
 
 .btn-icon {
   width: var(--tap); height: var(--tap); padding: 0; border-radius: 50%;
-  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text);
 }
 .btn-icon:hover { border-color: var(--primary); color: var(--primary); }
 .btn-icon.on { color: var(--danger); border-color: var(--danger); }
@@ -137,7 +139,7 @@ body.has-timers main { padding-bottom: 190px; }
 /* --- Elementy wspólne: pola ------------------------------------------- */
 input[type="text"], input[type="search"], input[type="url"], select, textarea {
   width: 100%; padding: 0.75rem 1.1rem; font: inherit; font-size: 0.95rem;
-  border: 1px solid var(--border); border-radius: var(--r-pill);
+  border: 1px solid var(--border-strong); border-radius: var(--r-pill);
   background: var(--surface-2); color: var(--text); transition: border-color 0.15s, background 0.15s;
 }
 input:focus, select:focus, textarea:focus {
@@ -173,6 +175,7 @@ input:focus, select:focus, textarea:focus {
 .filter-row::-webkit-scrollbar { display: none; }
 .filter-row .tag { flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; font-size: var(--fs-sm); padding: 0.35rem 0.85rem; }
 .filter-row .tag .icon { width: 14px; height: 14px; }
+.tag { display: inline-flex; align-items: center; gap: 0.3rem; }
 
 .home-section { display: flex; flex-direction: column; gap: var(--s3); margin-top: var(--s2); }
 .section-head { display: flex; align-items: center; justify-content: space-between; }
@@ -267,7 +270,7 @@ a.meta-item:hover { color: var(--primary); }
 .portion-btn, .portion-reset {
   font: inherit; width: 28px; height: 28px; padding: 0; border-radius: 50%; cursor: pointer; line-height: 1;
   display: inline-flex; align-items: center; justify-content: center;
-  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text);
 }
 .portion-btn:disabled { opacity: 0.35; cursor: default; }
 .portion-reset { border: none; background: transparent; color: var(--primary); }
@@ -521,4 +524,9 @@ body.has-timers .toast { bottom: calc(1.25rem + 130px); }
   .recipe-hero img { max-height: 220px; }
   .timer-chip { border: none; background: none; padding: 0; color: inherit; }
   .timer-chip .icon { display: none; }
+}
+
+/* --- Ograniczony ruch (ustawienie systemu) ----------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; scroll-behavior: auto !important; }
 }
