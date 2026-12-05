@@ -42,6 +42,10 @@
     <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.8 9.8 0 0 0-6.7 2.7L3 8"/><path d="M3 3v5h5"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
     <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4M2 6h1.9c1.5 0 2.9.9 3.6 2.2M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></symbol>
   </svg>
   <header>
     <a href="./"><h1 id="siteTitle">CookBook</h1></a>
@@ -49,16 +53,50 @@
 
   <main>
     <!-- Panel boczny -->
+    <!-- Panel boczny (tylko komputer): wszystkie przepisy wg kategorii -->
     <aside id="sidePanel">
-      <input type="search" id="search" placeholder="Szukaj przepisu lub składnika…" autocomplete="off">
-      <div id="tagFilter" class="tags" hidden></div>
+      <h2 class="side-heading">Wszystkie przepisy</h2>
       <div id="recipeList"></div>
-      <button id="installBtn" class="text-btn" hidden>📲 Zainstaluj aplikację</button>
     </aside>
 
     <!-- Treść -->
     <div id="contentArea">
-      <div id="suggestedRecipes" class="suggestedRecipes"></div>
+      <!-- Ekran główny -->
+      <section id="homeView" class="home">
+        <div class="search-box">
+          <svg class="icon"><use href="#i-search"/></svg>
+          <input type="search" id="search" placeholder="Szukaj przepisu lub składnika…" autocomplete="off" enterkeyhint="search">
+          <button type="button" id="searchClear" class="search-clear" title="Wyczyść" hidden><svg class="icon"><use href="#i-x"/></svg></button>
+        </div>
+        <div id="tagFilter" class="tags filter-row" hidden></div>
+
+        <!-- Wyniki wyszukiwania / filtra -->
+        <div id="homeResults" class="results" hidden>
+          <p id="resultsCount" class="muted"></p>
+          <ul id="resultsList" class="result-list"></ul>
+        </div>
+
+        <!-- Sekcje domyślne -->
+        <div id="homeSections">
+          <section id="recentSection" class="home-section" hidden>
+            <h2 class="section-heading">Ostatnio oglądane</h2>
+            <div id="recentStrip" class="strip"></div>
+          </section>
+          <section class="home-section">
+            <h2 class="section-heading">Kategorie</h2>
+            <div id="categoryTiles" class="category-tiles"></div>
+          </section>
+          <section class="home-section">
+            <div class="section-head">
+              <h2 class="section-heading">Może coś z tego?</h2>
+              <button type="button" id="shuffleBtn" class="link-btn"><svg class="icon"><use href="#i-shuffle"/></svg><span>Losuj</span></button>
+            </div>
+            <div id="suggestedRecipes" class="suggestedRecipes"></div>
+          </section>
+        </div>
+
+        <button id="installBtn" class="text-btn install-btn" hidden>Zainstaluj aplikację na telefonie</button>
+      </section>
 
       <article id="previewPanel" hidden>
         <div id="recipeHero" class="recipe-hero"></div>
@@ -108,45 +146,48 @@
     <div id="timerPanel" class="timer-panel" aria-live="polite" hidden></div>
 
     <!-- Dolny pasek -->
-    <nav id="bottomDock">
-      <button id="mineBtn" title="Ulubione i ostatnie">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-        <span>Moje</span>
+    <nav id="bottomDock" aria-label="Nawigacja">
+      <button id="homeBtn" data-nav="home" title="Przepisy">
+        <svg class="icon"><use href="#i-book"/></svg><span>Przepisy</span>
+      </button>
+      <button id="favoritesBtn" data-nav="favorites" title="Ulubione">
+        <svg class="icon"><use href="#i-heart"/></svg><span>Ulubione</span>
+      </button>
+      <button id="shoppingBtn" data-nav="shopping" title="Lista zakupów">
+        <svg class="icon"><use href="#i-cart"/></svg><span>Zakupy</span>
         <span id="shoppingBadge" class="dock-badge" hidden></span>
       </button>
-      <button id="addBtn" title="Dodaj przepis">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        <span>Dodaj</span>
-      </button>
-      <button id="burgerBtn" title="Lista przepisów">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-        <span>Przepisy</span>
+      <button id="addBtn" data-nav="add" title="Dodaj przepis">
+        <svg class="icon"><use href="#i-plus"/></svg><span>Dodaj</span>
       </button>
     </nav>
 
-    <!-- Szuflada: ulubione + ostatnie -->
-    <div id="drawerMine" class="drawer">
-      <button class="drawer-close" title="Zamknij">✕</button>
-      <h3>🛒 Lista zakupów</h3>
+    <!-- Szuflada: ulubione -->
+    <div id="drawerFavorites" class="drawer">
+      <button class="drawer-close" title="Zamknij"><svg class="icon"><use href="#i-x"/></svg></button>
+      <h3>Ulubione</h3>
+      <ul id="favoriteRecipes" class="result-list"></ul>
+    </div>
+
+    <!-- Szuflada: lista zakupów -->
+    <div id="drawerShopping" class="drawer">
+      <button class="drawer-close" title="Zamknij"><svg class="icon"><use href="#i-x"/></svg></button>
+      <h3>Lista zakupów</h3>
       <div id="shoppingList" class="shopping-list"></div>
       <form id="shoppingAddForm" class="shopping-add">
         <input type="text" name="item" placeholder="Dopisz coś do listy…" autocomplete="off">
         <button type="submit" class="text-btn">Dodaj</button>
       </form>
       <div id="shoppingActions" class="form-row shopping-actions" hidden>
-        <button type="button" id="shoppingShareBtn" class="text-btn">📤 Udostępnij</button>
+        <button type="button" id="shoppingShareBtn" class="text-btn"><svg class="icon"><use href="#i-share"/></svg>Udostępnij</button>
         <button type="button" id="shoppingClearDoneBtn" class="text-btn">Usuń kupione</button>
         <button type="button" id="shoppingClearBtn" class="text-btn">Wyczyść</button>
       </div>
-      <h3>Ulubione</h3>
-      <div id="favoriteRecipes" class="stored-list"></div>
-      <h3>Ostatnio oglądane</h3>
-      <div id="recentRecipes" class="stored-list"></div>
     </div>
 
     <!-- Szuflada: dodawanie przepisu -->
     <div id="drawerAdd" class="drawer">
-      <button class="drawer-close" title="Zamknij">✕</button>
+      <button class="drawer-close" title="Zamknij"><svg class="icon"><use href="#i-x"/></svg></button>
 
       <h3>Import z linku</h3>
       <p class="muted">Wklej adres przepisu (np. z Ani Gotuje, Kwestii Smaku). Otworzy się formularz na GitHubie –

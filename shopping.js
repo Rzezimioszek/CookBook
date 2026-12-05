@@ -112,7 +112,7 @@
         if (!container) return;
         $('shoppingActions').hidden = items.length === 0;
         if (items.length === 0) {
-            container.replaceChildren(el('p', { className: 'muted', textContent: 'Pusto. Dodaj składniki przyciskiem „🛒 Do zakupów” przy przepisie.' }));
+            container.replaceChildren(el('p', { className: 'muted', textContent: 'Pusto. Dodaj składniki ikoną wózka przy przepisie albo dopisz coś poniżej.' }));
             return;
         }
 
