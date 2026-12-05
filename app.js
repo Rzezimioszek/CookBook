@@ -61,6 +61,7 @@ const storage = {
 };
 
 function toast(message) {
+    document.querySelectorAll('.toast').forEach(old => old.remove());   // jeden komunikat naraz
     const t = el('div', { className: 'toast', textContent: message });
     document.body.append(t);
     setTimeout(() => t.classList.add('show'));
@@ -142,8 +143,8 @@ async function loadRecipe(recipe, { push = true } = {}) {
     document.body.classList.add('recipe-active');
     document.title = `${recipe.title} – CookBook`;
     recipeTitle.textContent = recipe.title;
-    renderRecipeMeta(recipe);
     preview.innerHTML = formatRecipeContent(marked.parse(md), recipe);
+    renderRecipeMeta(recipe, Portions.enhance(recipe));
     Cooking.enhance(recipe);
 
     suggestedRecipes.hidden = true;
@@ -160,11 +161,12 @@ async function loadRecipe(recipe, { push = true } = {}) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function renderRecipeMeta(recipe) {
+function renderRecipeMeta(recipe, portionControl) {
     const items = [];
     if (recipe.time) items.push(el('span', { textContent: `⏱ ${formatMinutes(recipe.time)}` }));
-    if (recipe.servings) items.push(el('span', { textContent: `🍽 ${recipe.servings} ${portionWord(recipe.servings)}` }));
-    else if (recipe.amount) items.push(el('span', { textContent: `🍽 ${recipe.amount}` }));
+    if (portionControl) items.push(portionControl);
+    else if (recipe.servings) items.push(el('span', { textContent: `🍽 ${recipe.servings} ${portionWord(recipe.servings)}` }));
+    if (recipe.amount && !recipe.servings) items.push(el('span', { textContent: portionControl ? `(${recipe.amount})` : `🍽 ${recipe.amount}` }));
     (recipe.tags || []).forEach(tag => items.push(el('button', {
         className: 'tag', textContent: tag, type: 'button',
         onclick: () => { setTag(tag); sidePanel.classList.add('open'); },
@@ -527,6 +529,11 @@ function setupEventListeners() {
     DESKTOP_QUERY.addEventListener('change', () => activateTab(currentTab));
 
     $('exportPdfBtn').onclick = () => window.print();
+    $('addShoppingBtn').onclick = () => {
+        if (!current) return;
+        const added = Shopping.addFromRecipe(current);
+        toast(added ? `Dodano ${added} ${added === 1 ? 'składnik' : 'składników'} do listy zakupów.` : 'Te składniki już są na liście.');
+    };
     $('addFav').onclick = toggleFavorite;
     $('copyTextBtn').onclick = () => navigator.clipboard.writeText(`${recipeTitle.textContent}\n\n${preview.innerText}`)
         .then(() => toast('Skopiowano tekst.'));

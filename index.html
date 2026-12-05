@@ -17,6 +17,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
   <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" defer></script>
+  <script src="portions.js" defer></script>
+  <script src="shopping.js" defer></script>
   <script src="cooking.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -43,6 +45,7 @@
         <div id="recipeMeta" class="recipe-meta" hidden></div>
         <div class="recipe-toolbar">
           <button type="button" id="cookModeBtn" class="cook-btn" aria-pressed="false">🍳 Tryb gotowania</button>
+          <button type="button" id="addShoppingBtn" class="cook-btn">🛒 Do zakupów</button>
           <div id="layoutToggle" class="layout-toggle" role="radiogroup" aria-label="Układ przepisu">
             <button type="button" data-layout="tabs" role="radio">Osobno</button>
             <button type="button" data-layout="combined" role="radio">Razem</button>
@@ -93,6 +96,7 @@
       <button id="mineBtn" title="Ulubione i ostatnie">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
         <span>Moje</span>
+        <span id="shoppingBadge" class="dock-badge" hidden></span>
       </button>
       <button id="addBtn" title="Dodaj przepis">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
@@ -107,6 +111,17 @@
     <!-- Szuflada: ulubione + ostatnie -->
     <div id="drawerMine" class="drawer">
       <button class="drawer-close" title="Zamknij">✕</button>
+      <h3>🛒 Lista zakupów</h3>
+      <div id="shoppingList" class="shopping-list"></div>
+      <form id="shoppingAddForm" class="shopping-add">
+        <input type="text" name="item" placeholder="Dopisz coś do listy…" autocomplete="off">
+        <button type="submit" class="text-btn">Dodaj</button>
+      </form>
+      <div id="shoppingActions" class="form-row shopping-actions" hidden>
+        <button type="button" id="shoppingShareBtn" class="text-btn">📤 Udostępnij</button>
+        <button type="button" id="shoppingClearDoneBtn" class="text-btn">Usuń kupione</button>
+        <button type="button" id="shoppingClearBtn" class="text-btn">Wyczyść</button>
+      </div>
       <h3>Ulubione</h3>
       <div id="favoriteRecipes" class="stored-list"></div>
       <h3>Ostatnio oglądane</h3>

@@ -260,7 +260,7 @@ details li a { text-decoration: none; color: var(--text); display: block; paddin
 .layout-toggle button.active { background: var(--bg); color: var(--primary); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
 .section-ingredients, .section-preparation { scroll-margin-top: calc(var(--header-height) + 1rem); }
 @media (min-width: 1100px) { .layout-toggle { display: none; } }
-@media print { .layout-toggle, .recipe-toolbar, .cook-tools, .timer-panel { display: none !important; } }
+@media print { .layout-toggle, .recipe-toolbar, .cook-tools, .timer-panel, .portion-btn, .portion-reset { display: none !important; } }
 
 /* Recipe toolbar + cooking mode */
 .recipe-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 0 0 1.25rem; }
@@ -289,6 +289,36 @@ details li a { text-decoration: none; color: var(--text); display: block; paddin
   box-shadow: inset 3px 0 0 var(--primary);
 }
 body.cooking-mode #preview { font-size: 1.08rem; }
+
+/* Portions */
+.portion-control { display: inline-flex; align-items: center; gap: 0.35rem; }
+.portion-btn, .portion-reset {
+  font: inherit; width: 28px; height: 28px; padding: 0; border-radius: 50%; cursor: pointer; line-height: 1;
+  border: 1px solid var(--gray-medium); background: var(--bg); color: var(--text);
+}
+.portion-btn:disabled { opacity: 0.35; cursor: default; }
+.portion-reset { border: none; background: transparent; color: var(--primary); }
+.portion-value { min-width: 5.5ch; text-align: center; font-weight: 600; color: var(--text); }
+.qty.scaled { color: var(--primary); font-weight: 600; }
+
+/* Shopping list */
+#bottomDock button { position: relative; }
+.dock-badge {
+  position: absolute; top: -4px; right: 4px; min-width: 18px; height: 18px; padding: 0 5px; box-sizing: border-box;
+  border-radius: 9px; background: #d32f2f; color: #fff !important; font-size: 11px !important; font-weight: 700;
+  line-height: 18px !important; text-align: center;
+}
+.shopping-list ul { list-style: none; padding: 0; margin: 0.25rem 0 0.75rem; }
+.shopping-list li { display: flex; align-items: center; gap: 0.5rem; border-bottom: 1px solid var(--gray-light); }
+.shopping-list label { flex: 1; display: flex; align-items: flex-start; gap: 0.6rem; padding: 0.45rem 0; cursor: pointer; }
+.shopping-list input[type="checkbox"] { width: 18px; height: 18px; margin-top: 0.2rem; accent-color: var(--primary); flex-shrink: 0; }
+.shopping-list li.done span { text-decoration: line-through; opacity: 0.5; }
+.shop-group-head { display: flex; align-items: center; justify-content: space-between; margin-top: 0.5rem; color: var(--primary); }
+.shop-x { border: none; background: transparent; color: var(--text-secondary); cursor: pointer; font-size: 0.85rem; padding: 0.3rem 0.4rem; }
+.shopping-add { display: flex; gap: 0.5rem; align-items: center; margin: 0.5rem 0; }
+.shopping-add input { margin: 0 !important; }
+.shopping-actions { flex-wrap: wrap; margin-bottom: 0.5rem; }
+.shopping-actions .text-btn { padding: 0.4rem 0.8rem; font-size: 0.85rem; }
 
 /* Timer chips & panel */
 .timer-chip {

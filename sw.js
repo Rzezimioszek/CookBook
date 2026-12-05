@@ -8,7 +8,7 @@
  *
  * Zmień VERSION przy zmianie listy plików aplikacji.
  */
-const VERSION = 'v4';
+const VERSION = 'v5';
 const APP_CACHE = `cookbook-app-${VERSION}`;
 const IMG_CACHE = 'cookbook-img';
 const MAX_IMAGES = 150;
@@ -18,6 +18,8 @@ const APP_SHELL = [
   'index.html',
   'app.js',
   'cooking.js',
+  'portions.js',
+  'shopping.js',
   'style.css',
   'recipes.json',
   'manifest.json',
