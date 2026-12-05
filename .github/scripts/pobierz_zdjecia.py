@@ -29,6 +29,7 @@ import re
 import sys
 import time
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 import urllib.error
 import urllib.request
 from urllib.parse import urlparse
@@ -58,29 +59,39 @@ def slugify(text):
     return re.sub(r"[^a-z0-9]+", "-", text).strip("-")[:80] or "zdjecie"
 
 
-def download(url, attempts=3, timeout=60):
-    """Zwraca (bajty, content-type). i.ibb.co bywa powolne - kilka prób z przerwą."""
+def download(url, attempts=2, timeout=30, max_seconds=90):
+    """
+    Zwraca (bajty, content-type). i.ibb.co bywa bardzo powolne, więc oprócz timeoutu
+    na połączenie jest też limit na całe pobieranie (max_seconds) - wolny transfer
+    nie zablokuje skryptu.
+    """
     request = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (compatible; CookBookImages/1.0)",
         "Accept": "image/*",
     })
     last_error = None
     for attempt in range(1, attempts + 1):
+        started = time.monotonic()
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 ctype = (response.headers.get_content_type() or "").lower()
                 if not ctype.startswith("image/"):
                     raise ValueError(f"to nie obrazek ({ctype})")
-                data = response.read(MAX_BYTES + 1)
-                if len(data) > MAX_BYTES:
-                    raise ValueError("plik za duży")
-                return data, ctype
-        except (urllib.error.URLError, TimeoutError, ValueError, ConnectionError) as err:
+                chunks, size = [], 0
+                while chunk := response.read(64 * 1024):
+                    chunks.append(chunk)
+                    size += len(chunk)
+                    if size > MAX_BYTES:
+                        raise ValueError("plik za duży")
+                    if time.monotonic() - started > max_seconds:
+                        raise TimeoutError(f"pobieranie trwa ponad {max_seconds} s")
+                return b"".join(chunks), ctype
+        except (urllib.error.URLError, TimeoutError, ValueError, ConnectionError, OSError) as err:
             last_error = err
             if isinstance(err, urllib.error.HTTPError) and err.code == 404:
                 break
             if attempt < attempts:
-                time.sleep(5 * attempt)
+                time.sleep(3)
     raise RuntimeError(last_error)
 
 
@@ -128,60 +139,91 @@ def compress_fallback():
     print(f"dish.jpeg: {before // 1024} KB -> {len(data) // 1024} KB")
 
 
-def process(path, write):
+def find_urls(path):
     with open(path, encoding="utf-8") as f:
         text = f.read()
     urls = [m.group(2) for m in MD_IMAGE.finditer(text)] + [m.group(2) for m in FRONT_IMAGE.finditer(text)]
-    urls = list(dict.fromkeys(u for u in urls if urlparse(u).hostname in HOSTS))
-    if not urls:
-        return 0, 0
+    return list(dict.fromkeys(u for u in urls if urlparse(u).hostname in HOSTS))
 
-    rel = os.path.relpath(path, ROOT)
-    if not write:
-        print(f"{rel}: {len(urls)} do pobrania")
-        return len(urls), 0
 
-    slug = slugify(os.path.splitext(os.path.basename(path))[0])
-    directory = os.path.join(os.path.dirname(path), IMAGE_DIR)
-    replacements, failed = {}, 0
-    for url in urls:
-        try:
-            data, ctype = download(url)
-            name, size = save_image(data, ctype, directory, slug)
-            replacements[url] = f"{IMAGE_DIR}/{name}"
-            print(f"{rel}: {url} -> {IMAGE_DIR}/{name} ({size // 1024} KB)")
-        except Exception as err:  # noqa: BLE001 - jedno zdjęcie nie może zatrzymać reszty
-            failed += 1
-            print(f"{rel}: NIE POBRANO {url}: {err}", file=sys.stderr)
-
-    if replacements:
-        text = MD_IMAGE.sub(lambda m: m.group(1) + replacements.get(m.group(2), m.group(2)) + m.group(3), text)
-        text = FRONT_IMAGE.sub(lambda m: m.group(1) + replacements.get(m.group(2), m.group(2)), text)
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(text)
-    return len(replacements), failed
+def apply_replacements(path, replacements):
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    text = MD_IMAGE.sub(lambda m: m.group(1) + replacements.get(m.group(2), m.group(2)) + m.group(3), text)
+    text = FRONT_IMAGE.sub(lambda m: m.group(1) + replacements.get(m.group(2), m.group(2)), text)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--zapisz", action="store_true", help="pobierz zdjęcia i zmień linki w plikach")
+    parser.add_argument("--limit-minut", type=float, default=15,
+                        help="po tylu minutach nie zaczynaj nowych pobrań (reszta przy kolejnym uruchomieniu)")
+    parser.add_argument("--watki", type=int, default=6, help="ile zdjęć pobierać jednocześnie")
     parser.add_argument("pliki", nargs="*", help="tylko te pliki .md (domyślnie wszystkie)")
     args = parser.parse_args()
 
+    files = [os.path.abspath(p) for p in args.pliki] or sorted(glob.glob(os.path.join(ROOT, "przepisy", "*", "*.md")))
+    tasks = [(path, url) for path in files for url in find_urls(path)]
+
+    if not args.zapisz:
+        for path, url in tasks:
+            print(f"{os.path.relpath(path, ROOT)}: {url}")
+        print(f"\nDo pobrania: {len(tasks)} zdjęć (podgląd, użyj --zapisz)")
+        return
+
     if Image is None:
         print("Uwaga: brak Pillow (pip install pillow) - zdjęcia nie będą zmniejszane.", file=sys.stderr)
+    print(f"Do pobrania: {len(tasks)} zdjęć, {args.watki} naraz, limit {args.limit_minut:g} min", flush=True)
 
-    files = [os.path.abspath(p) for p in args.pliki] or sorted(glob.glob(os.path.join(ROOT, "przepisy", "*", "*.md")))
-    done = failed = 0
-    for path in files:
-        ok, bad = process(path, args.zapisz)
-        done, failed = done + ok, failed + bad
+    deadline = time.monotonic() + args.limit_minut * 60
 
-    if args.zapisz:
-        compress_fallback()
-        print(f"\nPobrano: {done}, nie udało się: {failed}" + (" (spróbuję przy kolejnym uruchomieniu)" if failed else ""))
-    else:
-        print(f"\nDo pobrania: {done} zdjęć (podgląd, użyj --zapisz)")
+    def job(task):
+        if time.monotonic() > deadline:
+            return task, None, "pominięto - koniec limitu czasu"
+        try:
+            return task, download(task[1]), None
+        except Exception as err:  # noqa: BLE001 - jedno zdjęcie nie może zatrzymać reszty
+            return task, None, str(err)
+
+    results = {}   # path -> {url: (data, ctype)}
+    failed = skipped = 0
+    with ThreadPoolExecutor(max_workers=args.watki) as pool:
+        for (path, url), downloaded, error in pool.map(job, tasks):
+            rel = os.path.relpath(path, ROOT)
+            if downloaded:
+                results.setdefault(path, {})[url] = downloaded
+                print(f"OK   {rel}", flush=True)
+            elif error.startswith("pominięto"):
+                skipped += 1
+            else:
+                failed += 1
+                print(f"BŁĄD {rel}: {url}: {error}", flush=True)
+
+    # Zapis po kolei - nazwy plików muszą być unikalne w obrębie folderu.
+    saved = 0
+    for path, images in results.items():
+        slug = slugify(os.path.splitext(os.path.basename(path))[0])
+        directory = os.path.join(os.path.dirname(path), IMAGE_DIR)
+        replacements = {}
+        for url, (data, ctype) in images.items():
+            try:
+                name, size = save_image(data, ctype, directory, slug)
+            except Exception as err:  # noqa: BLE001 - np. uszkodzony plik graficzny
+                failed += 1
+                print(f"BŁĄD {os.path.relpath(path, ROOT)}: nie da się przetworzyć {url}: {err}")
+                continue
+            replacements[url] = f"{IMAGE_DIR}/{name}"
+            saved += 1
+            print(f"     {os.path.relpath(path, ROOT)} -> {IMAGE_DIR}/{name} ({size // 1024} KB)")
+        if replacements:
+            apply_replacements(path, replacements)
+
+    compress_fallback()
+    rest = failed + skipped
+    print(f"\nZapisano: {saved}, nie udało się: {failed}, pominięto (limit czasu): {skipped}"
+          + (" - pozostałe przy kolejnym uruchomieniu" if rest else ""))
 
 
 if __name__ == "__main__":

@@ -35,9 +35,11 @@ jobs:
         run: pip install --quiet pillow
 
       - name: Pobranie zdjęć z i.ibb.co do repozytorium
-        # Nieudane pobrania nie przerywają aktualizacji - zostają linkami do następnego razu.
-        run: python .github/scripts/pobierz_zdjecia.py --zapisz
+        # Nieudane / niepobrane w limicie czasu zdjęcia zostają linkami do następnego uruchomienia.
+        # Błąd tego kroku nie blokuje aktualizacji ani zapisu tego, co już się pobrało.
+        run: python -u .github/scripts/pobierz_zdjecia.py --zapisz --limit-minut 12
         timeout-minutes: 20
+        continue-on-error: true
 
       - name: Aktualizacja recipes.json
         run: python to_json.py
