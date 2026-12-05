@@ -83,6 +83,18 @@
         "search": "babeczki na jogurcie 1 maly jogurt w kubeczku (150g) 3 kubeczki maki 1,5 kubeczka cukru 1 lyzeczka cukru waniliowego 1,5 lyzeczki proszku do pieczenia 3 jajka 1 kubeczek oleju roslinnego cukier puder do posypania"
       },
       {
+        "title": "Biszkopty BMK",
+        "path": "przepisy/Inne/Biszkopty BMK.md",
+        "tags": [
+          "bez glutenu",
+          "bez mleka",
+          "bez kukurydzy"
+        ],
+        "servings": "1",
+        "time": 20,
+        "search": "biszkopty bmk bez glutenu bez mleka bez kukurydzy • 2 duze jajka (temperatura pokojowa) • 40 g drobnego cukru lub cukru pudru • 30 g maki ryzowej • 20 g maki migdalowej (drobno mielonej) • 15 g skrobi z tapioki • szczypta soli (bez proszku do pieczenia!)"
+      },
+      {
         "title": "Budyń domowy",
         "path": "przepisy/Inne/Budyń domowy.md",
         "image": "przepisy/Inne/zdjecia/budyn-domowy.jpg",
