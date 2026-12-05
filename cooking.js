@@ -6,6 +6,9 @@
  * - czasy w krokach („gotuj 15 minut”) są klikalnymi minutnikami; minutniki działają
  *   też po przejściu do innego przepisu i po odświeżeniu strony.
  *
+ * - widok „krok po kroku”: pełny ekran, jeden krok naraz, duży tekst, przesuwanie palcem,
+ *   podgląd składników; przejście dalej odhacza krok.
+ *
  * Udostępnia window.Cooking = { enhance(recipe), leave() }.
  */
 (() => {
@@ -101,6 +104,14 @@
         const btn = $('resetChecksBtn');
         btn.hidden = !active || done === 0;
         btn.querySelector('span').textContent = `Wyczyść odhaczenia (${done})`;
+        $('stepViewBtn').hidden = !active || prepSteps().length === 0;
+        $('cookLinks').hidden = $('stepViewBtn').hidden && btn.hidden;
+    }
+
+    function persistChecks() {
+        const ids = [...document.querySelectorAll('#preview .checkable.done')].map(el => el.dataset.checkId);
+        saveChecks(recipe.path, ids);
+        markCurrentStep();
     }
 
     function markCurrentStep() {
@@ -115,9 +126,7 @@
         const item = e.target.closest('.checkable');
         if (!item || e.target.closest('a, button')) return;
         item.classList.toggle('done');
-        const ids = [...document.querySelectorAll('#preview .checkable.done')].map(el => el.dataset.checkId);
-        saveChecks(recipe.path, ids);
-        markCurrentStep();
+        persistChecks();
     }
 
     function resetChecks() {
@@ -125,6 +134,179 @@
         saveChecks(recipe.path, []);
         markCurrentStep();
     }
+
+    // --- Widok krok po kroku ---
+    let stepIndex = 0;
+    let sheetOpen = false;
+
+    function prepSteps() {
+        return [...document.querySelectorAll('#tab-preparation .checkable')];
+    }
+
+    /** Najbliższy wcześniejszy podnagłówek kroku (np. „Sos”), bez głównego „Przygotowanie”. */
+    function stepSection(step) {
+        let label = '';
+        const walker = document.createTreeWalker($('tab-preparation'), NodeFilter.SHOW_ELEMENT);
+        while (walker.nextNode()) {
+            const node = walker.currentNode;
+            if (node === step) break;
+            if (/^H[2-6]$/.test(node.nodeName)) label = node.textContent.trim();
+        }
+        return label;
+    }
+
+    function stepView() {
+        let view = $('stepView');
+        if (view) return view;
+        view = document.createElement('div');
+        view.id = 'stepView';
+        view.className = 'step-view';
+        view.setAttribute('role', 'dialog');
+        view.setAttribute('aria-modal', 'true');
+        view.setAttribute('aria-label', 'Gotowanie krok po kroku');
+        view.innerHTML = `
+            <div class="step-top">
+              <button type="button" class="btn-icon step-close" title="Zamknij widok kroków"></button>
+              <div class="step-progress"><span class="step-counter"></span><div class="step-bar"><i></i></div></div>
+              <button type="button" class="text-btn step-ingredients-btn">Składniki</button>
+            </div>
+            <div class="step-body">
+              <p class="step-section"></p>
+              <div class="step-text" aria-live="polite"></div>
+            </div>
+            <div class="step-nav">
+              <button type="button" class="btn step-prev"></button>
+              <button type="button" class="btn btn-primary step-next"></button>
+            </div>
+            <div class="step-sheet" hidden>
+              <div class="step-sheet-head"><strong>Składniki</strong><button type="button" class="btn-icon step-sheet-close" title="Zamknij"></button></div>
+              <div class="step-sheet-list"></div>
+            </div>`;
+        view.querySelector('.step-close').append(icon('x'));
+        view.querySelector('.step-sheet-close').append(icon('x'));
+        view.querySelector('.step-close').onclick = closeSteps;
+        view.querySelector('.step-prev').onclick = () => goStep(stepIndex - 1);
+        view.querySelector('.step-next').onclick = nextStep;
+        view.querySelector('.step-ingredients-btn').onclick = () => toggleSheet(!sheetOpen);
+        view.querySelector('.step-sheet-close').onclick = () => toggleSheet(false);
+        view.addEventListener('click', e => {
+            const chip = e.target.closest('.timer-chip');
+            if (chip) startTimer(Number(chip.dataset.seconds), stepLabel(chip));
+        });
+
+        // Przesuwanie palcem: w lewo = dalej, w prawo = wstecz.
+        let startX = 0, startY = 0;
+        const body = view.querySelector('.step-body');
+        body.addEventListener('touchstart', e => { startX = e.touches[0].clientX; startY = e.touches[0].clientY; }, { passive: true });
+        body.addEventListener('touchend', e => {
+            const dx = e.changedTouches[0].clientX - startX, dy = e.changedTouches[0].clientY - startY;
+            if (Math.abs(dx) > 60 && Math.abs(dy) < 60) dx < 0 ? nextStep() : goStep(stepIndex - 1);
+        });
+        document.body.append(view);
+        return view;
+    }
+
+    function openSteps(index) {
+        const steps = prepSteps();
+        if (!steps.length) return;
+        const firstOpen = steps.findIndex(el => !el.classList.contains('done'));
+        stepIndex = index ?? (firstOpen === -1 ? 0 : firstOpen);
+        stepView().hidden = false;
+        document.body.classList.add('step-view-open');
+        toggleSheet(false);
+        renderStep();
+    }
+
+    function closeSteps() {
+        const view = $('stepView');
+        if (!view || view.hidden) return;
+        view.hidden = true;
+        document.body.classList.remove('step-view-open');
+        // Przewiń listę do bieżącego kroku.
+        document.querySelector('#tab-preparation .checkable.current')?.scrollIntoView({ block: 'center' });
+    }
+
+    function goStep(i) {
+        const steps = prepSteps();
+        if (i < 0 || i >= steps.length) return;
+        stepIndex = i;
+        renderStep();
+    }
+
+    function nextStep() {
+        const steps = prepSteps();
+        const step = steps[stepIndex];
+        if (step && !step.classList.contains('done')) {
+            step.classList.add('done');
+            persistChecks();
+        }
+        if (stepIndex >= steps.length - 1) {
+            closeSteps();
+            window.toast?.('Wszystkie kroki zrobione. Smacznego!', 3000);
+            return;
+        }
+        goStep(stepIndex + 1);
+    }
+
+    function renderStep() {
+        const view = stepView();
+        const steps = prepSteps();
+        const step = steps[stepIndex];
+        if (!step) return closeSteps();
+        const clone = step.cloneNode(true);
+        clone.removeAttribute('class');
+        clone.removeAttribute('data-check-id');
+        const text = view.querySelector('.step-text');
+        text.replaceChildren(...clone.childNodes);
+        text.classList.toggle('done', step.classList.contains('done'));
+        view.querySelector('.step-section').textContent = stepSection(step);
+        view.querySelector('.step-counter').textContent = `Krok ${stepIndex + 1} z ${steps.length}`;
+        view.querySelector('.step-bar i').style.width = `${((stepIndex + 1) / steps.length) * 100}%`;
+        const prev = view.querySelector('.step-prev');
+        prev.disabled = stepIndex === 0;
+        prev.replaceChildren(icon('chevron'), document.createTextNode('Wstecz'));
+        const last = stepIndex === steps.length - 1;
+        view.querySelector('.step-next').replaceChildren(document.createTextNode(last ? 'Gotowe' : 'Dalej'), icon(last ? 'check' : 'chevron'));
+        view.querySelector('.step-body').scrollTop = 0;
+    }
+
+    function toggleSheet(open) {
+        sheetOpen = open;
+        const view = $('stepView');
+        if (!view) return;
+        view.querySelector('.step-sheet').hidden = !open;
+        if (open) renderSheet();
+    }
+
+    function renderSheet() {
+        const list = $('stepView').querySelector('.step-sheet-list');
+        const items = [];
+        $('tab-ingredients').querySelectorAll('h2, h3, h4, li.checkable').forEach(node => {
+            if (node.nodeName !== 'LI') {
+                items.push(Object.assign(document.createElement('p'), { className: 'step-sheet-group', textContent: node.textContent.trim() }));
+                return;
+            }
+            const row = document.createElement('button');
+            row.type = 'button';
+            row.className = `step-sheet-item${node.classList.contains('done') ? ' done' : ''}`;
+            row.textContent = node.textContent.trim();
+            row.onclick = () => {
+                node.classList.toggle('done');
+                persistChecks();
+                renderSheet();
+            };
+            items.push(row);
+        });
+        list.replaceChildren(...items);
+    }
+
+    document.addEventListener('keydown', e => {
+        const view = $('stepView');
+        if (!view || view.hidden) return;
+        if (e.key === 'Escape') { sheetOpen ? toggleSheet(false) : closeSteps(); e.stopPropagation(); }
+        else if (e.key === 'ArrowRight') nextStep();
+        else if (e.key === 'ArrowLeft') goStep(stepIndex - 1);
+    }, true);
 
     // --- Wykrywanie czasów w krokach ---
     // Liczebniki słowne spotykane w przepisach („trzy minuty”, „pół godziny”, „półtorej godziny”).
@@ -216,7 +398,7 @@
     }
 
     function stepLabel(chip) {
-        const step = chip.closest('li, p');
+        const step = chip.closest('.step-text, li, p');   // .step-text – widok krok po kroku
         const text = (step?.textContent || '').replace(/⏱/g, '').replace(/\s+/g, ' ').trim();
         return text.length > 60 ? `${text.slice(0, 57)}…` : text;
     }
@@ -428,16 +610,17 @@
         document.body.classList.toggle('cooking-mode', on);
         updateResetButton();
         if (on) {
+            openSteps();
             const ok = await requestWakeLock();
-            window.toast?.(ok
-                ? 'Ekran nie zgaśnie. Stuknij składnik lub krok, aby go odhaczyć.'
-                : 'Stuknij składnik lub krok, aby go odhaczyć.');
+            window.toast?.(ok ? 'Ekran nie zgaśnie, dopóki gotujesz.' : 'Tryb gotowania włączony.');
         } else {
+            closeSteps();
             releaseWakeLock();
         }
     }
 
     function enhance(r) {
+        closeSteps();
         recipe = r;
         restoreChecks();
         addTimerChips();
@@ -446,6 +629,7 @@
     }
 
     function leave() {
+        closeSteps();
         recipe = null;
         if (active) setActive(false);
     }
@@ -454,6 +638,7 @@
     document.addEventListener('DOMContentLoaded', () => {
         $('cookModeBtn').onclick = () => setActive(!active);
         $('resetChecksBtn').onclick = () => recipe && resetChecks();
+        $('stepViewBtn').onclick = () => openSteps();
         $('preview').addEventListener('click', e => {
             const chip = e.target.closest('.timer-chip');
             if (chip) {

@@ -307,7 +307,7 @@ a.meta-item:hover { color: var(--primary); }
   color: var(--text-2); cursor: pointer;
 }
 .recipe-tabs button.active { background: var(--text); border-color: var(--text); color: var(--bg); }
-#resetChecksBtn { margin-bottom: var(--s2); }
+.cook-links { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s5); margin-bottom: var(--s2); }
 /* W trybie zakładek pierwszy nagłówek sekcji („Składniki”, „Przygotowanie”) dubluje nazwę zakładki. */
 @media (max-width: 1099px) {
   #previewPanel:not([data-view="all"]) #preview section > :is(h1, h2):first-child { display: none; }
@@ -368,6 +368,61 @@ body.cooking-mode #preview { font-size: 1.08rem; }
 #preview.cooking .section-preparation .checkable.current {
   background: var(--primary-soft); box-shadow: inset 3px 0 0 var(--primary);
 }
+
+/* --- Widok krok po kroku --------------------------------------------- */
+.step-view {
+  position: fixed; inset: 0; z-index: 2050;          /* nad paskiem, pod minutnikami */
+  display: flex; flex-direction: column; background: var(--bg);
+  padding: max(var(--s3), env(safe-area-inset-top)) var(--s4) max(var(--s4), env(safe-area-inset-bottom));
+}
+body.step-view-open { overflow: hidden; }
+body.step-view-open #bottomDock { display: none; }
+body.step-view-open .timer-panel { bottom: calc(var(--s4) + 72px); }
+.step-top { display: flex; align-items: center; gap: var(--s3); }
+.step-progress { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.step-counter { font-size: var(--fs-sm); font-weight: 600; color: var(--text-2); }
+.step-bar { height: 6px; border-radius: var(--r-pill); background: var(--surface-2); overflow: hidden; }
+.step-bar i { display: block; height: 100%; background: var(--primary); border-radius: inherit; transition: width 0.25s; }
+.step-body {
+  flex: 1; overflow-y: auto; display: flex; flex-direction: column; justify-content: center;
+  padding: var(--s5) var(--s1); max-width: 720px; width: 100%; margin: 0 auto;
+}
+.step-section {
+  margin: 0 0 var(--s3); font-size: var(--fs-sm); font-weight: 700; letter-spacing: 0.04em;
+  text-transform: uppercase; color: var(--primary);
+}
+.step-section:empty { display: none; }
+.step-text { font-size: clamp(1.3rem, 5.2vw, 1.9rem); line-height: 1.45; font-weight: 500; }
+.step-text p { margin: 0 0 var(--s3); }
+.step-text.done { color: var(--text-2); }
+.step-text .timer-chip { font-size: 0.8em; padding: 0.1em 0.55em; }
+.step-nav { display: flex; gap: var(--s3); max-width: 720px; width: 100%; margin: 0 auto; }
+.step-nav .btn { flex: 1; min-height: 56px; font-size: var(--fs-lg); }
+.step-prev { background: var(--surface-2); color: var(--text); border: 1px solid var(--border-strong) !important; }
+.step-prev:disabled { opacity: 0.4; }
+.step-prev .icon { transform: rotate(90deg); }
+.step-next .icon { transform: rotate(-90deg); width: 22px; height: 22px; fill: none !important; stroke: currentColor !important; }
+.step-next .icon:has(use[href="#i-check"]) { transform: none; }
+
+/* składniki w widoku kroków: panel wysuwany od dołu */
+.step-sheet {
+  position: absolute; inset: auto 0 0 0; max-height: 70%; overflow-y: auto; z-index: 1;
+  background: var(--surface); border-top: 1px solid var(--border); border-radius: var(--r-lg) var(--r-lg) 0 0;
+  box-shadow: 0 -8px 28px rgba(0,0,0,0.18); padding: var(--s3) var(--s4) max(var(--s5), env(safe-area-inset-bottom));
+}
+.step-sheet-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--s2); font-size: var(--fs-lg); }
+.step-sheet-group { margin: var(--s3) 0 var(--s1); font-size: var(--fs-sm); font-weight: 700; color: var(--primary); }
+.step-sheet-item {
+  display: block; width: 100%; text-align: left; font: inherit; font-size: 1.05rem; color: var(--text);
+  padding: 0.6rem 0.4rem 0.6rem 2.2rem; border: none; border-bottom: 1px solid var(--border); background: none;
+  position: relative; cursor: pointer;
+}
+.step-sheet-item::before {
+  content: ''; position: absolute; left: 0.4rem; top: 0.85rem; width: 18px; height: 18px;
+  border: 2px solid var(--border-strong); border-radius: 50%;
+}
+.step-sheet-item.done { color: var(--text-2); text-decoration: line-through; }
+.step-sheet-item.done::before { background: var(--primary); border-color: var(--primary); }
 
 /* --- Minutniki --------------------------------------------------------- */
 .timer-panel {
@@ -518,7 +573,7 @@ body.has-timers .toast { bottom: calc(1.25rem + 130px); }
 /* --- Druk -------------------------------------------------------------- */
 @media print {
   header, #sidePanel, #bottomDock, .drawer, #suggestedRecipes, .recipe-actions-bar, .recipe-tabs,
-  #resetChecksBtn, .timer-panel, .portion-btn, .portion-reset, .toast { display: none !important; }
+  .cook-links, .step-view, .timer-panel, .portion-btn, .portion-reset, .toast { display: none !important; }
   main { display: block; padding: 0; }
   .section-ingredients, .section-preparation { display: block !important; border: none; padding: 0; position: static; max-height: none; }
   .recipe-hero img { max-height: 220px; }
