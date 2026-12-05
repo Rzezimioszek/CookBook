@@ -474,6 +474,20 @@
         "search": "pieczone udka z kurczaka w cytrynie i tymianku z batatami bataty (slodkie ziemniaki): 2–3 duze sztuki (ok. 600–800 g) marchew: 3–4 srednie sztuki cytryna: 1 duza sztuka (najlepiej ekologiczna, bo uzyjemy skorki) czosnek: 1 glowka (uzyjemy kilku zabkow) swiezy tymianek: 1 doniczka lub peczek (mozna zastapic suszonym – 2 lyzki) czerwona cebula: 2 sztuki (opcjonalnie, dla slodyczy) udka z kurczaka (cwiartki) lub podudzia: ok. 1 kg (lub 4-6 sztuk, w zaleznosci od wielkosci rodziny) oliwa z oliwek: ok. 5–6 lyzek sol pieprz czarny slodka papryka (mielona): 1 lyzeczka"
       },
       {
+        "title": "Pizza bezglutenowa",
+        "path": "przepisy/Obiadowe/Pizza bezglutenowa.md",
+        "tags": [
+          "bez glutenu",
+          "bez mleka",
+          "bez kukurydzy",
+          "pizza",
+          "włoskie"
+        ],
+        "servings": "1",
+        "time": 60,
+        "search": "pizza bezglutenowa bez glutenu bez mleka bez kukurydzy pizza wloskie 50 g maki ryzowej (daje chrupkosc i lekkosc) 30 g maki owsianej (bezglutenowej – daje miekkosc i elastycznosc) 25 g maki jaglanej (uzupelnia strukture) 20 g skrobi z tapioki (kluczowa do ciagliwosci i elastycznosci ciasta) 20 g skrobi ziemniaczanej (trzyma wilgoc i daje miekki miazsz) 4 g (1 plaska lyzeczka) lusek babki jajowatej (psyllium husk – niezbedna, zastepuje gluten, sprawia, ze ciasto sie roluje i nie rwie!) 140 g cieplej wody (zwiekszylem ze 125 g o 15 g, poniewaz babka jajowata i maka jaglana mocniej chlona wode) 12 g swiezych drozdzy (zamiennik dla 5 g suchych) 1 plaska lyzeczka cukru lub miodu (ok. 3–4 g – pozywka do wybudzenia swiezych drozdzy) 13 g oliwy z oliwek 1 solidna szczypta soli"
+      },
+      {
         "title": "Pizza neapolitańska",
         "path": "przepisy/Obiadowe/Pizza neapolitańska.md",
         "image": "przepisy/Obiadowe/zdjecia/pizza-neapolitanska.jpg",
