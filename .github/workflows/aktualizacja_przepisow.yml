@@ -6,7 +6,9 @@ on:
     branches:
       - main # Zmień na 'master', jeśli tak nazywa się Twoja główna gałąź
     paths:
-      - '**.md' # Uruchom tylko, gdy dodasz lub zmienisz plik Markdown
+      - 'przepisy/**'   # nowy / zmieniony / usunięty przepis
+      - 'to_json.py'    # zmiana generatora indeksu
+  workflow_dispatch:     # ręczne uruchomienie z zakładki Actions
 
 jobs:
   aktualizuj:

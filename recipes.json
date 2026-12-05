@@ -1,288 +1,63 @@
 [
   {
-    "category": "Obiadowe",
+    "category": "Ciasta",
     "recipes": [
       {
-        "title": "Żeberka W Miodzie",
-        "path": "przepisy/Obiadowe/Żeberka w miodzie.md"
+        "title": "3 bit",
+        "path": "przepisy/Ciasta/3 bit.md",
+        "search": "3 bit 2 duze opakowani herbatnikow 1 puszka masy kajmakowej 500 ml smietany kremowki 30% serek mascarpone (250g) 3 lyzki cukru pudru 2 budynie waniliowe bez cukru 2 lyzki cukru 2 szklanki mleka 150 g masla w temperaturze pokojowej 100 g gorzkiej czekolady blaszka o wymiarach 22×22 cm"
       },
       {
-        "title": "Żurek Bez Glutenu",
-        "path": "przepisy/Obiadowe/Żurek bez glutenu.md"
+        "title": "Chlebek Bananowy bez glutenowy",
+        "path": "przepisy/Ciasta/Chlebek Bananowy bez glutenowy.md",
+        "image": "https://kuchniabezglutenu.pl/wp-content/uploads/2021/10/P1220047-1536x1128.jpg",
+        "search": "chlebek bananowy bez glutenowy 2-3 bardzo dojrzale banany (ok 310 g) 2 jajka m 80 g oleju np rzepakowego 110 g maki ryzowej 30 g skrobi ziemniaczanej po 0,5 lyzeczki sody i proszku do pieczenia opcjonalnie dodatki np pokruszone orzechy laskowe, 50 g kawalkow czekolady"
       },
       {
-        "title": "Makaron Z Łososiem",
-        "path": "przepisy/Obiadowe/Makaron z łososiem.md"
+        "title": "Ciasto z truskawkami",
+        "path": "przepisy/Ciasta/Ciasto z truskawkami.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2019/06/666085-v-1500x1500.jpg",
+        "search": "ciasto z truskawkami maka pszenna tortowa - 320 g kostka prawdziwego masla - 200 g 5 srednich jajek okolo 3/4 szklanki cukru - 170 g 2 lyzeczki proszku do pieczenia 800 g truskawek"
       },
       {
-        "title": "Bitki Wołowe",
-        "path": "przepisy/Obiadowe/Bitki wołowe.md"
+        "title": "Kopiec kreta",
+        "path": "przepisy/Ciasta/Kopiec kreta.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2022/03/26525444-v-1500x1500.jpg",
+        "search": "kopiec kreta 1,5 szklanki maki pszennej tortowej lub uniwersalnej - 240 g okolo 3/4 szklanki cukru - 160 g okolo 3/4 szanki oleju - 160 g 0,5 szklanki wody - 125 ml 3 lyzki ciemnego kakao 5 duzych lub 6 malych jajek okolo 0,5 szklanki cukru - 130 g po lyzeczce proszku do pieczenia i sody oczyszczonej 750 ml smietanki kremowki 36 % - okolo 2,5 szklanki 50 g cukru pudru - okolo 3 lyzki 50-60 g gorzkiej lub deserowej czekolady 4 sredniej wielkosci banany - lub wiecej 2 lyzki soku z cytryny"
       },
       {
-        "title": "Pstrąg Z Limonką (azja)",
-        "path": "przepisy/Obiadowe/Pstrąg z limonką (Azja).md"
+        "title": "Kręcone z owocami",
+        "path": "przepisy/Ciasta/Kręcone z owocami.md",
+        "search": "krecone z owocami 50 g oleju 4 jajka cale 200 g cukru 1 cukier waniliowy 200 g maki tortowej 1 plaskiej lyzeczki proszku do pieczenia"
       },
       {
-        "title": "Leczo Z Cukinii",
-        "path": "przepisy/Obiadowe/Leczo z cukinii.md"
+        "title": "Sernik na herbatnikach",
+        "path": "przepisy/Ciasta/Sernik na herbatnikach.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2022/05/28124756-v-1080x1493.jpg",
+        "search": "sernik na herbatnikach 1 kg twarogu tlustego lub poltlustego - moze byc z wiaderka 6 sredniej wielkosci jajek 1 saszetka budyniu waniliowego bez cukru - okolo 40 g 150 g cukru drobnego - 1/2 szklanki 100 g prawdziwego masla - 1/2 kostki 2-3 krople olejku np. pomaranczowego lub waniliowego 100 g dowolnych herbatnikow na spod - u mnie 14 sztuk"
       },
       {
-        "title": "Polędwiczki W Sosie Musztardowym",
-        "path": "przepisy/Obiadowe/Polędwiczki w sosie musztardowym.md"
+        "title": "Sernik na zimno",
+        "path": "przepisy/Ciasta/Sernik na zimno.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2022/06/29130484-v-1500x1500.jpg",
+        "search": "sernik na zimno 60 g dowolnych biszkoptow 800 g twarogu tlustego lub poltlustego - moze byc z wiaderka 200 g smietanki kremowki 30 % - mocno schlodzona 60 g cukru pudru - okolo 4 pelne lyzki 2 galaretki np. truskawkowe 250 ml wrzatku - 1 szklanka 1 galaretka np. truskawkowa 400 ml wrzatku 500 g truskawek"
       },
       {
-        "title": "Uszka Z Indykiem (do Barszczu)",
-        "path": "przepisy/Obiadowe/Uszka z Indykiem (Do barszczu).md"
+        "title": "Sernik na zimno z jogurtu kokosowego greckiego",
+        "path": "przepisy/Ciasta/Sernik na zimno z jogurtu kokosowego greckiego.md",
+        "search": "sernik na zimno z jogurtu kokosowego greckiego 200 g domowych ciastek owsianych (zmielone lub pokruszone) 70 g palemki (rozpuszczonej) 3–4 lyzki syropu daktylowego 1–2 lyzki maki owsianej lub zmielonych platkow (do regulacji konsystencji) 800 g jogurtu kokosowego typu greckiego (musi byc gesty!) 4 lyzki cukru, syropu lub innego slodzika (do smaku) 2 lyzki soku z cytryny (opcjonalnie) 20 g zelatyny (okolo 2 lyzki) 100 ml goracej wody 150 ml syropu z malin owoce swieze lub mus owocowy dodatkowa porcja galaretki domowej (10 g zelatyny + 250 ml soku)"
       },
       {
-        "title": "Mintaj Pieczony",
-        "path": "przepisy/Obiadowe/Mintaj pieczony.md"
+        "title": "Szarlotka",
+        "path": "przepisy/Ciasta/Szarlotka.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2024/10/69064039-v-1080x1080.jpg",
+        "search": "szarlotka jablka np. szara reneta lub antonowka 1,5 kg - okolo 5-6 sztuk maka pszenna np. tortowa 320 g - 2 szklanki maslo 200 g - 1 kostka srednie jajko 1 sztuka cukier drobny 80 g - okolo 1/4 szklanki proszke do pieczenia - mozna mniej 2 plaskie lyzeczki lub mniej cynamon - mozna pominac 1 lyzeczka"
       },
       {
-        "title": "Marokański Gulasz Z Ciecierzycy I Batatów",
-        "path": "przepisy/Obiadowe/Marokański gulasz z ciecierzycy i batatów.md"
-      },
-      {
-        "title": "Dorsz Pieczony",
-        "path": "przepisy/Obiadowe/Dorsz pieczony.md"
-      },
-      {
-        "title": "Ratatuj",
-        "path": "przepisy/Obiadowe/Ratatuj.md"
-      },
-      {
-        "title": "Lasagne Bolognese",
-        "path": "przepisy/Obiadowe/Lasagne bolognese.md"
-      },
-      {
-        "title": "Pstrąg Pieczony Z Ziołami",
-        "path": "przepisy/Obiadowe/Pstrąg pieczony z ziołami.md"
-      },
-      {
-        "title": "Krokiety Z Pieczarkami",
-        "path": "przepisy/Obiadowe/Krokiety z pieczarkami.md"
-      },
-      {
-        "title": "Lasagne Z Kurczakiem I Szpinakiem",
-        "path": "przepisy/Obiadowe/Lasagne z kurczakiem i szpinakiem.md"
-      },
-      {
-        "title": "Kebab Wołowy",
-        "path": "przepisy/Obiadowe/Kebab wołowy.md"
-      },
-      {
-        "title": "Makaron Z Krewetkami",
-        "path": "przepisy/Obiadowe/Makaron z krewetkami.md"
-      },
-      {
-        "title": "Red Beans And Rice",
-        "path": "przepisy/Obiadowe/Red Beans and Rice.md"
-      },
-      {
-        "title": "Szaszłyki Wołowe",
-        "path": "przepisy/Obiadowe/Szaszłyki wołowe.md"
-      },
-      {
-        "title": "Gulasz Z Indyka",
-        "path": "przepisy/Obiadowe/Gulasz z indyka.md"
-      },
-      {
-        "title": "Schabowy Duszony",
-        "path": "przepisy/Obiadowe/Schabowy duszony.md"
-      },
-      {
-        "title": "Kanapka Drwala",
-        "path": "przepisy/Obiadowe/Kanapka drwala.md"
-      },
-      {
-        "title": "Risotto Z Kurczakiem",
-        "path": "przepisy/Obiadowe/Risotto z kurczakiem.md"
-      },
-      {
-        "title": "One Pot Makaron Z Sosem Z Dyni I Kurczakiem",
-        "path": "przepisy/Obiadowe/One-pot makaron z sosem z dyni i kurczakiem.md"
-      },
-      {
-        "title": "Polędwiczki Wieprzowe W Sosie Koperkowym",
-        "path": "przepisy/Obiadowe/Polędwiczki wieprzowe w sosie koperkowym.md"
-      },
-      {
-        "title": "Zupa Dyniowa",
-        "path": "przepisy/Obiadowe/Zupa dyniowa.md"
-      },
-      {
-        "title": "Nowoorleańskie Gumbo",
-        "path": "przepisy/Obiadowe/Nowoorleańskie Gumbo.md"
-      },
-      {
-        "title": "Placki Ziemniaczane Z Tzatziki",
-        "path": "przepisy/Obiadowe/Placki ziemniaczane z tzatziki.md"
-      },
-      {
-        "title": "Barszcz Czerwony Fitka",
-        "path": "przepisy/Obiadowe/Barszcz czerwony - Fitka.md"
-      },
-      {
-        "title": "Crawfish Étouffée",
-        "path": "przepisy/Obiadowe/Crawfish Étouffée.md"
-      },
-      {
-        "title": "Królik W Sosie Z Buałych Warzyw",
-        "path": "przepisy/Obiadowe/Królik w sosie z buałych warzyw.md"
-      },
-      {
-        "title": "Skandynawskie Pulpeciki Z Indyka W Jasnym Sosie Koperkowym",
-        "path": "przepisy/Obiadowe/Skandynawskie pulpeciki z indyka w jasnym sosie koperkowym.md"
-      },
-      {
-        "title": "Pieczone Udka Z Kurczaka W Cytrynie I Tymianku Z Batatami",
-        "path": "przepisy/Obiadowe/Pieczone udka z kurczaka w cytrynie i tymianku z batatami.md"
-      },
-      {
-        "title": "Polędwica Cygańska",
-        "path": "przepisy/Obiadowe/Polędwica Cygańska.md"
-      },
-      {
-        "title": "Duszone Burgery Z Dorsza Dla Niemowlaka",
-        "path": "przepisy/Obiadowe/Duszone burgery z dorsza dla niemowlaka.md"
-      },
-      {
-        "title": "Fasolka Szparagowa",
-        "path": "przepisy/Obiadowe/Fasolka szparagowa.md"
-      },
-      {
-        "title": "Żurek",
-        "path": "przepisy/Obiadowe/Żurek.md"
-      },
-      {
-        "title": "Naleśniki",
-        "path": "przepisy/Obiadowe/Naleśniki.md"
-      },
-      {
-        "title": "Kurczak Pieczony",
-        "path": "przepisy/Obiadowe/Kurczak pieczony.md"
-      },
-      {
-        "title": "Kurczak Po Koreańsku",
-        "path": "przepisy/Obiadowe/Kurczak po Koreańsku.md"
-      },
-      {
-        "title": "Devolay",
-        "path": "przepisy/Obiadowe/Devolay.md"
-      },
-      {
-        "title": "Pasztet Drobiowy Rosołowy",
-        "path": "przepisy/Obiadowe/Pasztet drobiowy rosołowy.md"
-      },
-      {
-        "title": "Kaszotto Z Kurczakiem I Szpinakiem",
-        "path": "przepisy/Obiadowe/Kaszotto z kurczakiem i szpinakiem.md"
-      },
-      {
-        "title": "Pizza Neapolitańska",
-        "path": "przepisy/Obiadowe/Pizza neapolitańska.md"
-      },
-      {
-        "title": "Kacze Piersi Pieczone W Miodzie",
-        "path": "przepisy/Obiadowe/Kacze piersi pieczone w miodzie.md"
-      },
-      {
-        "title": "Hot Wings",
-        "path": "przepisy/Obiadowe/Hot wings.md"
-      },
-      {
-        "title": "Stir Fry",
-        "path": "przepisy/Obiadowe/Stir-fry.md"
-      },
-      {
-        "title": "Curry Mango Z Kurczaka",
-        "path": "przepisy/Obiadowe/Curry Mango z kurczaka.md"
-      },
-      {
-        "title": "Żeberka W Marynacie Pomidorowo Miodowej",
-        "path": "przepisy/Obiadowe/Żeberka w marynacie pomidorowo-miodowej.md"
-      },
-      {
-        "title": "Roladki Z Indyka Z Morelą (danie Główne)",
-        "path": "przepisy/Obiadowe/Roladki z Indyka z Morelą (Danie Główne).md"
-      },
-      {
-        "title": "Jambalaya Kreolska (czerwona)",
-        "path": "przepisy/Obiadowe/Jambalaya Kreolska (Czerwona).md"
-      },
-      {
-        "title": "Kurczak Pałki W Musztardzie",
-        "path": "przepisy/Obiadowe/Kurczak pałki w musztardzie.md"
-      },
-      {
-        "title": "Makaron Z Cukinią Po Węgiersku",
-        "path": "przepisy/Obiadowe/Makaron z cukinią po węgiersku.md"
-      },
-      {
-        "title": "Makaron Z Kurczakiem, Cukinią I Fetą",
-        "path": "przepisy/Obiadowe/Makaron z kurczakiem, cukinią i fetą.md"
-      },
-      {
-        "title": "Kotlety Mielone",
-        "path": "przepisy/Obiadowe/Kotlety mielone.md"
-      },
-      {
-        "title": "Roladki Z Kurczaka",
-        "path": "przepisy/Obiadowe/Roladki z kurczaka.md"
-      },
-      {
-        "title": "Kluski Śląskie",
-        "path": "przepisy/Obiadowe/Kluski śląskie.md"
-      },
-      {
-        "title": "Kruche Paszteciki Z Czerwoną Soczewicą (pieczone)",
-        "path": "przepisy/Obiadowe/Kruche Paszteciki z Czerwoną Soczewicą (Pieczone).md"
-      },
-      {
-        "title": "Schab W Kołderce",
-        "path": "przepisy/Obiadowe/Schab w kołderce.md"
-      },
-      {
-        "title": "Kotleciki Z Indyka I Cukinii",
-        "path": "przepisy/Obiadowe/Kotleciki z indyka i cukinii.md"
-      }
-    ]
-  },
-  {
-    "category": "Sałatki",
-    "recipes": [
-      {
-        "title": "Sałatka Z Pora Oraz Jajka",
-        "path": "przepisy/Sałatki/Sałatka z pora oraz jajka.md"
-      },
-      {
-        "title": "Sałatka Warstwowa",
-        "path": "przepisy/Sałatki/Sałatka warstwowa.md"
-      },
-      {
-        "title": "Sałatka Gryros",
-        "path": "przepisy/Sałatki/Sałatka Gryros.md"
-      },
-      {
-        "title": "Cezar",
-        "path": "przepisy/Sałatki/Cezar.md"
-      }
-    ]
-  },
-  {
-    "category": "Śniadaniowe",
-    "recipes": [
-      {
-        "title": "Pancake Jagodowe",
-        "path": "przepisy/Śniadaniowe/Pancake jagodowe.md"
-      },
-      {
-        "title": "Pasta Z Makreli",
-        "path": "przepisy/Śniadaniowe/Pasta z makreli.md"
-      },
-      {
-        "title": "Racuchy Z Jabłkami (bez Mleka)",
-        "path": "przepisy/Śniadaniowe/Racuchy z jabłkami (bez mleka).md"
+        "title": "Tort Egzotyczna Chmurka",
+        "path": "przepisy/Ciasta/Tort Egzotyczna Chmurka.md",
+        "image": "https://i.ibb.co/w1RzWWZ/1771253268017.png",
+        "search": "tort egzotyczna chmurka waga kuchenna tortownica (20 cm) + papier do pieczenia. mlynek do kawy (do zrobienia cukru pudru bez skrobi kukurydzianej). mikser elektryczny z dwiema miskami. sito o drobnych oczkach. szpatulka silikonowa. blender (kielichowy lub „zyrafa”). maly rondelek. dlugi noz (strunowy lub z zabkami). plaska lopatka do tynkowania. 4 jajka (rozmiar l). 80 g cukru (zmiel go wczesniej w mlynku na puder). 100 g maki migdalowej 50 g maki ryzowej. 1 plaska lyzeczka sody oczyszczonej 1 lyzka octu jablkowego. 2 dojrzale mango (ok. 400 g miazszu). 1 lyzka soku z cytryny. 2 lyzeczki zelatyny (lub 1 lyzeczka agaru). 2 puszki mleczka kokosowego (min. 80% kokosa, schlodzone przez 24h w lodowce). 2 lyzki syropu klonowego lub domowego cukru pudru. ziarenka z laski wanilii."
       }
     ]
   },
@@ -290,105 +65,491 @@
     "category": "Inne",
     "recipes": [
       {
-        "title": "Ketchup",
-        "path": "przepisy/Inne/Ketchup.md"
+        "title": "Babeczki na jogurcie",
+        "path": "przepisy/Inne/Babeczki na jogurcie.md",
+        "image": "https://i.ibb.co/LDv5SNZL/gpt-image-1-Upi-ksz-to-zdj-cie.png",
+        "search": "babeczki na jogurcie 1 maly jogurt w kubeczku (150g) 3 kubeczki maki 1,5 kubeczka cukru 1 lyzeczka cukru waniliowego 1,5 lyzeczki proszku do pieczenia 3 jajka 1 kubeczek oleju roslinnego cukier puder do posypania"
       },
       {
-        "title": "Budyń Domowy",
-        "path": "przepisy/Inne/Budyń domowy.md"
+        "title": "Budyń domowy",
+        "path": "przepisy/Inne/Budyń domowy.md",
+        "image": "https://i.ibb.co/n8jytHQh/budyn-edited.jpg",
+        "search": "budyn domowy 1,5 szklanki mleka roslinnego (np. owsiane) 0,5 szklanki wody 2 czubate lyzki maki ziemniaczanej 1 lyzka oleju kokosowego 1 zoltko owoce"
+      },
+      {
+        "title": "Budyń Jaglany - TM21",
+        "path": "przepisy/Inne/Budyń Jaglany - TM21.md",
+        "image": "https://i.ibb.co/N2t2hH8G/1771794218429.png",
+        "search": "budyn jaglany - tm21 1/3 szklanki kaszy jaglanej 1 szklanka mleka roslinnego 1 duze jablko szczypta cynamonu"
+      },
+      {
+        "title": "Bułki na zakwasie",
+        "path": "przepisy/Inne/Bułki na zakwasie.md",
+        "image": "https://i.ibb.co/TDVdByzr/1775974473591.png",
+        "search": "bulki na zakwasie woda: 120 g. maka owsiana bezglutenowa: 85 g. maka ryzowa: 85 g. zakwas owsiano-ryzowy (bezglutenowy): 15–30 g. zaczyn: 270 g (przygotowany wczesniej). maka ryzowa: 90 g. maka gryczana: 75 g. maka owsiana bezglutenowa: 70 g. skrobia ziemniaczana: 60 g (plus dodatkowa ilosc do podsypania). skrobia z tapioki: 50 g. woda: 470 g. olej: 45 g (plus do natluszczenia miski). drozdze: 5 g swiezych (lub ½ lyzeczki suszonych). cukier: 2 lyzeczki. luski babki plesznik (psyllium): 35 g (mielone). sol: 2 lyzeczki. jajko: 1 sztuka (roztrzepane, do posmarowania). ziarna: mieszane (slonecznik, dynia, mak, sezam) do posypania."
       },
       {
         "title": "Cebularz",
-        "path": "przepisy/Inne/Cebularz.md"
+        "path": "przepisy/Inne/Cebularz.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2016/11/647485-v-1080x1080.jpg",
+        "search": "cebularz 1,5 szklanki maki tortowej - 240 g jedna saszetka suszonych drozdzy - 7 g pol szklanki wody wymieszanej z mlekiem (pol na pol) po plaskiej lyzeczce soli i cukru 2 lyzki miekkiego masla 2 srednie cebule (okolo 250 g) 3 lyzki oleju np. rzepakowy"
       },
       {
-        "title": "Babeczki Na Jogurcie",
-        "path": "przepisy/Inne/Babeczki na jogurcie.md"
+        "title": "Chleb bezglutenowy na zakwasie",
+        "path": "przepisy/Inne/Chleb bezglutenowy na zakwasie.md",
+        "image": "https://i.ibb.co/bR6S9LS5/1774086323000.png",
+        "search": "chleb bezglutenowy na zakwasie 170 g wody 85 g maki owsianej bezglutenowej 85 g maki ryzowej bialej 15–30 g bezglutenowego zakwasu owsiano-ryzowego 20 g oleju 350 g wody (plus dodatkowa ilosc do zwilzenia dloni) 5 g drozdzy swiezych (lub ½ lyzeczki suchych) 2 lyzeczki cukru 90 g maki ryzowej 120 g maki gryczanej 60 g maki owsianej bezglutenowej 60 g skrobi z tapioki 20 g lusek babki jajowatej mielonych (lub babki plesznik/psyllium) 2 lyzeczki soli ziarna sezamu bialego (do posypania) 10 kostek lodu (lub ½ szklanki wody – do wytworzenia pary w piekarniku)"
       },
       {
-        "title": "Budyń Jaglany Tm21",
-        "path": "przepisy/Inne/Budyń Jaglany - TM21.md"
+        "title": "Ciasteczka bezglutenowe z mąki owsianej",
+        "path": "przepisy/Inne/Ciasteczka bezglutenowe z mąki owsianej.md",
+        "image": "https://zdrowamicha.pl/data/include/img/news/1725537698.jpg",
+        "search": "ciasteczka bezglutenowe z maki owsianej 1 szklanka maki bezglutenowej owsianej 1/2 szklanki cukru trzcinowego 1/4 szklanki oleju kokosowego (mozesz zastapic maslem klarowanym) 1 jajko 1 lyzeczka proszku do pieczenia (bezglutenowy) 1/2 lyzeczki ekstraktu waniliowego szczypta soli"
       },
       {
-        "title": "Bułki Na Zakwasie",
-        "path": "przepisy/Inne/Bułki na zakwasie.md"
+        "title": "Ciasteczka owsiane (bez glutenu)",
+        "path": "przepisy/Inne/Ciasteczka owsiane (bez glutenu).md",
+        "image": "https://zdrowamicha.pl/data/include/img/news/1725537698.jpg",
+        "search": "ciasteczka owsiane (bez glutenu) 1 szklanka maki bezglutenowej owsianej 1/2 szklanki cukru trzcinowego 1/4 szklanki oleju kokosowego (mozesz zastapic maslem klarowanym) 1 jajko 1 lyzeczka proszku do pieczenia (bezglutenowy) 1/2 lyzeczki ekstraktu waniliowego szczypta soli"
       },
       {
-        "title": "Kokosowy Suflet Jaglany Z Mango",
-        "path": "przepisy/Inne/Kokosowy Suflet Jaglany z Mango.md"
+        "title": "Ketchup",
+        "path": "przepisy/Inne/Ketchup.md",
+        "image": "https://i.ibb.co/3YrfccmB/1775985731519.png",
+        "search": "ketchup pomidory: 1,5 kg (najlepiej miesiste odmiany, np. lima lub san marzano). cebula: 2 sztuki (ok. 150 g). czosnek: 2–3 zabki. jablko: 1 sztuka (winne, np. szara reneta – zawarta w nim pektyna naturalnie zagesci sos). oliwa lub olej: 20 g. ocet jablkowy: 80–100 g (naturalnie bezglutenowy). cukier: 80–120 g (dostosuj do slodkosci pomidorow). sol: 1,5 lyzeczki. papryka slodka mielona: 1 lyzeczka. papryka ostra: ¼ lyzeczki (opcjonalnie). gozdziki mielone: szczypta. cynamon: szczypta (nadaje charakterystyczny \"keczupowy\" aromat)."
       },
       {
-        "title": "Syrop Z Cebuli",
-        "path": "przepisy/Inne/Syrop z cebuli.md"
+        "title": "Kiszone ogórki",
+        "path": "przepisy/Inne/Kiszone ogórki.md",
+        "image": "https://kadax.pl/media/wysiwyg/blog/grafiki_blog_2023/ogorki_9_.webp",
+        "search": "kiszone ogorki swieze ogorki sol woda czosnek koperek liscie duzy sloik"
       },
       {
-        "title": "Ciasteczka Owsiane (bez Glutenu)",
-        "path": "przepisy/Inne/Ciasteczka owsiane (bez glutenu).md"
+        "title": "Kokosowy Suflet Jaglany z Mango",
+        "path": "przepisy/Inne/Kokosowy Suflet Jaglany z Mango.md",
+        "image": "https://i.ibb.co/Kj9FqXFd/1771883413453.png",
+        "search": "kokosowy suflet jaglany z mango 10 lyzek platkow jaglanych: baza dania, ktora po ugotowaniu stanie sie kremowa. 300 ml napoju kokosowego: plyn do ugotowania platkow. 2 jajka: nalezy oddzielic bialka od zoltek. 4 lyzki jogurtu kokosowego typu greckiego: zapewni wilgotnosc i puszystosc zastepujac strukture jablka. 8–10 kawalkow suszonego mango: wczesniej namoczonego we wrzatku i drobno pokrojonego. szczypta soli: do ubicia bialek. opcjonalnie 1–2 lyzki domowego cukru pudru: do oslodzenia masy, jesli mango nie jest wystarczajaco slodkie."
       },
       {
-        "title": "Ostry Sos Chilli",
-        "path": "przepisy/Inne/Ostry sos chilli.md"
+        "title": "Ostry sos chilli",
+        "path": "przepisy/Inne/Ostry sos chilli.md",
+        "image": "https://bedziepieklo.pl/upload/bedziepieklo/images/2024-10-17_2_5e.png",
+        "search": "ostry sos chilli 10-12 swiezych czerwonych papryczek chili (np. cayenne, habanero, jalapeno, lub ostrzejszych) 3 zabki czosnku, posiekane 3/4 szklanki octu jablkowego (lub innego o delikatnym smaku) 1 lyzeczka soli 1 lyzka cukru (opcjonalnie, dla slodszego smaku) 1/2 szklanki wody sok z 1 limonki 1 lyzeczka wedzonej papryki (dla dymnego smaku)"
       },
       {
         "title": "Pączki Batatowe",
-        "path": "przepisy/Inne/Pączki Batatowe.md"
+        "path": "przepisy/Inne/Pączki Batatowe.md",
+        "image": "https://i.ibb.co/WW48GMNn/1770545392025.png",
+        "search": "paczki batatowe 500 g wody (do parowania). 200 g batatow (pokrojonych). 200 g napoju ryzowego. 50 g oleju kokosowego. 1-2 lyzki domowego cukru waniliowego (zmielony cukier z laska wanilii, bez sztucznych aromatow). 30 g drozdzy swiezych. 250 g maki ryzowej 130 g maki z sorgo (lub jaglanej). 100 g maki ziemniaczanej (wazne: nie kukurydzianej!). 1-2 lyzki luski babki jajowatej (psyllium husk) – kluczowy skladnik, zastepuje gluten, sprawia, ze ciasto sie nie kruszy. 1 jajko 2 lyzki wodki lub spirytusu (alkohol wyparuje, a paczki nie naciagna tluszczu). szczypta soli."
       },
       {
-        "title": "Ciasteczka Bezglutenowe Z Mąki Owsianej",
-        "path": "przepisy/Inne/Ciasteczka bezglutenowe z mąki owsianej.md"
-      },
-      {
-        "title": "Chleb Bezglutenowy Na Zakwasie",
-        "path": "przepisy/Inne/Chleb bezglutenowy na zakwasie.md"
-      },
-      {
-        "title": "Kiszone Ogórki",
-        "path": "przepisy/Inne/Kiszone ogórki.md"
+        "title": "Syrop z cebuli",
+        "path": "przepisy/Inne/Syrop z cebuli.md",
+        "search": "syrop z cebuli 2 srednie cebule - 250 g 4 lyzki miodu lub cukru mozna dodac: sok z cytryny, czosnek lub imbir"
       }
     ]
   },
   {
-    "category": "Ciasta",
+    "category": "Obiadowe",
     "recipes": [
       {
-        "title": "Tort Egzotyczna Chmurka",
-        "path": "przepisy/Ciasta/Tort Egzotyczna Chmurka.md"
+        "title": "Barszcz czerwony - Fitka",
+        "path": "przepisy/Obiadowe/Barszcz czerwony - Fitka.md",
+        "image": "https://i.ibb.co/V0JhvZdF/IMG-20250719-132603.jpg",
+        "search": "barszcz czerwony - fitka 3-5 buraki czerwone cebula 3-4 marchewki 2 pietruszki 1/2 selera 1-3 ziemniaki mieso na rosol 3 ziarenka ziela angielskiego 3 ziarenka pieprzu 3 liscie laurowe sol smietana ocet jablkowy cukier"
       },
       {
-        "title": "Kopiec Kreta",
-        "path": "przepisy/Ciasta/Kopiec kreta.md"
+        "title": "Bitki wołowe",
+        "path": "przepisy/Obiadowe/Bitki wołowe.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2021/09/19331918-v-1080x1598.jpg",
+        "search": "bitki wolowe 1 kg wolowiny - zrazowa gorna, krzyzowa lub rozbratel 2 szklanki wody 2 srednie cebule - 300 g 2 lyzki smalcu np. gesiego 3 zabki czosnku 1 lyzka maki pszennej 3 listki laurowe 4 ziarna ziela angielskiego po plaskiej lyzeczce soli i pieprzu grzyby suszone, suszone sliwki, galazka rozmarynu, koncentrat pomidorowy, sos sojowy lub grzybowy"
       },
       {
-        "title": "Chlebek Bananowy Bez Glutenowy",
-        "path": "przepisy/Ciasta/Chlebek Bananowy bez glutenowy.md"
+        "title": "Crawfish Étouffée",
+        "path": "przepisy/Obiadowe/Crawfish Étouffée.md",
+        "image": "https://i.ibb.co/vx9GTrTG/1773689315627.png",
+        "search": "crawfish etouffee maka ryzowa lub z tapioki: 3 lyzki. oliwa z oliwek: 3 lyzki. cebula papryka zielona seler naciowy szyjki rakowe lub krewetki: 500 g. wywar rybny lub warzywny: 400 ml. mleczko kokosowe (tluste): 2 lyzki (dla nadania „maslanego” posmaku, opcjonalnie). sol pieprz duzo natki pietruszki szczypiorek sok z cytryny."
       },
       {
-        "title": "Sernik Na Zimno Z Jogurtu Kokosowego Greckiego",
-        "path": "przepisy/Ciasta/Sernik na zimno z jogurtu kokosowego greckiego.md"
+        "title": "Curry Mango z kurczaka",
+        "path": "przepisy/Obiadowe/Curry Mango z kurczaka.md",
+        "image": "https://i.ibb.co/gZGCyvCg/1770058138227.png",
+        "search": "curry mango z kurczaka dynia: 1 mala sztuka (najlepiej hokkaido – jest kremowa i szybko mieknie, ok. 400-500g miazszu) mango: 1 sztuka (musi byc bardzo dojrzale i miekkie) lub puszka pulpy z mango (ok. 200g) cebula: 1 srednia czosnek: 2 zabki imbir swiezy: kawalek ok. 2 cm (opcjonalnie, dla zdrowia) limonka: 1 sztuka (do skropienia na koniec) swieza kolendra: (opcjonalnie, do posypania dla doroslych) piers z kurczaka: ok. 500 g mleczko kokosowe: 1 puszka (400 ml) – najlepiej o zawartosci ekstraktu z kokosa min. 70-80% (dla kremowosci) ryz jasminowy: 1 opakowanie (lub tyle, ile zwykle gotujesz na obiad) olej: kokosowy lub rzepakowy do smazenia przyprawa curry: (lagodna, najlepiej zolta) kurkuma: (mielona) sol"
       },
       {
-        "title": "Sernik Na Zimno",
-        "path": "przepisy/Ciasta/Sernik na zimno.md"
+        "title": "Devolay",
+        "path": "przepisy/Obiadowe/Devolay.md",
+        "image": "https://i.ibb.co/p6VGhGZh/gpt-image-1-Devolay-z-frytkami-n.png",
+        "search": "devolay 4 pojedyncze filety z kurczaka - okolo 160 g sztuka 80 g prawdziwego masla lub troche mniej 3 zabki czosnku - okolo 15 g garsc siekanej natki pietruszki lub koperku 1/4 lyzeczki pieprzu; 1/3 lyzeczki soli 2 duze jajka; 6 lyzek bulki tartej; 3 plaskie lyzki maki pszennej"
       },
       {
-        "title": "Szarlotka",
-        "path": "przepisy/Ciasta/Szarlotka.md"
+        "title": "Dorsz pieczony",
+        "path": "przepisy/Obiadowe/Dorsz pieczony.md",
+        "image": "https://i.ibb.co/93W6KNSH/gpt-image-1-Pieczony-filet-z-dor.png",
+        "search": "dorsz pieczony filety z dorsza np. poledwice - do 900 g 3 zabki czosnku 2 lyzki oliwy lyzeczka slodkiej papryki pol lyzeczki soli 1/3 lyzeczki pieprzu szczypta chili 1 papryka zolta - 170 g 200 g szpinaku baby - 1 opakowanie 150 g pomidorkow 2 lyzki masla klarowanego 2 lyzki oliwy sok z polowki cytryny"
       },
       {
-        "title": "Kręcone Z Owocami",
-        "path": "przepisy/Ciasta/Kręcone z owocami.md"
+        "title": "Duszone burgery z dorsza dla niemowlaka",
+        "path": "przepisy/Obiadowe/Duszone burgery z dorsza dla niemowlaka.md",
+        "image": "https://alaantkoweblw.pl/wp-content/uploads/2023/02/10566242_540377752730136_1683133543_n-648x485.jpg",
+        "search": "duszone burgery z dorsza dla niemowlaka filet z dorsza (ok. 300g) 1 cebula peczek natki pietruszki 1 jajko pieprz 1/2 lyzeczki musztardy sarepskiej 1 szklanka bulionu/wody bulka tarta do opanierowania maka pszenna do opanierowania olej do smazenia"
       },
       {
-        "title": "Sernik Na Herbatnikach",
-        "path": "przepisy/Ciasta/Sernik na herbatnikach.md"
+        "title": "Fasolka szparagowa",
+        "path": "przepisy/Obiadowe/Fasolka szparagowa.md",
+        "image": "https://i.ibb.co/ZRVSGyXK/gpt-image-1-ta-Fasolka-szpara.png",
+        "search": "fasolka szparagowa"
       },
       {
-        "title": "Ciasto Z Truskawkami",
-        "path": "przepisy/Ciasta/Ciasto z truskawkami.md"
+        "title": "Gulasz z indyka",
+        "path": "przepisy/Obiadowe/Gulasz z indyka.md",
+        "search": "gulasz z indyka 500 g filetu z indyka (np. z udzca lub piersi) 1 cebula 2 zabki czosnku 1 lyzeczka papryki slodkiej 0,5 lyzeczki papryki ostrej (opcjonalnie) sol, pieprz, ziola prowansalskie 1 lyzka oleju do smazenia 1 lyzka maki (lub lyzeczka skrobi ziemniaczanej) 1 szklanka bulionu (moze byc z kostki) 1 lyzka smietany 18% (opcjonalnie, dla zlagodzenia sosu) kasza gryczana (ok. 100 g na osobe) buraczki tarte lub duszone z cebulka"
       },
       {
-        "title": "3 Bit",
-        "path": "przepisy/Ciasta/3 bit.md"
+        "title": "Hot wings",
+        "path": "przepisy/Obiadowe/Hot wings.md",
+        "image": "https://i.ibb.co/Sz4fJqS/gpt-image-1-Hot-wings-domowe-na.png",
+        "search": "hot wings skrzydelka kurczaka 2 kg sol 2 lyzeczki pieprz cayenne mielony w zasadzie cale opakowanie maka pszenna 3/4 szklanki + maka do panierowania mleko 150 ml jajko olej slonecznikowy 1.5 l do glebokiego smazenia"
+      },
+      {
+        "title": "Jambalaya Kreolska (Czerwona)",
+        "path": "przepisy/Obiadowe/Jambalaya Kreolska (Czerwona).md",
+        "image": "https://i.ibb.co/sJdLkZgc/1773689131260.png",
+        "search": "jambalaya kreolska (czerwona) ryz dlugoziarnisty (np. basmati lub jasminowy): 1,5 szklanki (suchego). cebula, papryka zielona, seler naciowy: po 1 sztuce (posiekane). czosnek: 2 zabki. pomidory z puszki: 1 puszka (krojone, sprawdz czy nie maja zagestnikow). piers z kurczaka: 400 g. kielbasa dobrej jakosci: 200 g. krewetki (opcjonalnie): 200 g (obrane). bulion: ok. 700–800 ml. przyprawy: 1 lyzeczka wedzonej papryki, szczypta chilli, lisc laurowy, suszone oregano. tluszcz: 2 lyzki oleju."
+      },
+      {
+        "title": "Kacze piersi pieczone w miodzie",
+        "path": "przepisy/Obiadowe/Kacze piersi pieczone w miodzie.md",
+        "image": "https://i.ibb.co/353rcfQ6/gpt-image-1-Kacze-piersi-podsma.png",
+        "search": "kacze piersi pieczone w miodzie piersi z kaczki miod 3 lyzki ocet winny 3 lyzki sos sojowy 3 lyzki czosnek 3 zabki olej do smazenia 2-3 lyzki"
+      },
+      {
+        "title": "Kanapka drwala",
+        "path": "przepisy/Obiadowe/Kanapka drwala.md",
+        "image": "https://cdn.mcdonalds.pl/uploads/20241119151552/355108-burger-drwala-2024-na-www-1090x664px-burger-drwala-klasyczny.png",
+        "search": "kanapka drwala bulki hamburgerowe z grzybkow 150 g mielonej wolowiny np. lopatki na jednego burgera plasterki boczku surowego wedzonego np. pikok pure okragly ser camembert (jeden na dwa burgery) plasterki pomidora cienkie krazki czerwonej cebuli listki salaty lodowej lub rzymskiej przyprawy do wolowiny: pol plaskiej lyzeczki soli, 1/3 plaskiej lyzeczki pieprzu do obtoczenia sera: plaska lyzka bulki tartej, malutkie jajko lyzka oleju do smazenia"
+      },
+      {
+        "title": "Kaszotto z kurczakiem i szpinakiem",
+        "path": "przepisy/Obiadowe/Kaszotto z kurczakiem i szpinakiem.md",
+        "image": "https://i.ibb.co/N6SxM6gB/1772710927581.png",
+        "search": "kaszotto z kurczakiem i szpinakiem kasza: 200 g kaszy gryczanej niepalonej (bialej) bulion: ok. 700-800 ml goracego bulionu warzywnego lub drobiowego piers z kurczaka: 400 g pieczarki: 250 g (dla 2-latka najlepiej zetrzec je na tarce na grubych oczkach lub bardzo drobno posiekac – ukryja sie w sosie, a puszcza swietny smak) szpinak swiezy (baby): 2 duze garscie cebula: 1 srednia sztuka czosnek: 2 zabki do smazenia (wspolne): 2-3 lyzki oliwy z oliwek dla synka (zamiast nabialu): 2-3 czubate lyzki gestego mleczka kokosowego (najlepiej z puszki, schlodzonego). dla doroslych: 1 lyzka masla, opcjonalnie 2 lyzki smietanki 30% i starty parmezan do posypania."
+      },
+      {
+        "title": "Kebab wołowy",
+        "path": "przepisy/Obiadowe/Kebab wołowy.md",
+        "image": "https://i.ibb.co/HTJPqDw1/gpt-image-1-Kebab-Craftowy-w-tor.png",
+        "search": "kebab wolowy 1 kg miesa mielonego, przyprawy do miesa, 1/2 lyzki chili cayenne, 1 lyzeczka sol, 1 lyzeczka pieprzu swiezo mielonego, 1 lyzeczka bazylii, 1 lyzeczka oregano, 1/2 lyzeczki kolendry, 2 zabki czosnku, 1 starta cebula, koperek, ogorek zielony tarty, 2 zabki czosnku, jogurt naturalny, majonez, ketchup, salatka pekinska, kapusta czerwona, ogorki, pomidorki, cebula."
+      },
+      {
+        "title": "Kluski śląskie",
+        "path": "przepisy/Obiadowe/Kluski śląskie.md",
+        "image": "https://i.ibb.co/FcR6XfT/1775984238235.png",
+        "search": "kluski slaskie ziemniaki: 1000 g (najlepiej typu maczystego, np. bryza, tajfun). woda: 600 g (do gotowania). sol: 1 lyzeczka. skrobia ziemniaczana: ilosc odpowiadajaca ¼ objetosci ugotowanych ziemniakow (ok. 150–200 g). sol: ½ lyzeczki. jajko: 1 sztuka (opcjonalnie – poprawia wiazanie ciasta bezglutenowego)."
+      },
+      {
+        "title": "Kotleciki z indyka i cukinii",
+        "path": "przepisy/Obiadowe/Kotleciki z indyka i cukinii.md",
+        "image": "https://i.ibb.co/xSXwB6tK/1771794311283.png",
+        "search": "kotleciki z indyka i cukinii mielone mieso z indyka: 500 g (najlepiej z udzca, jest bardziej soczyste) cukinia: 1 srednia sztuka jajko: 1 sztuka maka ryzowa lub ugotowana kasza jaglana: 3-4 czubate lyzki (zastepuje bulke tarta – wiaze mase i jest calkowicie bezglutenowa) przyprawy: sol, 1 lyzeczka slodkiej papryki, odrobina pieprzu, 1 lyzeczka suszonego oregano. oliwa z oliwek: 2 lyzki do podsmazenia. passata pomidorowa (przecier): 1 butelka (ok. 500-700 g) czosnek: 1 zabek swieza bazylia: mala garsc makaron bezglutenowy: np. kukurydziany lub ryzowy (swiderki lub rurki)."
+      },
+      {
+        "title": "Kotlety mielone",
+        "path": "przepisy/Obiadowe/Kotlety mielone.md",
+        "image": "https://i.ibb.co/67XJxNP8/imagen-4-0-ultra-generate-preview-06-06-Polskie-Kotlety-miel.png",
+        "search": "kotlety mielone 500 g lopatki wieprzowej pol czerstwej kajzerki 1 srednie lub male jajko 1 srednia cebula - 180 g 1 zabek czosnku 2 lyzki bulki tartej koperek (opcjonalnie) plaska lyzka majeranku plaska lyzeczka soli pol plaskiej lyzeczki pieprzu 2 lyzki bulki tartej smalec lub olej"
+      },
+      {
+        "title": "Krokiety z pieczarkami",
+        "path": "przepisy/Obiadowe/Krokiety z pieczarkami.md",
+        "image": "https://i.ibb.co/zWn8xVB3/gpt-image-1-3-krokiety-na-talerz.png",
+        "search": "krokiety z pieczarkami pieczarki ser zolty cebula olej pol lyzeczki soli 1/3 plaskiej lyzeczki pieprzu 2 szklanki maki pszennej - 320 g 2 szklanki mleka lub wody - 500 ml 2 lyzki masla lub 2 lyzki oleju 3 srednie jajka po pol lyzeczki soli i cukru 2 srednie lub duze jajka 2 lyzki maki pszennej (mozna pominac) pol szklanki dobrej bulki tartej olej roslinny do smazenia"
+      },
+      {
+        "title": "Królik w sosie z buałych warzyw",
+        "path": "przepisy/Obiadowe/Królik w sosie z buałych warzyw.md",
+        "image": "https://i.ibb.co/FbSPX8qQ/1773405466861.png",
+        "search": "krolik w sosie z bualych warzyw krolik: ok. 800 g – 1 kg (najlepiej sprawdza sie gotowe elementy: skoki/udka lub comber. sa najbardziej miesiste). biala czesc pora: 1 duza sztuka korzen pietruszki: 2 srednie sztuki seler korzeniowy: 1/4 malej glowki czosnek: 1 zabek bulion: ok. 500-700 ml (warzywny lub drobiowy – bardzo wazne: upewnij sie, ze nie zawiera glutenu ani skrobi kukurydzianej! najlepiej uzyc domowego rosolu). tluszcz: 2 lyzki dobrego oleju rzepakowego lub oliwy z oliwek (do podsmazenia). przyprawy: 2 liscie laurowe, 3 ziarna ziela angielskiego, galazka swiezego tymianku (opcjonalnie), sol. 1-2 lyzki gestego mleczka kokosowego z puszki (sprawdz sklad – tylko kokos i woda, bez stabilizatorow i skrobi kukurydzianej). ugotowane ziemniaki biala kasza gryczana ryz (wszystkie te opcje sa naturalnie wolne od glutenu i kukurydzy)."
+      },
+      {
+        "title": "Kruche Paszteciki z Czerwoną Soczewicą (Pieczone)",
+        "path": "przepisy/Obiadowe/Kruche Paszteciki z Czerwoną Soczewicą (Pieczone).md",
+        "image": "https://i.ibb.co/hRDpjNnP/1766307543859.png",
+        "search": "kruche paszteciki z czerwona soczewica (pieczone) 150 g maki ryzowej (ok. 1 pelna szklanka) 80 g maki ziemniaczanej (ok. ½ szklanki) – wazne: sprawdz czy nie ma sladowych ilosci glutenu/kukurydzy 70 g maki gryczanej lub owsianej bezglutenowej (ok. ½ szklanki) 100 ml oleju rzepakowego (niecale pol szklanki) ok. 120 ml bardzo cieplej wody (ok. pol szklanki – wlewac stopniowo) ½ lyzeczki soli 200 g czerwonej soczewicy (ok. 1 szklanka) 1 duza cebula 2 lyzki oleju do smazenia 1 plaska lyzeczka soli, 1 lyzeczka majeranku (majeranek swietnie pasuje do czerwonej soczewicy), szczypta pieprzu."
+      },
+      {
+        "title": "Kurczak pałki w musztardzie",
+        "path": "przepisy/Obiadowe/Kurczak pałki w musztardzie.md",
+        "image": "https://i.ibb.co/vxNqLzvd/gpt-image-1-Pieczone-pa-ki-z-kur.png",
+        "search": "kurczak palki w musztardzie 10 palek z kurczaka: 1/4 szklanki oliwy lub oleju 1 lyzka soku z cytryny 1 lyzka musztardy 1 lyzka miodu 1 lyzka soli 1 lyzka slodkiej papryki mielonej 1 lyzka majeranku 1 lyzeczka czosnku granulowanego szczypta pieprzu szczypta ostrej papryki"
+      },
+      {
+        "title": "Kurczak pieczony",
+        "path": "przepisy/Obiadowe/Kurczak pieczony.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2015/12/644982-v-1080x1080.jpg",
+        "search": "kurczak pieczony kurczak surowy 1,7 kg lyzka soli i pol lyzeczki pieprzu 2 lyzeczki slodkiej papryki lyzka oliwy 4 zabki czosnku suszony tymianek ziemniaki 🥔 marchewka 🥕 cebula 🧅"
+      },
+      {
+        "title": "Kurczak po Koreańsku",
+        "path": "przepisy/Obiadowe/Kurczak po Koreańsku.md",
+        "image": "https://i.ibb.co/5h3txNj2/gpt-image-1-Kurczak-po-korea-sku.png",
+        "search": "kurczak po koreansku 1 podwojna piers z kurczaka - do 600 g 125 ml maslanki - okolo pol szklanki przyprawy: po 1/3 lyzeczki soli, pieprzu i czosnku 100 g maki pszennej - troche ponad pol szklanki przyprawy: po pol lyzeczki: soli, pieprzu, slodkiej papryki, proszku pieczenia; 1/4 lyzeczki platkow chili 3 lyzki wody - okolo 30 ml 3 lyzki ciemnego sosu sojowego - okolo 30 ml 2 lyzki cukru trzcinowego - do 30 g 1 lyzka pasty gochujang - do 20 g 1 lyzka plynnego miodu - do 20 g 1 lyzka tartego czosnku - okolo 3 zabki 1 lyzka tartego imbiru - okolo 15 g"
+      },
+      {
+        "title": "Lasagne bolognese",
+        "path": "przepisy/Obiadowe/Lasagne bolognese.md",
+        "image": "https://i.ibb.co/N2n6j80f/gpt-image-1-Kawa-ek-kwadratowy-L.png",
+        "search": "lasagne bolognese 200 g makaronu lasagne (ze sklepu) 400-800 g mielonego miesa wolowo-wieprzowego 2-4 zabki czosnku 2 cebule 500 g dojrzalych, obranych ze skorki pomidorow lub pomidorow z puszki 100 g oliwy z oliwek 150 - 400 g zoltego sera (proporcje zalezne od preferencji) sol 2 lyzki masla 2 lyzki maki 500 ml mleka suszone oregano tymianek bazylia swieza lub suszona"
+      },
+      {
+        "title": "Lasagne z kurczakiem i szpinakiem",
+        "path": "przepisy/Obiadowe/Lasagne z kurczakiem i szpinakiem.md",
+        "search": "lasagne z kurczakiem i szpinakiem 12 platow makaronu do lazanii 60 g masla 3 zabki czosnku (pokrojone w plasterki) 50 g maki 750 ml mleka 100 g tartego parmezanu 450 g pieczonego kurczaka (pokrojonego na male kawalki) 450 g mrozonych lisci szpinaku (rozmrozonych i odcisnietych z nadmiaru wody) 300 g tartej mozzarelli sol pieprz"
+      },
+      {
+        "title": "Leczo z cukinii",
+        "path": "przepisy/Obiadowe/Leczo z cukinii.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2019/07/792511-v-1500x1500.jpg",
+        "search": "leczo z cukinii 3 wieksze cukinie - 1300 g 2 duze cebule - 330 g 2 duze pomidory - 500 g 3 krotsze petka kielbasy 400 g 3 zabki czosnku 5 lyzek oliwy 1/3 szklanki wody lyzka oregano i majeranku plaska lyzeczce soli i slodkiej papryki 1/3 plaskiej lyzeczki pieprzu"
+      },
+      {
+        "title": "Makaron z cukinią po węgiersku",
+        "path": "przepisy/Obiadowe/Makaron z cukinią po węgiersku.md",
+        "search": "makaron z cukinia po wegiersku cukinia pasta wegierska biale wino czosnek grana padano makaron tagliatelle slodka smietanka 18%"
+      },
+      {
+        "title": "Makaron z krewetkami",
+        "path": "przepisy/Obiadowe/Makaron z krewetkami.md",
+        "search": "makaron z krewetkami 2 porcje, po 600 kcal 200 g mrozonych krewetek 125 g makaronu np. tagliatelle 1 lyzka oliwy extra vergine 1/3 cebuli 1/2 lyzki masla 1/2 lyzeczki suszonego oregano 2 zabki czosnku 6 pomidorkow koktajlowych 2 lyzki posiekanej natki pietruszki 125 ml smietanki 30%"
+      },
+      {
+        "title": "Makaron z kurczakiem, cukinią i fetą",
+        "path": "przepisy/Obiadowe/Makaron z kurczakiem, cukinią i fetą.md",
+        "search": "makaron z kurczakiem, cukinia i feta 125 g makaronu tagliatelle 1 pojedynczy filet kurczaka 1/2 lyzeczki przyprawy curry w proszku 2 zabki czosnku 2 lyzki oliwy 1 cebula 1 nieduza cukinia (ok. 250 g) 100 g sera feta bazylia (dla chetnych)"
+      },
+      {
+        "title": "Makaron z łososiem",
+        "path": "przepisy/Obiadowe/Makaron z łososiem.md",
+        "search": "makaron z lososiem losos wedzony w plastrach 200g cebula czosnek smietana ziola prowansalskie"
+      },
+      {
+        "title": "Marokański gulasz z ciecierzycy i batatów",
+        "path": "przepisy/Obiadowe/Marokański gulasz z ciecierzycy i batatów.md",
+        "image": "https://i.ibb.co/Y4yCfDXT/1771794488646.png",
+        "search": "marokanski gulasz z ciecierzycy i batatow ciecierzyca w puszce lub sloiku: 1 opakowanie (ok. 400 g) bataty (slodkie ziemniaki): 2 srednie sztuki pomidory krojone w puszce: 1 puszka (400 g) cebula: 1 sztuka czosnek: 2 zabki bulion warzywny (bezglutenowy) lub woda: ok. 1 szklanka kumin (kmin rzymski): 1 plaska lyzeczka cynamon: 1/3 lyzeczki slodka papryka: 1 lyzeczka sol do smaku. oliwa z oliwek: 2 lyzki kasza gryczana biala (niepalona) lub komosa ryzowa (quinoa): ok. 150 g. obydwie opcje sa naturalnie bezglutenowe i bardzo odzywcze."
+      },
+      {
+        "title": "Mintaj pieczony",
+        "path": "przepisy/Obiadowe/Mintaj pieczony.md",
+        "search": "mintaj pieczony 500g filetow z mintaja 12 pomidorkow koktajlowych 4 lyzki posiekanej bazylii 4 lyzki soku z limonki lub cytryny 2 przecisniete przez praske zabki czosnku sol i pieprz do smaku oliwa"
+      },
+      {
+        "title": "Naleśniki",
+        "path": "przepisy/Obiadowe/Naleśniki.md",
+        "image": "https://i.ibb.co/MxRTWyM0/1766315411893.png",
+        "search": "nalesniki 1 pelna szklanka i 2 lyzki maki - 230 g 3 srednie jajka - okolo 165 g po rozbiciu 1 szklanka mleka - 250 ml 1 szklanka wody - 250 ml 4 lyzki oleju roslinnego - okolo 40 ml szczypta soli"
+      },
+      {
+        "title": "Nowoorleańskie Gumbo",
+        "path": "przepisy/Obiadowe/Nowoorleańskie Gumbo.md",
+        "image": "https://i.ibb.co/ds32Qj7Q/1773688733924.png",
+        "search": "nowoorleanskie gumbo maka ryzowa (pelnoziarnista lub biala): 1/2 szklanki. olej rzepakowy lub oliwa: 1/2 szklanki. cebula: 1 duza, posiekana. zielona papryka: 1 duza, posiekana. seler naciowy: 3 lodygi, posiekane. czosnek: 3 zabki, przecisniete. udka z kurczaka (bez kosci i skory): ok. 600 g, pokrojone w kostke. kielbasa (np. wiejska lub chorizo): ok. 300 g (koniecznie sprawdz sklad pod katem glutenu i skrobi kukurydzianej!). okra: 200 g (swieza lub mrozona) – naturalnie zageszcza zupe, zastepuje skrobie. bulion drobiowy: ok. 1,5 litra (domowy, bez sztucznych dodatkow). przyprawa kreolska: sol, pieprz cayenne, wedzona papryka, suszony tymianek, lisc laurowy. ugotowany bialy ryz."
+      },
+      {
+        "title": "One-pot makaron z sosem z dyni i kurczakiem",
+        "path": "przepisy/Obiadowe/One-pot makaron z sosem z dyni i kurczakiem.md",
+        "image": "https://i.ibb.co/nq7qxp3r/1770919641727.png",
+        "search": "one-pot makaron z sosem z dyni i kurczakiem 500g piersi z kurczaka 1 puszka puree z dyni 2 szklanki bulionu 100-150 ml mleczka kokosowego (reszta z puszki po pulpetach) 2 zabki czosnku (przecisniete) 2 garscie swiezego szpinaku makaron (oddzielnie pszenny i bezglutenowy)"
+      },
+      {
+        "title": "Pasztet drobiowy rosołowy",
+        "path": "przepisy/Obiadowe/Pasztet drobiowy rosołowy.md",
+        "search": "pasztet drobiowy rosolowy 1 jajko ziola prowansalskie oliwa mieso z rosolu warzywa z rosolu maka ziemniaczana"
+      },
+      {
+        "title": "Pieczone udka z kurczaka w cytrynie i tymianku z batatami",
+        "path": "przepisy/Obiadowe/Pieczone udka z kurczaka w cytrynie i tymianku z batatami.md",
+        "image": "https://i.ibb.co/yFRwFyt3/1770545263855.png",
+        "search": "pieczone udka z kurczaka w cytrynie i tymianku z batatami bataty (slodkie ziemniaki): 2–3 duze sztuki (ok. 600–800 g) marchew: 3–4 srednie sztuki cytryna: 1 duza sztuka (najlepiej ekologiczna, bo uzyjemy skorki) czosnek: 1 glowka (uzyjemy kilku zabkow) swiezy tymianek: 1 doniczka lub peczek (mozna zastapic suszonym – 2 lyzki) czerwona cebula: 2 sztuki (opcjonalnie, dla slodyczy) udka z kurczaka (cwiartki) lub podudzia: ok. 1 kg (lub 4-6 sztuk, w zaleznosci od wielkosci rodziny) oliwa z oliwek: ok. 5–6 lyzek sol pieprz czarny slodka papryka (mielona): 1 lyzeczka"
+      },
+      {
+        "title": "Pizza neapolitańska",
+        "path": "przepisy/Obiadowe/Pizza neapolitańska.md",
+        "image": "https://i.ibb.co/VW94frcg/1759060063346-4773f6fc-21bc-4ef2-b918-347ae8ec5c3a.png",
+        "search": "pizza neapolitanska 500g maki \"00\" (wazna jest typowa wloska maka 00, np. caputo pizzeria) 325ml wody (temp. pokojowa, ok. 20-22°c) 15g soli morskiej 1g swiezych drozdzy (lub 0.3g suszonych) - wazne! mala ilosc drozdzy to klucz do powolnego dojrzewania ciasta 1 lyzka oliwy z oliwek extra virgin (opcjonalnie) 400g krojonych pomidorow 1 lyzeczka soli morskiej 1/2 lyzeczki suszonego oregano 1 zabek czosnku, obrany i bez czastki (opcjonalnie) 1 lyzka oliwy z oliwek extra virgin mozzarella ok. 250g swieza bazylia oregano oliwa z oliwek extra virgin do skropienia"
+      },
+      {
+        "title": "Placki ziemniaczane z tzatziki",
+        "path": "przepisy/Obiadowe/Placki ziemniaczane z tzatziki.md",
+        "search": "placki ziemniaczane z tzatziki ziemniaki cebula maka jajko sol pieprz olej 3 zabki czosnku ogorek sol pieprz ziola prowansalskie szypiorek jogurt grecki"
+      },
+      {
+        "title": "Polędwica Cygańska",
+        "path": "przepisy/Obiadowe/Polędwica Cygańska.md",
+        "image": "https://www.mojegotowanie.pl/media/cache/default_big_main_photo/uploads/media/recipe/0002/47/stek-bavette_146879.webp",
+        "search": "poledwica cyganska wolowina 1.5 kg oliwa z oliwek 30 ml musztarda dijon 15 g czosnek 1 zabek oregano 5 g rozmaryn 4 galazki sol 5 g pieprz czarny 5 g"
+      },
+      {
+        "title": "Polędwiczki w sosie musztardowym",
+        "path": "przepisy/Obiadowe/Polędwiczki w sosie musztardowym.md",
+        "image": "https://i.ibb.co/XffgDqLF/gpt-image-1-Make-my-picture-look.png",
+        "search": "poledwiczki w sosie musztardowym poledwiczka wieprzowa - 1 sztuka - 500 g swiezo mielony pieprz - pol plaskiej lyzeczki maslo klarowane - 2 lyzki cebula np. cukrowa - 1 sztuka - 140 g czosnek - 5 zabkow oliwa z oliwek - 3 lyzki musztarda francuska - 2 plaskie lyzki musztarda delikatesowa lagodna 1 plaska lyzka sos sojowy ciemny - 3 lyzki smietanka kremowka 30 %5 lyzek oregano i tymianek - swieze po lyzeczce woda lub bulion warzywny100 ml"
+      },
+      {
+        "title": "Polędwiczki wieprzowe w sosie koperkowym",
+        "path": "przepisy/Obiadowe/Polędwiczki wieprzowe w sosie koperkowym.md",
+        "image": "https://www.kwestiasmaku.com/sites/v123.kwestiasmaku.com/files/poledwiczki_w_sosie_koperkowym_01.jpg",
+        "search": "poledwiczki wieprzowe w sosie koperkowym ok. 800 g poledwiczki wieprzowej 2 zabki czosnku 1 lyzka masla 1 lyzka oliwy 1/2 cebuli 1 marchewka kawalek pora 500 ml bulionu drobiowego lub jarzynowego 2 lyzki sosu sojowego 4 lyzki slodkiej smietanki z kartonika 12% lub 30% 1 lyzeczka maki ziemniaczanej 4 lyzki posiekanego koperku"
+      },
+      {
+        "title": "Pstrąg pieczony z ziołami",
+        "path": "przepisy/Obiadowe/Pstrąg pieczony z ziołami.md",
+        "search": "pstrag pieczony z ziolami pstrag w calosci (wypatroszony) 3 lyzki oleju 2 lyzki pietruszki 1/2 cytryny 2 zabki czosnku sol pieprz"
+      },
+      {
+        "title": "Pstrąg z limonką (Azja)",
+        "path": "przepisy/Obiadowe/Pstrąg z limonką (Azja).md",
+        "search": "pstrag z limonka (azja) 2 pstragi (oczyszczone) 1 limonka (polowa w plasterkach, polowa do soku) 2 zabki czosnku (w plasterkach) kawalek swiezego imbiru (ok. 2 cm), pokrojony w cienkie plasterki garsc natki pietruszki 1–2 lyzki oleju sezamowego lub oliwy z oliwek sol, pieprz (opcjonalnie) szczypta chili w platkach lub swiezej papryczki"
+      },
+      {
+        "title": "Ratatuj",
+        "path": "przepisy/Obiadowe/Ratatuj.md",
+        "image": "https://i.ibb.co/h1HHWvBq/1772707258467.png",
+        "search": "ratatuj 1 sredni baklazan 1 srednia cukinia (najlepiej mloda) 2 papryki (najlepiej jedna czerwona i jedna zolta) 4 dojrzale pomidory (lub 1 puszka krojonych pomidorow) 1 duza cebula 3 zabki czosnku 4 lyzki oliwy z oliwek 1 czubata lyzka ziol prowansalskich (lub swiezy tymianek i rozmaryn) sol i swiezo mielony czarny pieprz do smaku opcjonalnie: odrobina cukru (jesli pomidory sa zbyt kwasne) i swieza bazylia do dekoracji"
+      },
+      {
+        "title": "Red Beans and Rice",
+        "path": "przepisy/Obiadowe/Red Beans and Rice.md",
+        "image": "https://i.ibb.co/6RyNmwQC/1773688424761.png",
+        "search": "red beans and rice czerwona fasola (sucha): 500 g (nalezy ja namoczyc na noc w zimnej wodzie). 1 duza cebula 1 zielona papryka 2 lodygi selera naciowego (wszystko drobno posiekane). czosnek: 3-4 zabki, posiekane. wedzona kielbasa (np. wiejska): ok. 300-400 g wedzona kosc z szynki lub wedzone zeberko: ok. 200-300 g (dla glebokiego, dymnego aromatu). tluszcz: 2 lyzki oleju rzepakowego lub smalcu (tradycyjny wybor, wolny od nabialu i kukurydzy). bulion lub woda: ok. 1,5–2 litry (jesli uzywasz bulionu, upewnij sie, ze jest domowy lub bezglutenowy/bez kukurydzy). liscie laurowe: 2 sztuki. tymianek: 1 lyzeczka suszonego (lub galazka swiezego). papryka wedzona i pieprz cayenne: do smaku (ostroznie z cayenne!). sol i swiezo mielony pieprz. ryz bialy: dlugoziarnisty (ugotowany na sypko). szczypiorek: drobno posiekany do posypania."
+      },
+      {
+        "title": "Risotto z kurczakiem",
+        "path": "przepisy/Obiadowe/Risotto z kurczakiem.md",
+        "search": "risotto z kurczakiem ryz do risotto piersi z kurczaka biale wino cukinia pomidory swieze/ pomidory w puszcze ziola prowansalskie pieprz sol oliwa maslo parmezan/ grana padano"
+      },
+      {
+        "title": "Roladki z Indyka z Morelą (Danie Główne)",
+        "path": "przepisy/Obiadowe/Roladki z Indyka z Morelą (Danie Główne).md",
+        "image": "https://i.ibb.co/FkbTntVG/1765518666072.png",
+        "search": "roladki z indyka z morela (danie glowne) 500 g piersi z indyka (ok. 4-5 sznycli) ok. 10–12 sztuk suszonych moreli (najlepiej niesiarkowanych – ciemnych) opcjonalnie: 1 ugotowana marchewka w slupkach 2 lyzki oleju szklanka wody lub bulionu warzywnego sol, majeranek. 1 lyzeczka maki ziemniaczanej 2 lyzki zimnej wody."
+      },
+      {
+        "title": "Roladki z kurczaka",
+        "path": "przepisy/Obiadowe/Roladki z kurczaka.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2022/12/36483982-v-1080x1508.jpg",
+        "search": "roladki z kurczaka 1 duza piers z kurczaka (dwa filety) - okolo 700 g 3 opakowania boczku surowego wedzonego sokolow 150 g szpinaku np. baby lub mrozonego w lisciach 100 g sera mozzarella kiszone ogorki 1 zabek czosnku - okolo 5 g 1 lyzeczka masla - okolo 5 g 2 lyzki oliwy lub innego oleju do smazenia szczypta swiezo mielonego pieprzu"
+      },
+      {
+        "title": "Schab w kołderce",
+        "path": "przepisy/Obiadowe/Schab w kołderce.md",
+        "search": "schab w kolderce schab cebula lub szalotke ser zolty ogorki kiszone por jablko majonez musztarda ziemniaki przyprawa papryka czosnek"
+      },
+      {
+        "title": "Schabowy duszony",
+        "path": "przepisy/Obiadowe/Schabowy duszony.md",
+        "image": "https://alaantkoweblw.pl/wp-content/uploads/2023/02/11999992_1609081272688545_305929537_n-648x485.jpg",
+        "search": "schabowy duszony 4 plastry schabu 1 jajko okolo 1 szklanki maki olej rzepakowy do smazenia 1 szklanka bulionu/wody natka pietruszki szczypta pieprzu szczypta papryki czerwonej w proszku 2 zabki czosnku 1 ziarenko ziela angielskiego 1 ziarenko pieprzu"
+      },
+      {
+        "title": "Skandynawskie pulpeciki z indyka w jasnym sosie koperkowym",
+        "path": "przepisy/Obiadowe/Skandynawskie pulpeciki z indyka w jasnym sosie koperkowym.md",
+        "image": "https://i.ibb.co/3540PHrj/1770917074646.png",
+        "search": "skandynawskie pulpeciki z indyka w jasnym sosie koperkowym 500g mielonego indyka 1 mala cebula (starta na tarce lub bardzo drobno posiekana) 1 jajko 3-4 lyzki bulki tartej (dla alergika: bezglutenowej lub ugotowanej kaszy jaglanej) sol, pieprz 500 ml bulionu 150 ml mleczka kokosowego (lub smietanki roslinnej) peczek koperku 1 lyzeczka maki ziemniaczanej."
+      },
+      {
+        "title": "Stir-fry",
+        "path": "przepisy/Obiadowe/Stir-fry.md",
+        "image": "https://www.kwestiasmaku.com/sites/v123.kwestiasmaku.com/files/stirfry_wolowina_brokul_01.jpg",
+        "search": "stir-fry wolowiny piers z kurczaka zamarynowana wierzowina brokul fasolka szparagowa papryka marchewka por 3 zabki czosnku 2 cm kawalek imbiru 2 lyzki cukru 5 lyzek sosu sojowego 150 ml wody 2 lyzki oleju sezamowego 2 szczypty bialego pieprzu (lub czarnego) 2 lyzeczki skrobi (maki ziemniaczanej) 100 g (1 torebka) ryzu makaron ryzowy makaron udon"
+      },
+      {
+        "title": "Szaszłyki wołowe",
+        "path": "przepisy/Obiadowe/Szaszłyki wołowe.md",
+        "search": "szaszlyki wolowe poledwica wolowa min. 300 gramow przyprawa do miesa 2 lyzki cebulka szalotka 10 sztuk lub male cebulki boczek wedzony nie parzony (opcjonalnie) papryka 3 kolory musztarda 2 lyzki majeranek 2 lyzki pieprz czarny grubo zmielony 1 lyzka oliwa z oliwek 50 mililitrow czosnek zabek 2 sztuki pieczarki batat"
+      },
+      {
+        "title": "Uszka z Indykiem (Do barszczu)",
+        "path": "przepisy/Obiadowe/Uszka z Indykiem (Do barszczu).md",
+        "image": "https://i.ibb.co/QF9XTyKL/1765518909301.png",
+        "search": "uszka z indykiem (do barszczu) 160 g maki ryzowej (1 szklanka z lekkim czubkiem) 90 g maki ziemniaczanej (½ szklanki z lekkim czubkiem) 1 jajko (rozmiar m lub l) 1 lyzka oleju ok. 125–150 ml wrzatku (ok. ½ – ⅔ szklanki) szczypta soli ok. 300 g ugotowanego miesa z indyka (np. udziec lub piers z rosolu/wywaru) 1 srednia ugotowana marchewka 1 lyzeczka posiekanego swiezego koperku sol do smaku"
+      },
+      {
+        "title": "Żeberka w marynacie pomidorowo-miodowej",
+        "path": "przepisy/Obiadowe/Żeberka w marynacie pomidorowo-miodowej.md",
+        "image": "https://i.ibb.co/k6zJ1rZQ/1765617679288.png",
+        "search": "zeberka w marynacie pomidorowo-miodowej 1,5 – 1,8 kg zeberek 200 ml passaty pomidorowej (przecieru w kartoniku, sklad: tylko pomidory) 3 lyzki miodu lub syropu klonowego 4 lyzki oleju 2 zabki czosnku (przecisniete) 2 lyzeczki papryki slodkiej 1 lyzeczka soli"
+      },
+      {
+        "title": "Żeberka w miodzie",
+        "path": "przepisy/Obiadowe/Żeberka w miodzie.md",
+        "search": "zeberka w miodzie 1 kg zeberek surowych 5 lyzek oleju slonecznikowego 2 lyzki miodu 3 lyzeczki przyprawy do zeberek 1 lyzka musztardy 2 czerwone cebule 4 zabki czosnku 100 ml piwa jasnego lub bulionu"
+      },
+      {
+        "title": "Zupa dyniowa",
+        "path": "przepisy/Obiadowe/Zupa dyniowa.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2024/09/67407508-v-1500x1500.jpg",
+        "search": "zupa dyniowa swieza dynia - np. pizmowa lub prowansalska 1 kg ziemniaki 2 sztuki - 400 g cebula 1 sztuka - okolo 200 g czosnek 2 zabki woda lub bulion warzywny 500 ml smietanka 30 % 100 ml maslo klarowane 2 lyzki - 40 g sol 1 plaska lyzeczka pieprz i przyprawa curry po pol plaskiej lyzeczki"
+      },
+      {
+        "title": "Żurek",
+        "path": "przepisy/Obiadowe/Żurek.md",
+        "search": "zurek 1,5 litra bulionu miesnego 200-400 g boczku 500 g surowej kielbasy 500 ml zuru (zurku, zakwasu) z butelki 2 lyzki suszonego majeranku 1 zabek czosnku 6 lyzek smietanki 18% lub 30% (do zup i sosow)"
+      },
+      {
+        "title": "Żurek bez glutenu",
+        "path": "przepisy/Obiadowe/Żurek bez glutenu.md",
+        "image": "https://i.ibb.co/PsNw4PTp/1771795214731.png",
+        "search": "zurek bez glutenu 5–6 lyzek maki gryczanej (lub gotowej mieszanki mak bezglutenowych na chleb). 500 ml przegotowanej, letniej wody. 3 zabki czosnku (lekko rozgniecione). 3 liscie laurowe, kilka ziaren ziela angielskiego. szklany sloik i gaza. wywar: 1,5–2 litry bulionu warzywnego lub wywaru na wedzonce (zeberka wedzone/boczek). uwaga: sprawdz, czy wedzonka nie zawiera glutenu/laktozy w skladzie przypraw. wkladka miesna: 3–4 laski bialej kielbasy parzonej (koniecznie sprawdz sklad – tanie kielbasy czesto maja dodatek bulki tartej lub blonnika pszennego; szukaj certyfikowanych bezglutenowych). boczek: 150 g wedzonego boczku (pokrojony w kostke). warzywa: 1 cebula, 3–4 ziemniaki. zakwas: caly zakwas przygotowany wczesniej (ok. 0,5 litra). przyprawy: majeranek (duzo!), chrzan tarty (sprawdz sklad, czy nie ma mleka w proszku), sol, pieprz, 2 zabki czosnku. do zabielenia (zamiast smietany): smietanka roslinna (np. sojowa, owsiana bezglutenowa) lub po prostu maka gryczana rozrobiona z woda."
+      }
+    ]
+  },
+  {
+    "category": "Sałatki",
+    "recipes": [
+      {
+        "title": "Cezar",
+        "path": "przepisy/Sałatki/Cezar.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2021/11/21737763-v-1080x1434.jpg",
+        "search": "cezar 2 srednie salaty rzymskie pol dlugiej bagietki pszennej 1 podwojna piers z kurczaka - do 600 g 2 lyzki oleju do smazenia lub oliwy 50 g drobno tartego parmezanu 7 lyzek dobrej jakosci majonezu - okolo 160 g 1 plaska lyzka ostrej musztardy - okolo 15 g 1 spory zabek czosnku - okolo 7 g 2 lyzki soku z cytryny 1 lyzka sosu worcestershire lub 1 filet anchois z sardeli 4 lyzki drobno tartego parmezanu - okolo 35 g"
+      },
+      {
+        "title": "Sałatka Gryros",
+        "path": "przepisy/Sałatki/Sałatka Gryros.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2024/11/70941186-v-1500x1500.jpg",
+        "search": "salatka gryros 2 srednie piersi z kurczaka - okolo 800 g 2 lyzki oleju roslinnego do smazenia 30 gramow przyprawy gyros 2 lyzki majonezu 4 lyzki jogurtu naturalnego 2 male zabki czosnku 3 lyzki soku z cytryny lyzka siekanego koperku duza puszka kukurydzy - 400 g 150 g ogorkow konserwowych mala czerwona cebula - okolo 100 g 150 g salaty lodowej lub pekinskiej 150 g pomidorow koktajlowych 150 g ogorka swiezego 4 lyzki ketchupu"
+      },
+      {
+        "title": "Sałatka warstwowa",
+        "path": "przepisy/Sałatki/Sałatka warstwowa.md",
+        "search": "salatka warstwowa pol glowki salaty, 300 gramow duzych pieczarek, srednia czerwona cebula, 4 jajka, pol kilo piersi z kurczaka, 2 pomidory, 150 gramow zoltego sera w kostce, mala puszka kukurydzy, 5 lyzek majonezu, lyzeczka slodkiej papryki w proszku, pol lyzeczki ostrej papryki w proszku, pol lyzeczki czosnku w proszku, 4 lyzki bulki tartej, olej do smazenia, sol i pieprz do smaku."
+      },
+      {
+        "title": "Sałatka z pora oraz jajka",
+        "path": "przepisy/Sałatki/Sałatka z pora oraz jajka.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2021/04/13828602-v-1080x1391.jpg",
+        "search": "salatka z pora oraz jajka biala czesc pora - 15 cm = 100 g 4 jajka ugotowane na twardo - 200 g 4 male ogorki konserwowe - 100 g 2 pelne lyzki dobrego majonezu - 60 g pol lyzeczki soli 1/3 lyzeczki pieprzu ogorki kiszone pieczarki marynowane (opcjonalnie) chrzan musztarda szczypiorek koperek natka pietruszki"
+      }
+    ]
+  },
+  {
+    "category": "Śniadaniowe",
+    "recipes": [
+      {
+        "title": "Pancake jagodowe",
+        "path": "przepisy/Śniadaniowe/Pancake jagodowe.md",
+        "search": "pancake jagodowe 30g masla 150g jagod 200g maki 2 lyzeczki proszku do pieczenia szczypta soli 1 duze jajko 250 ml mleka olej rosliny syrop klonowy"
+      },
+      {
+        "title": "Pasta z makreli",
+        "path": "przepisy/Śniadaniowe/Pasta z makreli.md",
+        "image": "https://cdn.aniagotuje.com/pictures/articles/2019/10/1324095-v-1500x1500.jpg",
+        "search": "pasta z makreli skladniki 1 duza wedzona makrela - okolo 350 g4 jajka ugotowane na twardo - 215 g 2 srednie ogorki kiszone - 100 g kawalek czerwonej cebuli - 30 g 2 lyzki majonezu lyzeczka musztardy garsc siekanego szczypiorku szczypta pieprzu"
+      },
+      {
+        "title": "Racuchy z jabłkami (bez mleka)",
+        "path": "przepisy/Śniadaniowe/Racuchy z jabłkami (bez mleka).md",
+        "search": "racuchy z jablkami (bez mleka) 0,5 kg maki (np. orkiszowej) 2 jajka 1 szklanki wody (250 ml) 1 kg jablek lyzeczka proszku do pieczenia do smazenia olej kokosowy lub smalec (opcjonalnie) cukier puder do posypania (opcjonalnie) cynamon"
       }
     ]
   }

@@ -14,6 +14,8 @@
 }
 
 /* Base */
+[hidden] { display: none !important; }
+
 body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   margin: 0;
@@ -127,7 +129,7 @@ aside#sidePanel { left: 0; transform: translateX(-100%); z-index: 1500; }
 aside#sidePanel.open, .drawer.open { transform: translateX(0); }
 
 /* Search Input */
-input[type="text"] {
+input[type="text"], input[type="search"], input[type="url"], select, textarea {
   width: 100%;
   padding: 0.8rem 1.25rem;
   border: 1px solid var(--gray-medium);
@@ -140,7 +142,7 @@ input[type="text"] {
   transition: all 0.2s ease;
 }
 
-input[type="text"]:focus {
+input[type="text"]:focus, input[type="search"]:focus, input[type="url"]:focus, select:focus, textarea:focus {
   outline: none;
   border-color: var(--primary);
   background: var(--bg);
@@ -165,8 +167,10 @@ details li a { text-decoration: none; color: var(--text); display: block; paddin
 #bottomDock button {
   background: transparent; border: none; color: var(--text-secondary);
   display: flex; flex-direction: column; align-items: center; min-width: 48px;
-  cursor: pointer;
+  cursor: pointer; font: inherit; padding: 0;
 }
+#bottomDock button span { font-size: 10px; line-height: 1.4; }
+.dock-separator { width: 1px; height: 24px; background: var(--gray-medium); margin: 0 0.25rem; }
 #bottomDock button.active { color: var(--primary); }
 
 /* Desktop Grid */
@@ -192,7 +196,6 @@ details li a { text-decoration: none; color: var(--text); display: block; paddin
   #burgerBtn { display: none !important; }
   
   .recipe-split-layout { display: grid; grid-template-columns: 1fr 1.6fr; gap: 2rem; }
-  .section-ingredients, .section-preparation { display: block !important; }
   .tab-btn-dock, .dock-separator { display: none !important; }
 }
 
@@ -207,18 +210,83 @@ details li a { text-decoration: none; color: var(--text); display: block; paddin
   aside#sidePanel, .drawer { background: rgba(25, 25, 25, 0.98); }
   .section-ingredients, .section-preparation { background: #1a1a1a; }
   summary { background: rgba(255,255,255,0.05); }
-  input[type="text"] { background: rgba(255, 255, 255, 0.05); }
+  input[type="text"], input[type="search"], input[type="url"], select, textarea { background: rgba(255, 255, 255, 0.05); }
 }
 
 /* Recipe Actions */
 .recipe-actions { display: flex; gap: 0.75rem; margin-top: 2.5rem; flex-wrap: wrap; }
-.recipe-actions button {
+.recipe-actions button, .recipe-actions .icon-btn {
     width: 44px; height: 44px; padding: 0; border-radius: 50%; 
     border: 1px solid var(--gray-medium);
     background: var(--bg); color: var(--text); cursor: pointer;
     display: flex; align-items: center; justify-content: center; 
     transition: all 0.2s;
 }
-.recipe-actions button:hover { background: var(--gray-light); border-color: var(--primary); color: var(--primary); transform: scale(1.05); }
+.recipe-actions button:hover, .recipe-actions .icon-btn:hover { background: var(--gray-light); border-color: var(--primary); color: var(--primary); transform: scale(1.05); }
 #favIcon svg { display: block; }
-#installBtn { width: auto; border-radius: var(--radius); padding: 0 1rem; }
+
+/* Lists & misc */
+.muted { color: var(--text-secondary); font-size: 0.9rem; }
+.error { color: #d32f2f; }
+.section-heading { grid-column: 1 / -1; margin: 0; font-size: 1.1rem; color: var(--text-secondary); font-weight: 600; }
+.stored-list a { display: block; padding: 0.5rem 0; color: var(--text); text-decoration: none; border-bottom: 1px solid var(--gray-light); }
+.stored-list a:hover { color: var(--primary); }
+
+/* Tags */
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: -0.75rem 0 1rem; }
+.tag {
+  font: inherit; font-size: 0.8rem; padding: 0.2rem 0.7rem; border-radius: 50px; cursor: pointer;
+  border: 1px solid var(--gray-medium); background: var(--gray-light); color: var(--text);
+}
+.tag.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+/* Recipe meta */
+.recipe-meta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem;
+  margin: -0.75rem 0 1.5rem; color: var(--text-secondary); font-size: 0.95rem;
+}
+.recipe-meta a { color: var(--primary); }
+
+/* Drawers */
+.drawer h3 { margin-top: 2rem; }
+.drawer h3:first-of-type { margin-top: 0.5rem; }
+.drawer-close {
+  position: absolute; top: 70px; right: 1rem; width: 36px; height: 36px; border-radius: 50%;
+  border: none; background: var(--gray-light); color: var(--text); cursor: pointer; font-size: 1rem;
+}
+
+/* Add-recipe forms */
+.add-form { display: flex; flex-direction: column; gap: 0.9rem; }
+.add-form label { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.9rem; font-weight: 600; }
+.add-form label small { font-weight: 400; color: var(--text-secondary); }
+.add-form input, .add-form select, .add-form textarea { margin-bottom: 0; font: inherit; font-weight: 400; }
+.add-form select { appearance: auto; }
+.add-form textarea { border-radius: var(--radius); resize: vertical; }
+.form-row { display: flex; gap: 0.75rem; }
+.form-row > * { flex: 1; }
+.primary-btn {
+  font: inherit; font-weight: 600; padding: 0.8rem 1.25rem; border-radius: 50px; border: none;
+  background: var(--primary); color: #fff; cursor: pointer;
+}
+.primary-btn:hover { background: var(--primary-hover); }
+.text-btn {
+  font: inherit; font-size: 0.9rem; padding: 0.6rem 1rem; border-radius: 50px; cursor: pointer;
+  border: 1px solid var(--gray-medium); background: transparent; color: var(--text);
+}
+#installBtn { width: 100%; margin-top: 1rem; }
+
+/* Toast */
+.toast {
+  position: fixed; left: 50%; bottom: 6.5rem; transform: translate(-50%, 1rem); opacity: 0;
+  background: #222; color: #fff; padding: 0.6rem 1.2rem; border-radius: 50px; z-index: 3000;
+  transition: opacity 0.25s, transform 0.25s; font-size: 0.9rem; pointer-events: none;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* Print */
+@media print {
+  header, #sidePanel, #bottomDock, .drawer, .recipe-actions, #suggestedRecipes { display: none !important; }
+  main { display: block; padding: 0; }
+  .section-ingredients, .section-preparation { display: block !important; border: none; padding: 0; }
+  #preview img { max-height: 250px; }
+}

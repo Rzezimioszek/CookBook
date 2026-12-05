@@ -1,0 +1,38 @@
+name: Nowy przepis
+description: Dodaj przepis z linku albo wklejając jego treść. Zostanie automatycznie zapisany w książce.
+title: "[Przepis] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Wklej **link** do przepisu (większość dużych serwisów kulinarnych jest obsługiwana)
+        **albo** wklej **treść** przepisu poniżej. Po wysłaniu przepis pojawi się na stronie w ciągu ~1–2 minut,
+        a to zgłoszenie zamknie się automatycznie.
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://aniagotuje.pl/przepis/...
+  - type: input
+    id: kategoria
+    attributes:
+      label: Kategoria
+      description: "Np. Obiadowe, Ciasta, Sałatki, Śniadaniowe, Inne. Nowa nazwa utworzy nową kategorię."
+      value: Obiadowe
+    validations:
+      required: true
+  - type: input
+    id: tytul
+    attributes:
+      label: Tytuł (opcjonalnie)
+      description: Zostaw puste, żeby użyć tytułu ze strony.
+  - type: input
+    id: tagi
+    attributes:
+      label: Tagi (opcjonalnie)
+      placeholder: bez glutenu, zupa
+  - type: textarea
+    id: tekst
+    attributes:
+      label: Treść przepisu (gdy nie ma linku albo strona nie jest obsługiwana)
+      description: Markdown lub zwykły tekst. Najlepiej z sekcjami „# Składniki” i „# Przygotowanie”.

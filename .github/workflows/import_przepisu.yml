@@ -1,0 +1,61 @@
+name: Import przepisu ze zgłoszenia
+
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  importuj:
+    # Tylko zgłoszenia z formularza „Nowy przepis” i tylko od właściciela / współpracowników repozytorium.
+    if: >-
+      startsWith(github.event.issue.title, '[Przepis]') &&
+      contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+
+    steps:
+      - name: Pobranie repozytorium
+        uses: actions/checkout@v4
+
+      - name: Instalacja Pythona
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+
+      - name: Utworzenie pliku przepisu
+        id: import
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python .github/scripts/import_przepisu.py
+
+      - name: Aktualizacja recipes.json
+        run: python to_json.py
+
+      - name: Commit i push
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Nowy przepis: ${{ steps.import.outputs.title }} (#${{ github.event.issue.number }})"
+
+      - name: Komentarz i zamknięcie zgłoszenia
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RECIPE_PATH: ${{ steps.import.outputs.path }}
+          RECIPE_TITLE: ${{ steps.import.outputs.title }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "✅ Dodano przepis **${RECIPE_TITLE}** → \`${RECIPE_PATH}\`. Pojawi się na stronie po odświeżeniu GitHub Pages (zwykle ~1 min).
+
+          Coś poprawić? [Edytuj plik](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/edit/${GITHUB_REF_NAME}/${RECIPE_PATH// /%20})"
+
+      - name: Komentarz o błędzie
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERROR: ${{ steps.import.outputs.error }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "❌ Nie udało się dodać przepisu: ${ERROR:-nieznany błąd, zobacz log akcji}.
+
+          Log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"

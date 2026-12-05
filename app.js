@@ -1,320 +1,519 @@
 /**
- * CookBook - Main Application Logic
+ * CookBook - logika aplikacji
  */
 
-// --- State ---
-const selectedRecipe = { title: null, category: null, path: null };
-let allRecipesData = [];
+// --- Konfiguracja ---
+const REPO = 'Rzezimioszek/CookBook';   // właściciel/repozytorium na GitHubie
+const BRANCH = 'main';
+const GITHUB = `https://github.com/${REPO}`;
+const FALLBACK_IMAGE = 'dish.jpeg';
+const DESKTOP_QUERY = window.matchMedia('(min-width: 1100px)');
 
-// --- DOM Elements ---
-const recipeList = document.getElementById("recipeList");
-const searchInput = document.getElementById("search");
-const preview = document.getElementById("preview");
-const previewPanel = document.getElementById("previewPanel");
-const recipeTitle = document.getElementById("recipeTitle");
-const siteTitle = document.getElementById("siteTitle");
-const sidePanel = document.getElementById("sidePanel");
-const burgerBtn = document.getElementById("burgerBtn");
-const favoritesBtn = document.getElementById("favoritesBtn");
-const installBtn = document.getElementById("installBtn");
-const exportBtn = document.getElementById("exportPdfBtn");
-const copyTextBtn = document.getElementById("copyTextBtn");
-const copyLinkBtn = document.getElementById("copyLinkBtn");
-const addFavBtn = document.getElementById("addFav");
-const favIcon = document.getElementById("favIcon");
-const suggestedRecipes = document.getElementById("suggestedRecipes");
-const drawerRecent = document.getElementById('drawerRecent');
-const drawerFavorites = document.getElementById('drawerFavorites');
-const recentRecipesContainer = document.getElementById('recentRecipes');
-const favoriteRecipesContainer = document.getElementById('favoriteRecipes');
+// --- Stan ---
+let categories = [];        // [{category, recipes:[...]}] z recipes.json
+let allRecipes = [];        // płaska lista z polem `category`
+let current = null;         // aktualnie otwarty przepis
+let currentTab = 'ingredients';
+let activeTag = null;
+let deferredInstallPrompt = null;
 
-// Dock Tabs
-const tabIngredientsBtn = document.getElementById('tabIngredientsBtn');
-const tabPreparationBtn = document.getElementById('tabPreparationBtn');
+// --- Elementy DOM ---
+const $ = id => document.getElementById(id);
+const recipeList = $('recipeList');
+const tagFilter = $('tagFilter');
+const searchInput = $('search');
+const preview = $('preview');
+const previewPanel = $('previewPanel');
+const recipeTitle = $('recipeTitle');
+const recipeMeta = $('recipeMeta');
+const siteTitle = $('siteTitle');
+const sidePanel = $('sidePanel');
+const suggestedRecipes = $('suggestedRecipes');
+const favIcon = $('favIcon');
+const drawers = {
+    mine: $('drawerMine'),
+    add: $('drawerAdd'),
+};
+const recipeActionButtons = ['exportPdfBtn', 'copyTextBtn', 'copyLinkBtn', 'addFav', 'editBtn'].map($);
+const tabIngredientsBtn = $('tabIngredientsBtn');
+const tabPreparationBtn = $('tabPreparationBtn');
 const dockSeparator = document.querySelector('.dock-separator');
 
-// --- Initialization ---
-document.addEventListener('DOMContentLoaded', () => {
-    initApp();
-});
+// --- Pomocnicze ---
+function normalize(text) {
+    return (text || '').toLowerCase().replace(/ł/g, 'l')
+        .normalize('NFD').replace(/\p{M}/gu, '');
+}
 
-function initApp() {
-    fetchRecipes();
+function el(tag, props = {}, ...children) {
+    const node = Object.assign(document.createElement(tag), props);
+    children.flat().forEach(c => c != null && node.append(c));
+    return node;
+}
+
+const storage = {
+    get: key => { try { return JSON.parse(localStorage.getItem(key)) || []; } catch { return []; } },
+    set: (key, value) => localStorage.setItem(key, JSON.stringify(value)),
+};
+
+function toast(message) {
+    const t = el('div', { className: 'toast', textContent: message });
+    document.body.append(t);
+    setTimeout(() => t.classList.add('show'));
+    setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 300); }, 2000);
+}
+
+function stripFrontmatter(md) {
+    return md.replace(/^﻿?---\s*\n[\s\S]*?\n---\s*(\n|$)/, '');
+}
+
+function recipeUrl(recipe) {
+    const url = new URL(window.location.href);
+    url.search = '';
+    url.searchParams.set('category', recipe.category);
+    url.searchParams.set('title', recipe.title);
+    return url;
+}
+
+// Wpisy w localStorage mogą mieć stare tytuły - zawsze bierzemy aktualne dane z indeksu po ścieżce.
+function resolveStored(key) {
+    return storage.get(key)
+        .map(r => allRecipes.find(x => x.path === r.path))
+        .filter(Boolean);
+}
+
+// --- Start ---
+document.addEventListener('DOMContentLoaded', () => {
     setupEventListeners();
     setupIntersectionObserver();
-}
+    setupPwa();
+    fetchRecipes();
+});
 
-// --- Fetch & Data Handling ---
-function fetchRecipes() {
-    fetch("recipes.json")
-        .then(res => res.json())
-        .then(data => {
-            allRecipesData = data;
-            renderRecipeList(data);
-            handleInitialRoute();
-        })
-        .catch(err => {
-            console.error("Error loading recipes:", err);
-            recipeList.innerHTML = `<p style="color:red">Błąd ładowania danych.</p>`;
-        });
-}
-
-function handleInitialRoute() {
-    const urlParams = new URLSearchParams(window.location.search);
-    const title = decodeURIComponent(urlParams.get("title") || "");
-    const category = decodeURIComponent(urlParams.get("category") || "");
-
-    if (title && category) {
-        const cat = allRecipesData.find(c => c.category === category);
-        const recipe = cat ? cat.recipes.find(r => r.title === title) : null;
-        if (recipe) {
-            loadRecipe(recipe.path, recipe.title, cat.category);
-            return;
-        }
+async function fetchRecipes() {
+    try {
+        const res = await fetch('recipes.json');
+        if (!res.ok) throw new Error(res.status);
+        categories = await res.json();
+        allRecipes = categories.flatMap(c => c.recipes.map(r => ({ ...r, category: c.category })));
+        renderTagFilter();
+        renderRecipeList();
+        fillCategorySelects();
+        route();
+    } catch (err) {
+        console.error('Błąd ładowania przepisów:', err);
+        recipeList.replaceChildren(el('p', { className: 'error', textContent: 'Błąd ładowania danych.' }));
     }
-    showSuggestedRecipes(12);
 }
 
-// --- Recipe Display ---
-function loadRecipe(path, title, category) {
+// --- Routing (?category=...&title=...) ---
+function findRecipe(category, title) {
+    const t = normalize(title);
+    const c = normalize(category);
+    return allRecipes.find(r => normalize(r.title) === t && normalize(r.category) === c)
+        || allRecipes.find(r => normalize(r.title) === t);
+}
+
+function route() {
+    const params = new URLSearchParams(window.location.search);
+    const recipe = params.get('title') && findRecipe(params.get('category'), params.get('title'));
+    if (recipe) loadRecipe(recipe, { push: false });
+    else showHome();
+}
+
+// --- Widok przepisu ---
+async function loadRecipe(recipe, { push = true } = {}) {
+    let md;
+    try {
+        const res = await fetch(recipe.path);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        md = stripFrontmatter(await res.text());
+    } catch (err) {
+        console.error(err);
+        toast('Nie udało się wczytać przepisu.');
+        return;
+    }
+
+    current = recipe;
     document.body.classList.add('recipe-active');
-    fetch(path)
-        .then(res => res.text())
-        .then(md => {
-            selectedRecipe.title = title;
-            selectedRecipe.category = category;
-            selectedRecipe.path = path;
+    document.title = `${recipe.title} – CookBook`;
+    recipeTitle.textContent = recipe.title;
+    renderRecipeMeta(recipe);
+    preview.innerHTML = formatRecipeContent(marked.parse(md), recipe);
 
-            recipeTitle.textContent = title;
-            preview.innerHTML = formatRecipeContent(marked.parse(md));
-            
-            // UI state
-            suggestedRecipes.style.display = 'none';
-            previewPanel.style.display = 'block';
-            [exportBtn, copyTextBtn, copyLinkBtn, addFavBtn].forEach(b => b.style.display = 'flex');
-            
-            showDockTabs(true);
-            activateTab('ingredients');
+    suggestedRecipes.hidden = true;
+    previewPanel.hidden = false;
+    recipeActionButtons.forEach(b => b.hidden = false);
+    $('editBtn').href = `${GITHUB}/edit/${BRANCH}/${encodeURI(recipe.path)}`;
+    showDockTabs(true);
+    activateTab('ingredients');
+    closePanels();
 
-            // Close mobile panels
-            sidePanel.classList.remove("open");
-            drawerFavorites.classList.remove("open");
-            drawerRecent.classList.remove("open");
-
-            updateUrl(category, title);
-            addToRecentRecipes(selectedRecipe);
-            updateFavoriteIcon(title);
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
+    if (push) history.pushState(null, '', recipeUrl(recipe));
+    addToRecent(recipe);
+    updateFavoriteIcon();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function formatRecipeContent(html) {
-    const parser = new DOMParser();
-    const doc = parser.parseFromString(html, 'text/html');
-    const nodes = Array.from(doc.body.childNodes);
+function renderRecipeMeta(recipe) {
+    const items = [];
+    if (recipe.time) items.push(el('span', { textContent: `⏱ ${recipe.time} min` }));
+    if (recipe.servings) items.push(el('span', { textContent: `🍽 ${recipe.servings} porcje` }));
+    (recipe.tags || []).forEach(tag => items.push(el('button', {
+        className: 'tag', textContent: tag, type: 'button',
+        onclick: () => { setTag(tag); sidePanel.classList.add('open'); },
+    })));
+    if (recipe.source) {
+        items.push(el('a', { href: recipe.source, target: '_blank', rel: 'noopener', textContent: 'Źródło ↗' }));
+    }
+    recipeMeta.replaceChildren(...items);
+    recipeMeta.hidden = items.length === 0;
+}
 
-    let imageHtml = '', ingredientsContent = '', preparationContent = '';
-    let currentSection = 0, hasIngredients = false;
+function formatRecipeContent(html, recipe) {
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    let imageHtml = '', ingredients = '', preparation = '';
+    let section = 0, hasIngredients = false;
 
-    const ingredientsRegex = /składniki|skladniki/i;
-    const preparationRegex = /przygotowanie|wykonanie|instrukcja/i;
+    const ingredientsRe = /składniki|skladniki/i;
+    const preparationRe = /przygotowanie|wykonanie|instrukcja/i;
 
-    nodes.forEach(node => {
-        if (node.nodeName === 'P' && node.querySelector('img')) {
-            imageHtml += node.outerHTML; return;
+    doc.body.childNodes.forEach(node => {
+        if (!imageHtml && node.nodeName === 'P' && node.querySelector('img') && !node.textContent.trim()) {
+            imageHtml = node.outerHTML;
+            return;
         }
         if (/^H[1-6]$/.test(node.nodeName)) {
             const text = node.textContent.trim();
-            if (ingredientsRegex.test(text)) { currentSection = 1; hasIngredients = true; }
-            else if (preparationRegex.test(text)) { currentSection = 2; }
+            if (ingredientsRe.test(text)) { section = 1; hasIngredients = true; }
+            else if (preparationRe.test(text)) { section = 2; }
         }
         const outer = node.nodeType === Node.ELEMENT_NODE ? node.outerHTML : node.textContent;
-        if (currentSection === 1) ingredientsContent += outer;
-        else if (currentSection === 2) preparationContent += outer;
-        else {
-            if (node.nodeName === 'UL' && !hasIngredients) { ingredientsContent += outer; currentSection = 1; }
-            else preparationContent += outer;
-        }
+        if (section === 1) ingredients += outer;
+        else if (section === 2) preparation += outer;
+        else if (node.nodeName === 'UL' && !hasIngredients) { ingredients += outer; section = 1; }
+        else preparation += outer;
     });
 
+    if (!imageHtml && recipe.image) {
+        const img = el('img', { src: recipe.image, alt: recipe.title });
+        imageHtml = `<p>${img.outerHTML}</p>`;
+    }
+
     return `${imageHtml}<div class="recipe-split-layout">
-        <div id="tab-ingredients" class="section-ingredients">${ingredientsContent || '<p>Brak składników.</p>'}</div>
-        <div id="tab-preparation" class="section-preparation">${preparationContent || '<p>Brak opisu.</p>'}</div>
+        <div id="tab-ingredients" class="section-ingredients">${ingredients || '<p>Brak składników.</p>'}</div>
+        <div id="tab-preparation" class="section-preparation">${preparation || '<p>Brak opisu.</p>'}</div>
     </div>`;
 }
 
-// --- Dock Tabs ---
+// --- Zakładki (mobile) ---
 function showDockTabs(show) {
-    const display = show ? 'flex' : 'none';
-    if(tabIngredientsBtn) tabIngredientsBtn.style.display = display;
-    if(tabPreparationBtn) tabPreparationBtn.style.display = display;
-    if(dockSeparator) dockSeparator.style.display = show ? 'block' : 'none';
+    tabIngredientsBtn.hidden = tabPreparationBtn.hidden = dockSeparator.hidden = !show;
 }
 
 function activateTab(target) {
-    const sI = document.getElementById('tab-ingredients');
-    const sP = document.getElementById('tab-preparation');
-    if(!sI || !sP) return;
+    currentTab = target;
+    const sI = $('tab-ingredients');
+    const sP = $('tab-preparation');
+    if (!sI || !sP) return;
 
     tabIngredientsBtn.classList.toggle('active', target === 'ingredients');
     tabPreparationBtn.classList.toggle('active', target === 'preparation');
 
-    if (window.innerWidth < 1100) {
-        sI.style.display = target === 'ingredients' ? 'block' : 'none';
-        sP.style.display = target === 'preparation' ? 'block' : 'none';
+    const desktop = DESKTOP_QUERY.matches;
+    sI.hidden = !desktop && target !== 'ingredients';
+    sP.hidden = !desktop && target !== 'preparation';
+}
+
+// --- Strona główna ---
+function recipeCard(recipe) {
+    const image = el('div', { className: 'recipe-image' }, el('h3', { className: 'recipe-title', textContent: recipe.title }));
+    image.style.backgroundImage = `url("${encodeURI(recipe.image || FALLBACK_IMAGE)}")`;
+    const link = el('a', { href: recipeUrl(recipe).search, onclick: e => { e.preventDefault(); loadRecipe(recipe); } }, image);
+    return el('div', { className: 'recipe-card' }, link);
+}
+
+function showHome() {
+    current = null;
+    document.title = 'CookBook';
+    document.body.classList.remove('recipe-active');
+    suggestedRecipes.hidden = false;
+    previewPanel.hidden = true;
+    recipeActionButtons.forEach(b => b.hidden = true);
+    showDockTabs(false);
+
+    let recipes = resolveStored('recentRecipes').slice(0, 12);
+    let heading = 'Ostatnio oglądane';
+    if (recipes.length === 0) {
+        recipes = [...allRecipes].sort(() => Math.random() - 0.5).slice(0, 12);
+        heading = 'Może coś z tego?';
+    }
+    suggestedRecipes.replaceChildren(
+        el('h2', { className: 'section-heading', textContent: heading }),
+        ...recipes.map(recipeCard),
+    );
+}
+
+// --- Lista przepisów, wyszukiwanie i tagi ---
+function filteredCategories() {
+    const words = normalize(searchInput.value).split(/\s+/).filter(Boolean);
+    return categories.map(c => ({
+        category: c.category,
+        recipes: c.recipes.filter(r =>
+            (!activeTag || (r.tags || []).includes(activeTag)) &&
+            words.every(w => (r.search || normalize(r.title)).includes(w))),
+    })).filter(c => c.recipes.length > 0);
+}
+
+function renderRecipeList() {
+    const filtering = Boolean(searchInput.value.trim() || activeTag);
+    const data = filteredCategories();
+    if (data.length === 0) {
+        recipeList.replaceChildren(el('p', { className: 'muted', textContent: 'Nic nie znaleziono.' }));
+        return;
+    }
+    recipeList.replaceChildren(...data.map(cat => el('details', { open: filtering },
+        el('summary', { textContent: `${cat.category} (${cat.recipes.length})` }),
+        el('ul', {}, cat.recipes.map(r => el('li', {}, el('a', {
+            href: recipeUrl({ ...r, category: cat.category }).search,
+            textContent: r.title,
+            onclick: e => { e.preventDefault(); loadRecipe({ ...r, category: cat.category }); },
+        })))),
+    )));
+}
+
+function renderTagFilter() {
+    const tags = [...new Set(allRecipes.flatMap(r => r.tags || []))].sort((a, b) => a.localeCompare(b, 'pl'));
+    tagFilter.hidden = tags.length === 0;
+    tagFilter.replaceChildren(...tags.map(tag => el('button', {
+        type: 'button', className: `tag${tag === activeTag ? ' active' : ''}`, textContent: tag,
+        onclick: () => setTag(tag === activeTag ? null : tag),
+    })));
+}
+
+function setTag(tag) {
+    activeTag = tag;
+    renderTagFilter();
+    renderRecipeList();
+}
+
+// --- Ulubione i ostatnie ---
+function addToRecent(recipe) {
+    const recent = storage.get('recentRecipes').filter(r => r.path !== recipe.path);
+    recent.unshift({ path: recipe.path, title: recipe.title, category: recipe.category });
+    storage.set('recentRecipes', recent.slice(0, 20));
+}
+
+function isFavorite(recipe) {
+    return storage.get('favoriteRecipes').some(r => r.path === recipe.path);
+}
+
+function toggleFavorite() {
+    if (!current) return;
+    let favs = storage.get('favoriteRecipes');
+    if (isFavorite(current)) {
+        favs = favs.filter(r => r.path !== current.path);
     } else {
-        sI.style.display = sP.style.display = 'block';
+        favs.unshift({ path: current.path, title: current.title, category: current.category });
+    }
+    storage.set('favoriteRecipes', favs);
+    updateFavoriteIcon();
+    renderMine();
+}
+
+function updateFavoriteIcon() {
+    const fav = current && isFavorite(current);
+    favIcon.innerHTML = fav
+        ? '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#ef4444" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'
+        : '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>';
+    $('addFav').title = fav ? 'Usuń z ulubionych' : 'Dodaj do ulubionych';
+}
+
+function renderStoredList(container, key, emptyText) {
+    const recipes = resolveStored(key);
+    container.replaceChildren(...(recipes.length
+        ? recipes.map(r => el('div', {}, el('a', {
+            href: recipeUrl(r).search, textContent: r.title,
+            onclick: e => { e.preventDefault(); loadRecipe(r); },
+        })))
+        : [el('p', { className: 'muted', textContent: emptyText })]));
+}
+
+function renderMine() {
+    renderStoredList($('favoriteRecipes'), 'favoriteRecipes', 'Brak ulubionych – kliknij serduszko przy przepisie.');
+    renderStoredList($('recentRecipes'), 'recentRecipes', 'Jeszcze nic nie oglądano.');
+}
+
+// --- Panele ---
+function closePanels() {
+    sidePanel.classList.remove('open');
+    Object.values(drawers).forEach(d => d.classList.remove('open'));
+}
+
+function toggleDrawer(name) {
+    const wasOpen = drawers[name].classList.contains('open');
+    closePanels();
+    if (!wasOpen) {
+        drawers[name].classList.add('open');
+        if (name === 'mine') renderMine();
     }
 }
 
-// --- Lists & Suggested ---
-function renderRecipeList(data) {
-    recipeList.innerHTML = "";
-    data.forEach(cat => {
-        const det = document.createElement("details");
-        const sum = document.createElement("summary");
-        sum.textContent = cat.category;
-        det.appendChild(sum);
-        const ul = document.createElement("ul");
-        cat.recipes.forEach(r => {
-            const li = document.createElement("li");
-            const a = document.createElement("a");
-            a.href = "#"; a.textContent = r.title;
-            a.onclick = (e) => {
-                e.preventDefault();
-                loadRecipe(r.path, r.title, cat.category);
-            };
-            li.appendChild(a); ul.appendChild(li);
-        });
-        det.appendChild(ul); recipeList.appendChild(det);
+// --- Dodawanie przepisów ---
+function fillCategorySelects() {
+    document.querySelectorAll('select.category-select').forEach(select => {
+        select.replaceChildren(
+            ...categories.map(c => el('option', { value: c.category, textContent: c.category })),
+            el('option', { value: '__new__', textContent: '➕ Nowa kategoria…' }),
+        );
+        const newInput = select.parentElement.querySelector('.new-category');
+        select.onchange = () => { newInput.hidden = select.value !== '__new__'; };
     });
 }
 
-async function showSuggestedRecipes(count = 12) {
-    document.body.classList.remove('recipe-active');
-    suggestedRecipes.style.display = 'grid';
-    previewPanel.style.display = 'none';
-    showDockTabs(false);
-
-    const recent = JSON.parse(localStorage.getItem('recentRecipes') || '[]');
-    if (recent.length === 0) {
-        suggestedRecipes.innerHTML = '<p style="grid-column:1/-1;text-align:center">Wybierz przepis z listy po lewej.</p>';
-        return;
-    }
-
-    suggestedRecipes.innerHTML = '';
-    for (const r of recent.slice(0, count)) {
-        const card = document.createElement('div');
-        card.className = 'recipe-card';
-        let img = 'dish.jpeg';
-        try {
-            const res = await fetch(r.path);
-            const text = await res.text();
-            const match = text.match(/!\[.*?\]\((.*?)\)/);
-            if (match) img = match[1];
-        } catch(e){}
-
-        card.innerHTML = `<a href="?category=${encodeURIComponent(r.category)}&title=${encodeURIComponent(r.title)}">
-            <div class="recipe-image" style="background-image:url('${img}')"><h3 class="recipe-title">${r.title}</h3></div>
-        </a>`;
-        card.querySelector('a').onclick = (e) => {
-            e.preventDefault(); loadRecipe(r.path, r.title, r.category);
-        };
-        suggestedRecipes.appendChild(card);
-    }
+function chosenCategory(form) {
+    const select = form.querySelector('select.category-select');
+    if (select.value !== '__new__') return select.value;
+    return form.querySelector('.new-category').value.trim();
 }
 
-// --- State Management ---
-function addToRecentRecipes(recipe) {
-    const stored = JSON.parse(localStorage.getItem('recentRecipes') || '[]');
-    const filtered = stored.filter(r => r.title !== recipe.title);
-    filtered.unshift({...recipe});
-    localStorage.setItem('recentRecipes', JSON.stringify(filtered.slice(0, 20)));
+function safeFilename(name) {
+    return name.replace(/[\\/:*?"<>|#%]/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
-function toggleFavorite(recipe) {
-    if (!recipe.title) return;
-    let favs = JSON.parse(localStorage.getItem('favoriteRecipes') || '[]');
-    if (favs.some(r => r.title === recipe.title)) {
-        favs = favs.filter(r => r.title !== recipe.title);
-    } else {
-        favs.unshift({...recipe});
-    }
-    localStorage.setItem('favoriteRecipes', JSON.stringify(favs));
-    updateFavoriteIcon(recipe.title);
-    displayStoredRecipes();
+function lines(text) {
+    return text.split('\n').map(l => l.trim()).filter(Boolean);
 }
 
-function updateFavoriteIcon(title) {
-    const favs = JSON.parse(localStorage.getItem('favoriteRecipes') || '[]');
-    const isFav = favs.some(r => r.title === title);
-    if (favIcon) {
-        favIcon.innerHTML = isFav 
-            ? `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#ef4444" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>`
-            : `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>`;
-    }
+function buildMarkdown(form) {
+    const f = Object.fromEntries(new FormData(form));
+    const title = f.title.trim();
+    const tags = f.tags.split(',').map(t => t.trim()).filter(Boolean);
+
+    const front = ['---', `tytul: ${title}`];
+    if (f.image.trim()) front.push(`zdjecie: ${f.image.trim()}`);
+    if (tags.length) front.push(`tagi: [${tags.join(', ')}]`);
+    if (f.servings.trim()) front.push(`porcje: ${f.servings.trim()}`);
+    if (f.time.trim()) front.push(`czas: ${f.time.trim()}`);
+    if (f.source.trim()) front.push(`zrodlo: ${f.source.trim()}`);
+    front.push('---', '');
+
+    const body = [];
+    if (f.image.trim()) body.push(`![${title}](${f.image.trim()})`, '');
+    body.push('# Składniki');
+    lines(f.ingredients).forEach(l => body.push(/^(#|[-*] )/.test(l) ? l : `- ${l}`));
+    body.push('', '# Przygotowanie');
+    lines(f.steps).forEach(l => body.push(/^(#|\d+[.)] )/.test(l) ? l : `1. ${l}`));
+    body.push('');
+
+    return front.join('\n') + body.join('\n');
 }
 
-function displayStoredRecipes() {
-    const recent = JSON.parse(localStorage.getItem('recentRecipes') || '[]');
-    const favs = JSON.parse(localStorage.getItem('favoriteRecipes') || '[]');
+function setupAddForms() {
+    const importForm = $('importForm');
+    const writeForm = $('writeForm');
 
-    recentRecipesContainer.innerHTML = recent.map(r => `<div><a href="#" onclick="event.preventDefault(); loadRecipe('${r.path}','${r.title}','${r.category}')">${r.title}</a></div>`).join('');
-    favoriteRecipesContainer.innerHTML = favs.map(r => `<div><a href="#" onclick="event.preventDefault(); loadRecipe('${r.path}','${r.title}','${r.category}')">${r.title}</a></div>`).join('');
+    importForm.onsubmit = e => {
+        e.preventDefault();
+        const link = importForm.elements.link.value.trim();
+        const category = chosenCategory(importForm);
+        if (!category) return toast('Podaj nazwę kategorii.');
+        let host = '';
+        try { host = new URL(link).hostname.replace(/^www\./, ''); } catch { /* pusty link */ }
+        const url = new URL(`${GITHUB}/issues/new`);
+        url.searchParams.set('template', 'nowy-przepis.yml');
+        url.searchParams.set('title', `[Przepis] ${host || 'nowy przepis'}`);
+        url.searchParams.set('link', link);
+        url.searchParams.set('kategoria', category);
+        window.open(url, '_blank', 'noopener');
+    };
+
+    // Szkic formularza zapisywany lokalnie, żeby nic nie zginęło przy przypadkowym zamknięciu.
+    const draft = JSON.parse(localStorage.getItem('recipeDraft') || '{}');
+    Object.entries(draft).forEach(([k, v]) => {
+        if (writeForm.elements[k] && writeForm.elements[k].tagName !== 'SELECT') writeForm.elements[k].value = v;
+    });
+    writeForm.oninput = () => localStorage.setItem('recipeDraft', JSON.stringify(Object.fromEntries(new FormData(writeForm))));
+
+    writeForm.onsubmit = e => {
+        e.preventDefault();
+        const category = chosenCategory(writeForm);
+        const title = safeFilename(writeForm.elements.title.value);
+        if (!category || !title) return toast('Uzupełnij tytuł i kategorię.');
+        const path = `przepisy/${safeFilename(category)}/${title}.md`;
+        if (allRecipes.some(r => normalize(r.path) === normalize(path))) {
+            return toast('Przepis o tym tytule już istnieje w tej kategorii.');
+        }
+        const url = new URL(`${GITHUB}/new/${BRANCH}`);
+        url.searchParams.set('filename', path);
+        url.searchParams.set('value', buildMarkdown(writeForm));
+        window.open(url, '_blank', 'noopener');
+    };
+
+    $('copyMarkdownBtn').onclick = () => {
+        navigator.clipboard.writeText(buildMarkdown(writeForm)).then(() => toast('Skopiowano markdown.'));
+    };
+    $('clearDraftBtn').onclick = () => {
+        writeForm.reset();
+        localStorage.removeItem('recipeDraft');
+    };
 }
 
-function toggleDrawer(type) {
-    if (type === 'favorites') {
-        drawerRecent.classList.remove('open');
-        drawerFavorites.classList.toggle('open');
-    } else {
-        drawerFavorites.classList.remove('open');
-        drawerRecent.classList.toggle('open');
-    }
-    displayStoredRecipes();
-}
-
+// --- Zdarzenia ---
 function setupEventListeners() {
-    searchInput.oninput = () => {
-        const term = searchInput.value.toLowerCase();
-        const filtered = allRecipesData.map(c => ({
-            category: c.category,
-            recipes: c.recipes.filter(r => r.title.toLowerCase().includes(term))
-        })).filter(c => c.recipes.length > 0);
-        renderRecipeList(filtered);
-    };
+    searchInput.oninput = renderRecipeList;
 
-    burgerBtn.onclick = () => {
-        sidePanel.classList.toggle("open");
-        drawerFavorites.classList.remove("open");
+    $('burgerBtn').onclick = () => {
+        const open = sidePanel.classList.contains('open');
+        closePanels();
+        sidePanel.classList.toggle('open', !open);
     };
+    $('mineBtn').onclick = () => toggleDrawer('mine');
+    $('addBtn').onclick = () => toggleDrawer('add');
+    document.querySelectorAll('.drawer-close').forEach(b => b.onclick = closePanels);
 
-    favoritesBtn.onclick = () => toggleDrawer('favorites');
     tabIngredientsBtn.onclick = () => activateTab('ingredients');
     tabPreparationBtn.onclick = () => activateTab('preparation');
-    exportBtn.onclick = () => window.print();
-    addFavBtn.onclick = () => toggleFavorite(selectedRecipe);
-    
-    copyTextBtn.onclick = () => {
-        navigator.clipboard.writeText(preview.innerText).then(() => alert("Skopiowano tekst."));
-    };
-    copyLinkBtn.onclick = () => {
-        navigator.clipboard.writeText(window.location.href).then(() => alert("Skopiowano link."));
-    };
-}
+    DESKTOP_QUERY.addEventListener('change', () => activateTab(currentTab));
 
-function updateUrl(category, title) {
-    const url = new URL(window.location);
-    url.searchParams.set("category", category);
-    url.searchParams.set("title", title);
-    history.pushState(null, "", url);
+    $('exportPdfBtn').onclick = () => window.print();
+    $('addFav').onclick = toggleFavorite;
+    $('copyTextBtn').onclick = () => navigator.clipboard.writeText(`${recipeTitle.textContent}\n\n${preview.innerText}`)
+        .then(() => toast('Skopiowano tekst.'));
+    $('copyLinkBtn').onclick = () => {
+        const url = window.location.href;
+        if (navigator.share) navigator.share({ title: current?.title, url }).catch(() => {});
+        else navigator.clipboard.writeText(url).then(() => toast('Skopiowano link.'));
+    };
+
+    window.addEventListener('popstate', () => { closePanels(); route(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closePanels(); });
+
+    setupAddForms();
 }
 
 function setupIntersectionObserver() {
-    const obs = new IntersectionObserver(entries => {
-        entries.forEach(e => {
-            siteTitle.textContent = e.isIntersecting ? "CookBook" : (recipeTitle.textContent || "CookBook");
-        });
-    }, { threshold: 0 });
-    if (recipeTitle) obs.observe(recipeTitle);
+    new IntersectionObserver(([entry]) => {
+        siteTitle.textContent = entry.isIntersecting || !current ? 'CookBook' : current.title;
+    }).observe(recipeTitle);
+}
+
+// --- PWA: offline + instalacja ---
+function setupPwa() {
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('sw.js').catch(err => console.warn('Service worker:', err));
+    }
+    const installBtn = $('installBtn');
+    window.addEventListener('beforeinstallprompt', e => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        installBtn.hidden = false;
+    });
+    installBtn.onclick = async () => {
+        if (!deferredInstallPrompt) return;
+        deferredInstallPrompt.prompt();
+        await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt = null;
+        installBtn.hidden = true;
+    };
 }
