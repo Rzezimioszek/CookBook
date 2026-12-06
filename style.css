@@ -3,6 +3,18 @@
    Kolejność: tokeny → podstawy → układ → elementy wspólne → ekrany → druk
    ========================================================================= */
 
+/* --- Czcionka Inter (lokalna kopia, czcionka zmienna 400–700, licencja OFL) --- */
+@font-face {
+  font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url(vendor/fonts/inter-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url(vendor/fonts/inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* --- Tokeny ------------------------------------------------------------ */
 :root {
   /* kolory (jasny motyw) */
@@ -308,6 +320,28 @@ a.meta-item:hover { color: var(--primary); }
 }
 .recipe-tabs button.active { background: var(--text); border-color: var(--text); color: var(--bg); }
 .cook-links { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s5); margin-bottom: var(--s2); }
+/* Notatka do przepisu */
+.recipe-note {
+  --note: #d99a00;
+  background: color-mix(in srgb, var(--note) 12%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--note) 45%, transparent);
+  border-radius: var(--r-lg); padding: var(--s3) var(--s4); margin-bottom: var(--s4);
+}
+.note-head { display: flex; align-items: center; gap: var(--s2); font-size: var(--fs-sm); }
+.note-head .icon { width: 18px; height: 18px; color: color-mix(in srgb, var(--note) 75%, var(--text)); }
+.note-date { color: var(--text-2); font-size: var(--fs-xs, 0.8rem); }
+.note-edit { margin-left: auto; }
+.note-text { margin: var(--s2) 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.recipe-note textarea { width: 100%; margin-top: var(--s2); resize: vertical; border-radius: var(--r-md); min-height: 5.5em; }
+.note-actions { display: flex; align-items: center; gap: var(--s2); margin-top: var(--s2); flex-wrap: wrap; }
+.note-actions .note-delete { margin-left: auto; }
+.recipe-note .hint { margin: var(--s2) 0 0; font-size: var(--fs-xs, 0.8rem); color: var(--text-2); }
+.btn-sm { min-height: 38px; padding: 0 var(--s4); font-size: var(--fs-sm); }
+.link-btn.danger { color: var(--danger); }
+.step-sheet-note {
+  margin: 0 0 var(--s3); padding: var(--s2) var(--s3); border-radius: var(--r-md); white-space: pre-wrap;
+  background: color-mix(in srgb, #d99a00 12%, var(--surface)); font-size: var(--fs-sm);
+}
 /* W trybie zakładek pierwszy nagłówek sekcji („Składniki”, „Przygotowanie”) dubluje nazwę zakładki. */
 @media (max-width: 1099px) {
   #previewPanel:not([data-view="all"]) #preview section > :is(h1, h2):first-child { display: none; }
@@ -579,6 +613,8 @@ body.has-timers .toast { bottom: calc(1.25rem + 130px); }
   .recipe-hero img { max-height: 220px; }
   .timer-chip { border: none; background: none; padding: 0; color: inherit; }
   .timer-chip .icon { display: none; }
+  .note-edit, .recipe-note.editing { display: none !important; }
+  .recipe-note { border: 1px solid #999; background: none; }
 }
 
 /* --- Ograniczony ruch (ustawienie systemu) ----------------------------- */

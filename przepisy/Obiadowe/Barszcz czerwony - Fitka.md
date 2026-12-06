@@ -19,6 +19,9 @@ tagi: [zupa]
 - cukier
 # Przygotowanie
 Gotujemy mięso w taki sam sposób jak na rosół. W między czasie wstawiamy w drugim garnku buraki i gotujemy je w wodzie. 
+
 Pozostałe warzywa po za ziemniakami kroimy w koste i wrzucamy do garnka z wywarem mięsny, gdy tylko nie będzie już szumowin, na tym etapie dodajemy też ziele angielskie, pieprz i sól. Gotujemy do zmiękniecia warzyw, wrzucamy ziemniaki pokrojone w kostkę, gdy ziemniaki zmiękną ścieramy na tarce ugotowane buraki i dodajemy do zupy.  
+
 Na koniec dodajemy dwie łyżki octu jabłkowego oraz łyżeczkę cukru.
+
 Jeśli lubimy to zabielamy śmietaną

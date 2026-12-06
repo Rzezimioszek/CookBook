@@ -12,4 +12,8 @@ ilosc: 18 babeczek
 - 1 kubeczek oleju roślinnego
 - cukier puder do posypania 
 # Przygotowanie
-Wymieszać mąkę z proszkiem do pieczenia, następnie dodać resztę składników do uzyskania gładkiej masy. Przełożyć do przygotowanych foremek i piec 25 minut w piekarniku nagrzanym do 180° (góra termoobieg lub góra dół). Ciasto sprawdzić patyczkiem, jeśli będzie nadal wilgotne to pięć jeszcze przez kilka minut do momentu, aż patyczek po włożeniu będzie suchy.
+Wymieszać mąkę z proszkiem do pieczenia, następnie dodać resztę składników do uzyskania gładkiej masy.
+
+Przełożyć do przygotowanych foremek i piec 25 minut w piekarniku nagrzanym do 180° (góra termoobieg lub góra dół).
+
+Ciasto sprawdzić patyczkiem, jeśli będzie nadal wilgotne to piec jeszcze przez kilka minut do momentu, aż patyczek po włożeniu będzie suchy.

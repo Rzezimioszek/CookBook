@@ -24,6 +24,7 @@ Mięso oddziel od kości i skóry. Zmiksuj w blenderze razem z marchewką na jed
 Mąki wymieszaj z solą. Wlej olej. Wlewaj powoli wrzątek, cały czas mieszając łyżką. Odczekaj chwilę, aż lekko przestygnie, wbij jajko i zagnieć ręką gładkie ciasto.
 
 __Ważne:__ Przykryj ciasto miseczką – bezglutenowe ciasto wysycha błyskawicznie!
+
 Lepienie: Wałkuj kawałki ciasta, wycinaj małe kółeczka. Nakładaj odrobinę farszu, sklejaj brzegi.
 ## Gotowanie:
 Wrzucaj na osolony wrzątek z dodatkiem oleju. Gotuj powoli ok. 2-3 minuty od momentu wypłynięcia na wierzch.

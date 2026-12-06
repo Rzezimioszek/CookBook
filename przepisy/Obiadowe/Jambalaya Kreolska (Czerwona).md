@@ -5,6 +5,7 @@ czas: 60
 ---
 ![danie](zdjecia/jambalaya-kreolska-czerwona.jpg)
 Wersja z pomidorami, naturalnie bezglutenowa, o ile dopilnujesz jakości wędlin.
+
 Czas przygotowania: ok. 15 minut + 45 minut gotowania
 Ilość: 4–6 porcji
 # Składniki

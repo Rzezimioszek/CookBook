@@ -15,6 +15,7 @@
 # Przygotowanie
 # Krok 1
 Mięso pokrój w grubą około 2 cm kostkę. W misce wymieszaj oliwę z oliwek, musztardę, Przyprawę do mięs Knorr, majeranek, posiekany czosnek oraz grubo zmielony czarny pieprz. W tak przygotowanej marynacie zanurz kawałki wołowiny i dokładnie w niej wymieszaj.
+
 Szaszłyki wołowe  - Krok 1
 # Krok 2
 Cebulki obierz, przekrój na pół lub ćwiartki. Paprykę przekrój na pół, usuń gniazdo nasienne oraz białe błonki i pokrój w 2 cm kostkę. Boczek pokrój w grube około 0,5 cm plastry, a następnie w kostkę o wielkości około 2 cm. Umyj i przekrój pieczarki na połówki. Batata pokrój w kostkę.

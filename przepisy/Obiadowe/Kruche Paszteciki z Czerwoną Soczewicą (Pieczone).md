@@ -23,6 +23,7 @@ Ilość: ok. 20–25 małych pasztecików.
 Cebulę posiekaj w drobną kostkę i zeszklij na oleju na złoto.
 
 Soczewicę przepłucz na sitku. Wrzuć do garnka i zalej wodą tylko tyle, by ją przykryła (ok. 1,5 szklanki wody na 1 szklankę soczewicy).
+
 Gotuj na małym ogniu ok. 10–15 minut.
 
 _Uważaj, by nie przypalić – soczewica "wypije" wodę i sama zamieni się w puree._
@@ -35,4 +36,5 @@ __Ważne:__ Jeśli masa jest zbyt rzadka/mokra, wrzuć ją na chwilę na patelni
 W misce wymieszaj suche mąki z solą. Wlej olej i ciepłą wodę. Zagnieć ręką. Ciasto powinno być plastyczne.
 
 Wałkuj ciasto partiami między dwoma arkuszami papieru do pieczenia (na grubość ok. 3-4 mm). Wycinaj kółka szklanką, nakładaj łyżeczkę farszu i sklejaj brzegi.
+
 Pieczenie: Układaj na blaszce wyłożonej papierem. Piecz w 180°C (góra-dół) przez ok. 20–25 minut, aż będą złociste.

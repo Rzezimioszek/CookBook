@@ -26,11 +26,17 @@
 - makaron udon
 # Przygotowanie (przykład z Brokułami )
 Mięso włożyć wcześniej na ok. pół godziny do zamrażarki (mocno schłodzone będzie się lepiej kroiło). Jeśli robimy z kurczakiem to kroimy i marynujemy wcześniej.
+
 Przygotować dodatki: ugotować ryż i uprażyć sezam na suchej patelni. Brokuła umyć i pokroić na małe różyczki.
+
 Imbir i czosnek obrać i zetrzeć na drobnej tarce. Wymieszać w miseczce z pozostałymi składniki sosu, odstawić.
+
 Rozgrzać wok lub głęboką patelnię, dodać 1/2 łyżki oleju. Włożyć brokuła, doprawić szczyptą soli i co chwilę mieszając smażyć przez 1 - 2 minuty. Następnie dolewać co chwilę po kilka łyżek wody i "gotować" w ten sposób brokuła przez ok. 7 minut. Zdjąć z patelni i odłożyć na talerz.
+
 Wyjąć mięso z zamrażarki i pokroić je na cieniutkie paseczki.
+
 Do tej samej patelni dodać łyżkę oleju. Gdy będzie gorący włożyć mięso i smażyć przez 1 minutę na dużym ogniu. Przewrócić na drugą stronę i powtórzyć smażenie.
+
 Wlać sos i zagotować. Gotować przez 2 - 3 minuty, dodać brokuły i wymieszać. Podawać z ugotowanym ryżem posypując sezamem.
 
 

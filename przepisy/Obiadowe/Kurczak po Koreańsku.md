@@ -23,9 +23,11 @@ Dodatki do podania: prażony sezam; dymka ze szczypiorem; ryż; chili w płatkac
 Na suchą patelnię wysyp minimum 2 łyżki sezamu jasnego lub czarnego (można wymieszać). Praż go przez kilka minut na minimalnej mocy palnika, by tylko delikatnie się zarumienił. Od czasu do czasu poruszaj patelnią, by sezam się przemieszczał i równomiernie prażył. Gotowy przesyp do małego naczynia. Tak uprażonym sezamem (w dowolnej ilości) posypiesz gotowe danie. 
 ## Krok 2: Marynuj kurczaka
 Bardzo dużą pierś z kurczaka oczyść z żyłek, czy chrząstek, a następnie pokrój na kawałki nie mniejsze niż 2 cm. Do miski z mięsem dodaj około pół szklanki maślanki oraz wsyp po 1/3 łyżeczki soli, pieprzu (biały) i czosnku. Całość dokładnie wymieszaj i odłóż obok, na około godzinę lub krócej. Jeśli planujesz szykować danie później to miskę trzymaj w lodówce - nawet przez całą noc (pod przykryciem). 
+
 Porada: Maślankę można ewentualnie zamienić na naturalny Skyr pitny lub zwykły jogurt
 ## Krok 3: Przygotuj panierkę
 W trakcie marynowania kurczaka szykuj panierkę i sos.
+
 Do osobnej miski wsyp 100 gramów mąki pszennej np. uniwersalnej, czyli trochę ponad pół szklanki oraz przyprawy: po pół łyżeczki: soli, pieprzu, słodkiej papryki, proszku pieczenia; 1/4 łyżeczki płatków chili lub chili mielone. Całość wymieszaj np. przy pomocy rózgi kuchennej. 
 ## Krok 4: Wymieszaj składniki sosu
 W małym garnku umieść składniki sosu: Wlej po 3 łyżki sosu sojowego i wody oraz po łyżce pasty Gochujang i miodu płynnego. Dodaj po pełnej łyżce obranych i przepuszczonych przez praskę ząbków czosnku oraz tyle samo obranego i startego na tarce korzenia młodego imbiru. Wsyp również dwie łyżki cukru trzcinowego (dałam łyżkę jasnego i łyżkę ciemnego Muscovado). Tylko wymieszaj składniki. Porada: Jeśli nie masz pasty Gochujang, to w ostateczności możesz dodać płaską łyżeczkę płatków chili oraz łyżeczkę octu winnego lub ryżowego. W delikatniejszej, jeszcze słodszej wersji można wlać 2-3 łyżki gotowego sosu słodkiego chili. 

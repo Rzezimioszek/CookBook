@@ -3,6 +3,7 @@ tagi: [bez glutenu, zupa, bez mleka]
 ---
 ![żurek](zdjecia/zurek-bez-glutenu.jpg)
 Przygotowanie żurku bez glutenu i nabiału jest nie tylko możliwe, ale tak przyrządzona zupa może być równie pyszna i aromatyczna jak tradycyjna. Kluczem do sukcesu jest zakwas, który musimy przygotować na mące bezglutenowej (najlepiej gryczanej, bo ma smak najbardziej zbliżony do żytniego) oraz odpowiednie zabielenie zupy bez użycia śmietany.
+
 Oto sprawdzony sposób na domowy żurek w wersji "free".
 # Składniki
 ## Zakwas
@@ -24,10 +25,15 @@ Oto sprawdzony sposób na domowy żurek w wersji "free".
 Tradycyjny zakwas jest z żyta (gluten). Najlepszym zamiennikiem jest mąka gryczana (z gryki niepalonej/białej), ponieważ ma naturalnie "chlebowy", lekko orzechowy posmak, który świetnie imituje oryginał. Mąka ryżowa jest zbyt łagodna.
 
 Wsyp mąkę do słoika i zalewaj powoli wodą, mieszając, aby nie było grudek.
+
 Dodaj czosnek i przyprawy.
+
 Przykryj słoik gazą i zabezpiecz gumką (zakwas musi oddychać).
+
 Odstaw w ciepłe, ciemne miejsce na 3 do 5 dni. Mieszaj raz dziennie drewnianą łyżką.
+
  Gdy pachnie kwaśno (przyjemnie, jak kiszonka), jest gotowy.
+
 ___Wskazówka:__ Jeśli nie masz czasu, możesz poszukać gotowego żurku bezglutenowego w sklepach ze zdrową żywnością (czytaj skład!), ale domowy jest smaczniejszy._
 ## Baza
 W dużym garnku podsmaż pokrojony boczek i cebulę, aż się zeszklą. Jeśli robisz wersję na bogato, dodaj wędzone żeberka i zalej wodą, gotując wywar przez ok. 30–40 min.

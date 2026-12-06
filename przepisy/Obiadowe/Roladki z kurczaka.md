@@ -35,6 +35,7 @@ Następnie, przy użyciu jednego lub dwóch plasterków boczku (w zależności o
 
 ## Pieczenie
 Roladki umieść na posmarowanej odrobiną oliwy dowolnej brytfance do pieczenia. Przy pomocy pędzelka kuchennego, roladki posmaruj oliwą również od góry. 
+
 Piecz minimum 30 min temperatura 190 st (góra/dół).
 ## Dodatki
 Jeszcze gorące roladki podawaj z tłuczonymi ziemniakami, kluskami śląskimi lub z kopytkami. Sprawdzi się też ulubiona kasza, np. gryczana lub jaglana. Sos, który zebrał się w naczyniu warto odlać i użyć do polania nim tłuczonych ziemniaków lub też kaszy, czy makaronu. Do roladek pasuje większość sałatek i surówek. 

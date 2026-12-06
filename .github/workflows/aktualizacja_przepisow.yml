@@ -8,6 +8,7 @@ on:
       - 'przepisy/**'                          # nowy / zmieniony / usunięty przepis
       - 'to_json.py'                           # zmiana generatora indeksu
       - '.github/scripts/pobierz_zdjecia.py'   # zmiana pobierania zdjęć
+      - '.github/scripts/kontrola_jakosci.py'  # zmiana kontroli jakości
   schedule:
     - cron: '0 4 * * 1'   # co poniedziałek - ponowna próba dla zdjęć, których nie udało się pobrać
   workflow_dispatch:       # ręczne uruchomienie z zakładki Actions
@@ -44,7 +45,21 @@ jobs:
       - name: Aktualizacja recipes.json
         run: python to_json.py
 
+      - name: Kontrola jakości (i bezpieczne poprawki)
+        # Wstawia brakujące puste linie między krokami, usuwa niewidoczne znaki i zgłasza resztę
+        # jako adnotacje przy plikach + tabelę w podsumowaniu. Co tydzień sprawdza też zdjęcia i linki w sieci.
+        # Błędy nie blokują zapisu - akcja zaświeci się na czerwono dopiero na końcu.
+        id: kontrola
+        run: python .github/scripts/kontrola_jakosci.py --napraw ${{ github.event_name != 'push' && '--siec' || '' }}
+        continue-on-error: true
+
       - name: Automatyczny Commit i Push
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Automatyczna aktualizacja bazy przepisów 🍳"
+
+      - name: Wynik kontroli jakości
+        if: steps.kontrola.outcome == 'failure'
+        run: |
+          echo "::error::Kontrola jakości znalazła błędy w przepisach - szczegóły w podsumowaniu uruchomienia."
+          exit 1

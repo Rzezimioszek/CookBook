@@ -15,4 +15,5 @@ Filety mintaja płuczemy i osuszamy papierowym ręcznikiem.
 Układamy na dnie żaroodpornego naczynia posmarowanego oliwą.
 
 Na rybie układamy pokrojone pomidorki.
+
 Całość pieczemy ok. 30 minut w rozgrzanym do 180 stopni piekarniku.

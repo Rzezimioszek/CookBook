@@ -12,7 +12,9 @@
 ## Herbatniki
 
 Przygotuj kwadratową, prostokątną (np. 20 x 24 cm) formę, czy też tortownicę o wymiarach 23-24 cm.
+
 Dno oraz boki formy wyłóż papierem do pieczenia.
+
 Całe dno wypełnij herbatnikami klasycznymi lub kakaowymi. W razie potrzeby przycinaj herbatniki.
 ## Serek twarogowy
 

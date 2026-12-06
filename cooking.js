@@ -297,6 +297,8 @@
             };
             items.push(row);
         });
+        const note = recipe && window.Notes?.get(recipe.path);
+        if (note) items.unshift(Object.assign(document.createElement('p'), { className: 'step-sheet-note', textContent: `📝 ${note}` }));
         list.replaceChildren(...items);
     }
 

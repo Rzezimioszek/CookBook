@@ -1,5 +1,6 @@
 ![Ratatuj](zdjecia/ratatuj.jpg)
 Przepis na klasyczne ratatouille (ratatuj)
+
 Ratatouille to aromatyczny, tradycyjny francuski gulasz warzywny prosto z Prowansji. Jest to doskonałe danie wegetariańskie, które świetnie smakuje zarówno na gorąco, jak i na zimno.
 ## Składniki
 * 1 średni bakłażan

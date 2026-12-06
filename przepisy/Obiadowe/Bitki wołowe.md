@@ -20,6 +20,7 @@ Potrzebujesz około 900 gramów, do kilograma mięsa w jednym kawałku. Wołowin
 Na nagrzany olej kładź plastry mięsa wołowego. Kładź jeden plaster. Odczekaj chwilę i kładź kolejny. Plastry mięsa smaż na rumiano z obu stron po około trzy minuty.
 
 Gotowe plastry mięsa przekładaj przy pomocy szczypiec do osobnego garnka.
+
 Na patelni powinno zostać sporo tłuszczu i sosu z mięsa. Nie wylewaj go. Na patelni po mięsie podsmaż cebulę i czosnek.
 
 Dwie średnie cebule obierz i pokrój tak jak lubisz. Ząbki czosnku obierz i pokrój w plasterki. Cebulę podsmażaj razem na tłuszczu i sosie po mięsie. Ustaw trochę niższą niż średnia moc palnika. Po 12 minutach dodaj czosnek a po kolejnych trzech minutach czosnek i cebula powinny być już wystarczająco rumiane.

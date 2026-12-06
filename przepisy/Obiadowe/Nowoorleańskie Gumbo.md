@@ -5,6 +5,7 @@ czas: 120
 ---
 ![danie](zdjecia/nowoorleanskie-gumbo.jpg)
 To danie opiera się na ciemnej zasmażce. Zamiast mąki pszennej użyjemy mąki ryżowej, która świetnie brązowieje.
+
 Czas przygotowania: ok. 30 minut + ok. 1,5–2 godziny gotowania
 Ilość: Duży garnek dla całej rodziny
 # Składniki

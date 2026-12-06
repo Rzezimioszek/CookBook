@@ -16,6 +16,7 @@
 - jogurt grecki
 # Przygotowanie
 Za pomocą maszynki lub tarki ścieramy ziemniaka i cebulę. Dodajemy jedno jajko, 4 łyżki mąki, sól, pieprz.
+
 Rozgrzewamy patelnię, lejemy olej i smażymy.
 ## Tzatziki 
 

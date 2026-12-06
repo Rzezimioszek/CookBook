@@ -13,6 +13,7 @@
 Usuń szypułki z papryczek chili. Jeśli chcesz, żeby sos był nieco łagodniejszy, usuń także nasiona i białe błony wewnątrz owoców. Posiekaj papryczki na małe, 1-2cm kawałki.
 ## Gotowanie
 Wrzuć do garnka posiekane papryczki, czosnek, ocet, wodę i sól, wymieszaj. Doprowadź do wrzenia i gotuj przez około 10-12 minut na wolnym ogniu, aż papryczki zmiękną.
+
 _Polecamy robić to w dobrze wentylowanej kuchni, ponieważ podczas gotowania papryki chili uwalniają się spore ilości kapsaicyny - co może skutkować stworzeniem bardzo palącej atmosfery! :)_
 ## Blendowanie
 Przełóż ugotowaną pulpę do blendera lub użyj blendera ręcznego. Zblenduj na gładką masę. Jeśli sos będzie zbyt gęsty, dodaj trochę więcej wody lub octu (możesz również dodać nieco soku owocowego lub pulpy pomidorowej – według uznania!)

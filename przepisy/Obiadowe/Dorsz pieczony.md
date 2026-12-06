@@ -18,6 +18,7 @@
 # Przygotowanie
 ## Marynowanie
 Do małej miseczki wlej dwie łyżki delikatnej oliwy. Obierz trzy większe ząbki czosnku, przeciśnij przez praskę i dodaj do oliwy. Do miseczki wsyp również przyprawy: łyżeczkę słodkiej papryki, pół łyżeczki soli, 1/3 łyżeczki pieprzu oraz ewentualnie szczyptę chili. Wymieszaj całość. 
+
 Polędwice z dorsza bez skóry dokładnie przykryj z obu stron mieszanką przypraw z oliwą. 
 ## Pieczenie
 Na dno naczynia żaroodpornego wylej dwie łyżki oliwy. W naczyniu umieść umyty szpinak baby, całe pomidorki koktajlowe oraz pokrojoną w krótkie paseczki, żółtą paprykę bez gniazda nasiennego. Na warzywa wyłóż rybę. Na polędwiczkach z dorsza możesz położyć kilka plasterków cytryny. Całość posyp szczypiorkiem i oprósz świeżo mielonym pieprzem.

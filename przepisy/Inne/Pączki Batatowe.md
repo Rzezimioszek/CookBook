@@ -27,14 +27,17 @@ Cukier puder (zmiel go sama w TM, bo kupny ma często skrobię kukurydzianą!).
 Do naczynia wlej wodę, nałóż przystawkę Varoma z batatami. Gotuj 20 min / Varoma / obr. 1. Opróżnij naczynie.
 ## Baza
 Do naczynia włóż ugotowane bataty i napój ryżowy. Zmiksuj 15 s / obr. 7. Zgarnij kopystką.
+
 Aktywacja drożdży: Dodaj olej kokosowy, cukier waniliowy i drożdże. Podgrzewaj 3 min / 37°C / obr. 1.
 ## Wyrabianie
 Dodaj wszystkie mąki (ryżową, sorgo, ziemniaczaną), łuskę babki jajowatej, jajko, alkohol i sól. Wyrób Ciasto  / 3 min.
+
 Uwaga: Ciasto bezglutenowe będzie bardziej klejące niż tradycyjne. Nie dosypuj mąki! Łuska babki jajowatej potrzebuje chwili, by "złapać" wilgoć.
 ## Wyrastanie
 Przełóż do miski natłuszczonej olejem, przykryj i odstaw w ciepłe miejsce na ok. 1-1,5 godz. (musi widocznie urosnąć).
 ## Formowanie
 Zamiast wałkowania (GF ciasto tego nie lubi), naoliw dłonie i odrywaj kawałki ciasta. Formuj kulki wielkości małej mandarynki. Układaj na papierze do pieczenia. Odstaw na kolejne 30 min.
+
 Smażenie: Rozgrzej olej rzepakowy (do ok. 170°C). Smaż pączki z obu stron na złoty kolor. Kładź na ręcznik papierowy.
 ## Nadziewanie
 Gdy lekko przestygną, nadziej je dżemem za pomocą szprycy.

@@ -22,18 +22,25 @@ Ilość: Obiad na 2 dni (świetnie się odgrzewa)
 # Przygotowanie
 ## Przygotowanie składników
  Kurczaka oczyść i pokrój w drobną kostkę (ok. 1-1,5 cm, by była idealna dla dwulatka). Oprósz lekko solą i pieprzem.
+
  Cebulę i czosnek posiekaj bardzo drobno.
+
  Pieczarki pokrój w drobną kostkę lub zetrzyj na tarce o grubych oczkach.
 ## Smażenie bazy
  W dużej, głębokiej patelni (lub szerokim garnku) rozgrzej oliwę z oliwek.
+
  Wrzuć cebulę i zeszklij ją (ok. 3-4 minuty). Dodaj czosnek i smaż jeszcze pół minuty, aż poczujesz aromat.
+
  Dodaj kurczaka i pieczarki. Smaż wszystko razem przez około 5-7 minut. Pieczarki puszczą wodę – poczekaj, aż większość z niej odparuje.
 ## Gotowanie kaszy (w jednym garnku)
  Na patelnię wsyp suchą kaszę gryczaną białą. Wymieszaj ją z mięsem i warzywami, podsmażaj przez ok. 1 minutę.
+
  Wlej chochlę gorącego bulionu. Zmniejsz ogień i gotuj, od czasu do czasu mieszając.
+
  Gdy kasza wchłonie płyn, dolewaj kolejną chochlę bulionu. Powtarzaj ten proces (jak przy włoskim risotto) przez około 15 minut, aż kasza będzie miękka, a całość nabierze gęstej, kleistej konsystencji.
 ## Szpinak
  Gdy kasza jest już gotowa, zdejmij patelnię z ognia.
+
  Wrzuć umyte liście szpinaku. Delikatnie wmieszaj je w gorące kaszotto – szpinak "zwiędnie" i połączy się z daniem w zaledwie minutę.
 ## Finisz i podział porcji
 ### BMK, bezglutenu

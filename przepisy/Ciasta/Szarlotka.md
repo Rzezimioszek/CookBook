@@ -24,6 +24,7 @@ Po godzinie leżakowania ciasta w lodówce możesz je wyjąć. Zdejmij folię a 
 Dno formy wyłóż papierem do pieczenia, a resztkami masła wysmaruj sobie boki formy. Do natłuszczonych boków przyłóż/przyklej paski papieru do pieczenia/pergaminu. Ja użyłam średniej wielkości formy prostokątnej o wymiarach 18/27 cm, ale możesz też użyć tortownicy o średnicy 24 cm. Dla mnie najłatwiej jest kroić część kuli ciasta na plastry. Wykładam nimi dno formy a na koniec tylko zlepiam całość w jednolity spód. 
 ## Krok 5: Na spód wyłóż starte jabłka
 Możesz już zacząć nagrzewać piekarnik. U westaw 180 stopni z opcją pieczenia góra/dół. 
+
 Na spód ciasta wyłóż starte i odciśnięte z nadmiaru soku jabłka. Wyrównaj powierzchnię i lekko uklep jabłka.
 ## Krok 6: Na górę zetrzyj resztę ciasta
 Jeśli Twoja połówka ciasta została odłożona do zamrażalnika, to wyjmij ją i zetrzyj na tarce (te same oczka co jabłka). Starte ciasto wyłóż po całej powierzchni szarlotki. Jeśli ciasto czekało w lodówce, to rwij je kawałek po kawałku i układaj na całej powierzchni szarlotki.

@@ -55,3 +55,27 @@ python3 .github/scripts/pobierz_zdjecia.py --zapisz  # pobranie
 Zdjęcia z serwisów kulinarnych (np. aniagotuje.pl) zostają linkami – to cudze zdjęcia,
 a repozytorium jest publiczne. Nowe własne zdjęcie można też od razu dodać do folderu
 `zdjecia/` obok przepisu i wstawić jako `![opis](zdjecia/nazwa.jpg)`.
+
+### Kontrola jakości
+
+Akcja *Aktualizacja Listy Przepisów* po każdej zmianie sprawdza wszystkie przepisy tak,
+jak zobaczy je aplikacja, i pokazuje uwagi przy plikach oraz w podsumowaniu uruchomienia
+(zakładka **Actions** → uruchomienie → *Summary*). Co tydzień sprawdza też, czy zdjęcia
+i linki do źródeł nadal działają.
+
+- **Błędy** (akcja na czerwono): literówka w polu nagłówka, `czas` / `porcje` w złym formacie,
+  brakujący plik zdjęcia, zdjęcie przez `http://`, powtórzony tytuł, nieaktualny `recipes.json`.
+- **Ostrzeżenia**: brak sekcji „Składniki” / „Przygotowanie”, składniki bez listy, bardzo długie
+  kroki, brak zdjęcia, pozostałości HTML, `•` zamiast `-`, `#Nagłówek` bez spacji, nieużywane zdjęcia.
+- **Poprawiane automatycznie**: zdania w osobnych liniach bez pustej linii między nimi
+  (Markdown skleja je w jeden akapit, czyli jeden krok w widoku „krok po kroku”) oraz niewidoczne
+  znaki wklejone ze stron.
+
+Kroki przygotowania zapisuj jako listę (`1.`, `2.`…) albo akapity rozdzielone pustą linią.
+Przy imporcie ze zgłoszenia uwagi do nowego przepisu trafiają do komentarza zamykającego zgłoszenie.
+
+```bash
+python3 .github/scripts/kontrola_jakosci.py            # raport
+python3 .github/scripts/kontrola_jakosci.py --siec     # + zdjęcia i linki w sieci
+python3 .github/scripts/kontrola_jakosci.py --napraw   # bezpieczne poprawki
+```

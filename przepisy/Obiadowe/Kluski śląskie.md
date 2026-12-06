@@ -5,6 +5,7 @@ czas: 50
 ---
 ![danie](zdjecia/kluski-slaskie.jpg)
 Klasyczne kluski śląskie w wersji bezpiecznej dla osób na diecie bezglutenowej, bezmlecznej i bez kukurydzy. Dzięki wykorzystaniu wyłącznie skrobi ziemniaczanej są naturalnie sprężyste i idealnie miękkie.
+
 **Czas przygotowania:** ok. 20 minut pracy + 30 minut gotowania ziemniaków
 **Ilość:** ok. 4 porcje (25–30 sztuk)
 # Składniki

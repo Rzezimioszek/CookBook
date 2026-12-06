@@ -33,6 +33,16 @@ jobs:
       - name: Aktualizacja recipes.json
         run: python to_json.py
 
+      - name: Kontrola jakości nowego przepisu
+        # Bezpieczne poprawki + lista uwag do komentarza w zgłoszeniu. Nie blokuje importu.
+        env:
+          RECIPE_PATH: ${{ steps.import.outputs.path }}
+        run: |
+          python .github/scripts/kontrola_jakosci.py --napraw --plik "$RECIPE_PATH" > "$RUNNER_TEMP/kontrola.txt" || true
+          cat "$RUNNER_TEMP/kontrola.txt"
+          grep -E '^\s+(✖|⚠)' "$RUNNER_TEMP/kontrola.txt" | sed -E 's/^\s+/- /' > "$RUNNER_TEMP/uwagi.txt" || true
+        continue-on-error: true
+
       - name: Commit i push
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
@@ -45,7 +55,11 @@ jobs:
           RECIPE_TITLE: ${{ steps.import.outputs.title }}
           NUMBER: ${{ github.event.issue.number }}
         run: |
-          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "✅ Dodano przepis **${RECIPE_TITLE}** → \`${RECIPE_PATH}\`. Pojawi się na stronie po odświeżeniu GitHub Pages (zwykle ~1 min).
+          UWAGI=""
+          if [ -s "$RUNNER_TEMP/uwagi.txt" ]; then
+            UWAGI=$'\n\n**Kontrola jakości - warto poprawić:**\n'"$(cat "$RUNNER_TEMP/uwagi.txt")"
+          fi
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "✅ Dodano przepis **${RECIPE_TITLE}** → \`${RECIPE_PATH}\`. Pojawi się na stronie po odświeżeniu GitHub Pages (zwykle ~1 min).${UWAGI}
 
           Coś poprawić? [Edytuj plik](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/edit/${GITHUB_REF_NAME}/${RECIPE_PATH// /%20})"
 

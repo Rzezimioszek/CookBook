@@ -1,7 +1,6 @@
 ---
 tagi: [bez glutenu]
 ---
-![Chlebek bananowy](https://kuchniabezglutenu.pl/wp-content/uploads/2021/10/P1220047-1536x1128.jpg)
 # Składniki 
 - 2-3 bardzo dojrzałe banany (ok 310 g)
 - 2 jajka M

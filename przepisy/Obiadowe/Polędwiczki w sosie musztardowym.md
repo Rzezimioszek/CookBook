@@ -30,6 +30,7 @@ Sos sojowy można zamienić na 1/3 płaskiej łyżeczki soli, zaś świeże zio�
 
 ## Wlej bulion i śmietankę
 Na koniec wlej jeszcze około 100 ml bulionu warzywnego oraz minimum pięć łyżek śmietanki kremówki 30 %. Jeśli nie masz bulionu, to możesz wlać wodę. Całość zamieszaj przy pomocy drewnianej łyżki. Po około dwóch minutach duszenia bez przykrywki polędwiczki będą gotowe. 
+
 Nie ma potrzeby dodatkowo zagęszczać sos w polędwiczkach. Jeśli lubisz, gdy sosu jest więcej, to dolej jeszcze pół szklanki bulionu warzywnego i dodatkowe dwie łyżki śmietanki. Do letniego bulionu, przed wlaniem go na patelnię dodaj płaską łyżeczkę mąki pszennej lub skrobi ziemniaczanej. Dobrze wymieszaj mąkę z bulionem i wlej na patelnię. Zagotuj całość i po chwili wyłącz. Mąkę dodajesz do bulionu, by zagęścić sos. 
 
 Polędwiczkę w sosie musztardowym podałam z kluskami śląskimi i ogórkiem konserwowym. Bardzo dobrze pasuje też np. kasza gryczana lub tylko świeże pieczywo. 

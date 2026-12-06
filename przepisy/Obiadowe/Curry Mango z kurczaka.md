@@ -46,6 +46,7 @@ Ilość porcji: Obiad na 2 dni
  * Spróbuj sosu. Dopraw solą do smaku. Dorośli mogą skropić swoją porcję sokiem z limonki na talerzu (przełamuje słodycz).
 ## Krok 5: Podanie
 Podawaj z ugotowanym ryżem jaśminowym.
+
 👶 Wskazówki dla Twojego syna (Alergika)
  * Bezpieczeństwo: Przepis nie zawiera glutenu ani mleka krowiego. Upewnij się jedynie, że mieszanka przypraw "Curry" na opakowaniu nie ma w składzie mąki pszennej (czasem stosowanej jako antyzbrylacz w tanich mieszankach), choć zazwyczaj jest to czysta mieszanka ziół.
  * Konsystencja: Dzięki mango i rozgotowanej dyni sos naturalnie oblepia ryż, co ułatwia dziecku nabieranie jedzenia łyżeczką lub rączką.

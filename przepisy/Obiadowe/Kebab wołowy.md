@@ -33,4 +33,5 @@ Robimy sos z czosnku, śmietany, majonezu, ziół prowansalskich, pieprzu i soli
 
 ## Składanie
 Na gotowe placki tortilli nakładamy ketchup i sos, sałatę pekińską, kapustę czerwoną, ogórki, pomidorki, cebulę, podsmażone mięso.
+
 Tortille w odpowiedni sposób zwijamy i opiekany z dwóch stron grillu elektrycznym.

@@ -8,7 +8,7 @@
  *
  * Zmień VERSION przy zmianie listy plików aplikacji.
  */
-const VERSION = 'v10';
+const VERSION = 'v11';
 const APP_CACHE = `cookbook-app-${VERSION}`;
 const IMG_CACHE = 'cookbook-img';
 const MAX_IMAGES = 150;
@@ -20,12 +20,15 @@ const APP_SHELL = [
   'cooking.js',
   'portions.js',
   'shopping.js',
+  'notes.js',
   'style.css',
   'recipes.json',
   'manifest.json',
   'icons/icon-32.png',
   'icons/icon-192.png',
-  'https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js',
+  'vendor/marked.min.js',
+  'vendor/fonts/inter-latin.woff2',
+  'vendor/fonts/inter-latin-ext.woff2',
 ];
 
 self.addEventListener('install', event => {
@@ -102,7 +105,7 @@ self.addEventListener('fetch', event => {
 
   if (url.origin === self.location.origin) {
     event.respondWith(networkFirst(request));
-  } else if (request.destination === 'image' || /fonts\.(googleapis|gstatic)\.com|cdn\.jsdelivr\.net/.test(url.host)) {
+  } else if (request.destination === 'image') {
     event.respondWith(cacheFirst(request));
   }
 });

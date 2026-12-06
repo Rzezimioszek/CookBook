@@ -14,6 +14,7 @@
 # Przygotowanie
 ## Przygotowanie cukinii
 Cukinie umyj pod zimną, bieżącą wodą i odetnij im końce, ale nie obieraj cukinii ze skórki (chyba, że skórka w cukinii jest już twarda). Każdą cukinię przekrój wzdłuż na pół a następnie pokrój w plasterki grubości około 5-6 mm. Grubsze sztuki możesz pokroić na mniejsze kawałki. W misce umieść wszystkie przyprawy: po łyżce oregano i majeranku, po płaskiej łyżeczce soli i słodkiej papryki, 1/3 płaskiej łyżeczki pieprzu. Całość zamieszaj dokładnie i odstaw na bok.
+
 [Link](https://aniagotuje.pl/przepis/leczo-z-cukinii)
 ## Smażenie
 Dwie duże lub trzy średnie cebule obierz i poszatkuj na większe kawałki. W tym czasie zacznij już nagrzewać w garnku cały olej lub oliwę z oliwek. Cebulkę podsmażaj na średniej mocy palnika przez 10 minut. Kilka razy zamieszaj ją przy pomocy drewnianej łyżki. Do ładnie zeszklonej, ale nie zarumienionej mocno cebuli możesz już dodać kiełbasę. Potrzebujesz około trzy krótsze pętka dobrej kiełbasy. Będzie to 400 gramów. Całość podsmażaj kolejne dziesięć minut. Smażysz cały czas bez przykrycia.  Gdy kiełbasa już się ładnie podsmaży można dodać kawałki cukinii z przyprawami. Dorzuć też trzy obrane i pokrojone w plasterki ząbki czosnku.

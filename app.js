@@ -164,6 +164,7 @@ async function loadRecipe(recipe, { push = true } = {}) {
     const source = recipe.source || content.source;
     renderRecipeMeta(recipe, Portions.enhance(recipe), source);
     Cooking.enhance(recipe);
+    Notes.render(recipe);
 
     homeView.hidden = true;
     previewPanel.hidden = false;
@@ -241,7 +242,9 @@ function formatRecipeContent(html, recipe) {
         }
     });
 
-    let section = 0, hasIngredients = false;
+    // prepLevel: poziom nagłówka „Przygotowanie”. Głębsze podnagłówki w przygotowaniu
+    // („## Krok 1: Przygotuj składniki” pod „# Przygotowanie”) nie wracają do składników.
+    let section = 0, prepLevel = 0, hasIngredients = false;
 
     const ingredientsRe = /składniki|skladniki/i;
     const preparationRe = /przygotowanie|wykonanie|instrukcja/i;
@@ -253,8 +256,9 @@ function formatRecipeContent(html, recipe) {
         }
         if (/^H[1-6]$/.test(node.nodeName)) {
             const text = node.textContent.trim();
-            if (ingredientsRe.test(text)) { section = 1; hasIngredients = true; }
-            else if (preparationRe.test(text)) { section = 2; }
+            const level = Number(node.nodeName[1]);
+            if (ingredientsRe.test(text) && (section !== 2 || level <= prepLevel)) { section = 1; hasIngredients = true; }
+            else if (preparationRe.test(text) && section !== 2) { section = 2; prepLevel = level; }
         }
         const outer = node.nodeType === Node.ELEMENT_NODE ? node.outerHTML : node.textContent;
         if (section === 1) ingredients += outer;
@@ -673,6 +677,7 @@ function setupEventListeners() {
     document.addEventListener('click', e => { if (!e.target.closest('.menu-wrap')) closeMenu(); });
 
     $('exportPdfBtn').onclick = () => window.print();
+    $('noteBtn').onclick = () => Notes.edit();
     $('addShoppingBtn').onclick = () => {
         if (!current) return;
         const added = Shopping.addFromRecipe(current);

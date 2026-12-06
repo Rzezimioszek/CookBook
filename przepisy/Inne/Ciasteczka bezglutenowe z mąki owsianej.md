@@ -16,6 +16,7 @@ Do przygotowania naszych ciastek wybieramy najlepsze mąki bezglutenowe, aby upe
 _Zanim przystąpisz do wykonania kruchych ciastek bezglutenowych, upewnij się, że wszystkie składniki są w temperaturze pokojowej._
 
 W dużej misce ubij jajko z cukrem trzcinowym na puszystą masę. Dzięki temu Twoje kruche ciastka będą miały delikatną strukturę.
+
 Dodaj do masy olej kokosowy (lub masło klarowane) oraz ekstrakt waniliowy. Całość dokładnie wymieszaj, aby składniki się połączyły.
 
 W osobnej misce przesiej mąkę owsianą z proszkiem do pieczenia i solą. Następnie dodaj suche składniki do mokrych, delikatnie mieszając. Ciasto powinno być gładkie i jednolite. Ten przepis na ciasteczka bezglutenowe sprawdzi się doskonale na każdą okazję.

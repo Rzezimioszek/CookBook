@@ -13,6 +13,7 @@
 Przygotuj masło ziołowe do kotletów (najlepiej zimne lub tylko lekko miękkie). W małej misce umieść do 80 gramów prawdziwego masła 82 %. Trzy ząbki czosnku obierz i wyciśnij przez praskę lub bardzo drobno posiekaj. Dołóż również garść drobno posiekanej natki pietruszki oraz 1/4 łyżeczki pieprzu mielonego i 1/3 łyżeczki soli. 
 
 Całość ugnieć i wymieszaj, najlepiej przy pomocy zwykłego widelca. Uformuj kształt wydłużonego jajka. Masło ziołowe zawiń w kawałek przezroczystej folii i odłóż do lodówki, by ponownie stwardniało. 
+
 Zapewne wystarczy jedna godzina.
 
 ***Porada:** Ziołowe masło można sobie przygotować nawet dzień wcześniej i trzymać zawinięte w lodówce. 
@@ -26,4 +27,5 @@ Roladki zwijaj ścisło i dokładnie. W ten sposób zwiń wszystkie kotlety de v
 Jeśli Twoje roladki ledwo się zawinęły i boisz się o to, że w trakcie smażenia masło wypłynie, to użyj jeszcze wykałaczek.
 
 Zawinięte ciasto kotlety należy kolejno obtoczyć w panierce. 
+
 Smażyć na głębokim oleju od 8-12.

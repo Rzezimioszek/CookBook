@@ -7,6 +7,7 @@ czas: 135
 To danie to absolutna klasyka Nowego Orleanu – tradycyjnie podawane w poniedziałki. Dzięki naturalnym właściwościom fasoli, która po rozgnieceniu tworzy kremową teksturę, nie potrzebujemy żadnych zagęstników zawierających gluten czy kukurydzę.
 
 Czas przygotowania: ok. 15 minut + ok. 2–3 godziny wolnego gotowania (lub 1 godzina w szybkowarze)
+
 Ilość: Obiad dla całej rodziny (bardzo sycący)
 # Składniki
 ## Baza
@@ -45,6 +46,7 @@ Ilość: Obiad dla całej rodziny (bardzo sycący)
 - Wymieszaj całość energicznie. Rozgnieciona fasola połączy się z wywarem, tworząc gęsty, kremowy sos bez grama mąki czy skrobi.
 ## Finisz
 Gotuj bez przykrycia jeszcze przez 15–20 minut, aby sos osiągnął pożądaną gęstość.
+
 Dopraw solą i pieprzem do smaku. Jeśli lubisz ostrzejsze dania, dodaj więcej cayenne lub kroplę octu jabłkowego dla przełamania smaku.
 ## Podanie
 Na głęboki talerz nałóż porcję ugotowanego ryżu, a obok (lub na wierzch) nałóż solidną chochlę fasoli z kiełbasą. Posyp obficie świeżym szczypiorkiem.

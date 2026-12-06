@@ -19,14 +19,19 @@
 ## 1. Przygotowanie mięsa:
 
 Pokrój indyka w kostkę (ok. 2–3 cm).
+
 Dopraw solą, pieprzem, papryką i ziołami.
+
 Obsmaż na rozgrzanym oleju na złoto, zdejmij z patelni.
 ## 2. Przygotowanie sosu:
 Na tej samej patelni zeszklij pokrojoną cebulę i czosnek.
+
 Dodaj podsmażone mięso z powrotem na patelnię.
+
 Wlej bulion, przykryj i duś ok. 25–30 minut, aż mięso będzie miękkie.
 ## 3. Zagęszczenie sosu:
 Wymieszaj mąkę z odrobiną zimnej wody i dodaj do sosu.
+
 Gotuj chwilę do zgęstnienia, na koniec możesz dodać łyżkę śmietany.
 ## 4. Podanie:
 Podawaj z ugotowaną kaszą gryczaną i buraczkami.
