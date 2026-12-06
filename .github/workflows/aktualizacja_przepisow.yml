@@ -17,6 +17,9 @@ concurrency:
   group: aktualizacja-przepisow
   cancel-in-progress: false
 
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
 jobs:
   aktualizuj:
     runs-on: ubuntu-latest

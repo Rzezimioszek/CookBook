@@ -4,6 +4,9 @@ on:
   issues:
     types: [opened]
 
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
 jobs:
   importuj:
     # Tylko zgłoszenia z formularza „Nowy przepis” i tylko od właściciela / współpracowników repozytorium.
