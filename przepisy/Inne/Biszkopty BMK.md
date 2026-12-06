@@ -15,10 +15,10 @@ czas: 20
 
 # Przygotowanie
 ## Masa
-1. ​1. ​Ubijanie: Załóż motylek. Wlej białka, dodaj szczyptę soli. Ubijaj: 3 min / Prędkość 4 (bez miarki w pokrywie).
-2. ​Cukier i żółtka: Ustaw: 2 min / Prędkość 3 i dodawaj cukier łyżeczka po łyżeczce. Następnie zmniejsz na Prędkość 2, dodaj żółtka (jedno po drugim) i miksuj tylko do połączenia (ok. 20-30 s). Zdejmij motylek.
-3. ​Mąki (RĘCZNIE): Wsyp zmieszane mąki (ryżową, migdałową, tapiokę). Wymieszaj całość delikatnie łopatką, nie uruchamiając silnika.
-1. ​## Pieczenie i przechowywanie:
-1. • ​Wyciskaj małe krążki na papier do pieczenia.
-1. • ​Piecz w 170°C (góra-dół) przez 10-12 minut do lekkiego zrumienienia.
-1. • ​Po całkowitym wystudzeniu zamknij szczelnie w lunchboxie i zostaw na blacie na noc. Jutro będą idealnie miękkie i puszyste na podwieczorek!
+1. 1. Ubijanie: Załóż motylek. Wlej białka, dodaj szczyptę soli. Ubijaj: 3 min / Prędkość 4 (bez miarki w pokrywie).
+2. Cukier i żółtka: Ustaw: 2 min / Prędkość 3 i dodawaj cukier łyżeczka po łyżeczce. Następnie zmniejsz na Prędkość 2, dodaj żółtka (jedno po drugim) i miksuj tylko do połączenia (ok. 20-30 s). Zdejmij motylek.
+3. Mąki (RĘCZNIE): Wsyp zmieszane mąki (ryżową, migdałową, tapiokę). Wymieszaj całość delikatnie łopatką, nie uruchamiając silnika.
+1. ## Pieczenie i przechowywanie:
+1. • Wyciskaj małe krążki na papier do pieczenia.
+1. • Piecz w 170°C (góra-dół) przez 10-12 minut do lekkiego zrumienienia.
+1. • Po całkowitym wystudzeniu zamknij szczelnie w lunchboxie i zostaw na blacie na noc. Jutro będą idealnie miękkie i puszyste na podwieczorek!

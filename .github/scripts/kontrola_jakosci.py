@@ -242,11 +242,13 @@ def check_content(report, path, body):
             report.warn(p, "Pusta pozycja listy.", n)
         if re.match(r"^#{1,6}[^\s#]", line):
             report.warn(p, "Brak spacji po `#` - to nie zostanie nagłówkiem.", n)
-        if INVISIBLE_RE.search(line):
-            report.warn(p, "Niewidoczne znaki (np. spacja zerowej szerokości) - psują wyszukiwanie. Naprawa: --napraw.", n)
         if re.match(r"^\s*•", line):
             report.warn(p, "Punktor „•” zamiast `-` - to nie będzie lista.", n)
 
+    invisible = [i for i, line in enumerate(lines) if INVISIBLE_RE.search(line)]
+    if invisible:
+        report.warn(p, f"Niewidoczne znaki (np. spacja zerowej szerokości) w {len(invisible)} liniach - psują "
+                       "wyszukiwanie. Naprawa: --napraw.", invisible[0] + offset + 1)
     if "\r" in body:
         report.warn(p, "Końce linii w stylu Windows (CRLF).")
 
