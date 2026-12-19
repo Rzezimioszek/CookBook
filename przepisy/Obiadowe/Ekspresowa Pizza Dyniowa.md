@@ -3,7 +3,7 @@ tytul: Pomarańczowy piernik
 zdjecie: https://bezbez.pl/wp-content/uploads/2021/11/bezglutenowa-pizza-dyniowa-bez-glutenu-bez-drozdzy-weganska-9.jpg
 tagi: [bez glutenu, bez mleka, bez kukurydzy, pizza, dynia]
 porcje: 1
-czas: 115
+czas: 40
 zrodlo: https://bezbez.pl/skladniki/sezonowe/dynia/pizza-dyniowa-bez-glutenu-drozdzy-i-jajek-weganska/
 ---
 ![Pomarańczowy piernik](https://bezbez.pl/wp-content/uploads/2021/11/bezglutenowa-pizza-dyniowa-bez-glutenu-bez-drozdzy-weganska-9.jpg)
