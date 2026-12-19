@@ -23,7 +23,7 @@ zrodlo: https://bezbez.pl/skladniki/sezonowe/dynia/pizza-dyniowa-bez-glutenu-dro
 - ½ szkl. (ok. 135 g) puree z dyni Hokkaido
 - 2 łyżki oleju np. rzepakowego
 - 1½ łyżki octu jabłkowego
-- ¼­­–⅓ ± 2 łyżki (60–115 ml) wody – w zależności od konsystencji puree z dyni i ciasta
+- ¼–⅓ ± 2 łyżki (60–115 ml) wody – w zależności od konsystencji puree z dyni i ciasta
 ## Dodatki
 - ½ szkl. sosu pomidorowego lub ½ szkl. passaty pomidorowej lub zblendowanych krojonych pomidorów
 - 1 mały ząbek czosnku lub ⅓ łyżeczki czosnku granulowanego
